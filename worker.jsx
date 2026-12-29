@@ -34,6 +34,9 @@ import municipal from "./data/municipal.json";
 import agreements from "./data/agreements.json";
 import { fetchMunicipal } from "./src/municipal-feed.js";
 import { view } from "./src/municipal.js";
+import townNames from "./data/town-names.json";
+import { fetchAlerts } from "./src/alerts-feed.js";
+import { alertsView } from "./src/alerts.js";
 import manifest from "./dist/.vite/manifest.json";
 const client = manifest["src/client.jsx"];
 const host = "https://taxdaq.org";
@@ -52,6 +55,7 @@ const titles = {
   "/history": "History of taxation and temporary taxes",
   "/sources": "Tax data sources and methodology",
   "/municipal-audits": "What happened after the audit?",
+  "/municipal-alerts": "Federal agreements worth checking",
 };
 const boot = new Set();
 let cached,
@@ -116,6 +120,75 @@ async function audits(env, town) {
   const { agreements, updated } = await read(env);
   return view(municipal, agreements, updated.agreements ?? null, town);
 }
+// The national alerts are large, so they stay out of the `feeds` table, which
+// is read whole for every page.
+let national,
+  nationalUntil = 0;
+async function alertRow(env, name) {
+  const row = await env.DB.prepare("SELECT * FROM alerts WHERE name=?")
+    .bind(name)
+    .first();
+  return row && { value: JSON.parse(row.payload), checked: row.refreshed };
+}
+async function alerts(env, { town, state, search }) {
+  try {
+    if (!national || Date.now() > nationalUntil) {
+      national = await alertRow(env, "index");
+      nationalUntil = Date.now() + 60000;
+    }
+  } catch (e) {
+    console.error("National alerts unavailable", String(e));
+  }
+  if (!national) return null;
+  const { value: index, checked } = national;
+  if (search)
+    return Object.entries(index.towns).map(([code, t]) => [
+      code,
+      t.name,
+      t.state,
+      t.alerts,
+    ]);
+  const known = town && Object.hasOwn(index.towns, town);
+  const wanted = known ? index.towns[town].state : state;
+  const row = /^[A-Z]{2}$/.test(wanted ?? "") && (await alertRow(env, wanted));
+  return alertsView({
+    index,
+    checked,
+    ...(row && { list: { state: wanted, ...row.value } }),
+    ...(row && known && { town }),
+  });
+}
+export async function publishAlerts(env) {
+  const now = new Date().toISOString();
+  const next = await fetchAlerts(
+    (await alertRow(env, "index"))?.value.date ?? "",
+    async () => {
+      const { results } = await env.DB.prepare(
+        "SELECT * FROM alerts WHERE name<>'index'",
+      ).all();
+      return Object.fromEntries(
+        results.map((row) => [row.name, JSON.parse(row.payload)]),
+      );
+    },
+    townNames,
+  );
+  if (!next)
+    await env.DB.prepare("UPDATE alerts SET refreshed=? WHERE name='index'")
+      .bind(now)
+      .run();
+  else {
+    const save = env.DB.prepare(
+      "INSERT OR REPLACE INTO alerts(name,refreshed,payload) VALUES(?,?,?)",
+    );
+    // One batch, so a page never mixes two files.
+    await env.DB.batch(
+      Object.entries({ ...next.states, index: next.index }).map(
+        ([name, value]) => save.bind(name, now, JSON.stringify(value)),
+      ),
+    );
+  }
+  nationalUntil = 0;
+}
 export async function publish(env, key) {
   const data = await read(env),
     old = data[key];
@@ -167,7 +240,12 @@ export default {
       if (key) await publish(env, key);
     } finally {
       // Shares the daily run, because accounts can have a limit on schedules.
-      if (key === "gdp") await publish(env, "agreements");
+      if (key === "gdp")
+        try {
+          await publish(env, "agreements");
+        } finally {
+          await publishAlerts(env);
+        }
     }
   },
   async fetch(req, env, ctx) {
@@ -223,7 +301,7 @@ export default {
       );
     const wanted =
       researchRoutes[path]?.code ||
-      (path === "/municipal-audits" && "BR") ||
+      (path.startsWith("/municipal-") && "BR") ||
       u.searchParams.get("country") ||
       req.cf?.country;
     const geo = Object.hasOwn(names, wanted) ? wanted : "US";
@@ -238,6 +316,16 @@ export default {
         await audits(env, u.searchParams.get("town")?.slice(0, 40)),
         { headers: { "Cache-Control": "private,max-age=60" } },
       );
+    const place = {
+      town: u.searchParams.get("town")?.slice(0, 40),
+      state: u.searchParams.get("state")?.slice(0, 3).toUpperCase(),
+    };
+    if (path === "/api/municipal-alerts") {
+      const search = u.searchParams.has("search");
+      return Response.json(await alerts(env, { ...place, search }), {
+        headers: { "Cache-Control": "private,max-age=60" },
+      });
+    }
     if (path === "/api/feeds")
       return Response.json(await feeds(env, code), {
         headers: { "Cache-Control": "private,max-age=60" },
@@ -250,6 +338,13 @@ export default {
         "text/html",
         404,
       );
+    const flagged =
+      path === "/municipal-alerts" ? await alerts(env, place) : undefined;
+    const flaggedPlace = flagged?.town
+      ? flagged.town.name + ", " + flagged.town.state + " · "
+      : flagged?.state
+        ? flagged.state.state + " · "
+        : "";
     const meta = Object.fromEntries(
       languages.map((l) => {
         const { names, tr, pt, url } = forLanguage(l);
@@ -264,7 +359,7 @@ export default {
                 (pt
                   ? " · Relógio de tributos e arrecadação anual"
                   : " tax clock and annual revenue")
-              : tr(titles[path] || routeNames[path]);
+              : flaggedPlace + tr(titles[path] || routeNames[path]);
         const description = directory[path]
           ? pt
             ? "Consulte a arrecadação anual e as estimativas de tributos de hoje. País ou território · " +
@@ -328,6 +423,7 @@ export default {
       ...((researchRoutes[path]?.section ?? path) === "/municipal-audits" && {
         audits: await audits(env, researchRoutes[path]?.town),
       }),
+      ...(flagged !== undefined && { alerts: flagged }),
       indicator: u.searchParams.get("indicator")?.slice(0, 24),
       yearFilter: u.searchParams.get("year")?.slice(0, 4),
       ...(await feeds(env, code)),

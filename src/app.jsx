@@ -25,6 +25,7 @@ import { PublicOutcomes } from "./public-outcomes.jsx";
 import { SalaryComparison } from "./salary.jsx";
 import { MunicipalAudits } from "./municipal.jsx";
 import { towns } from "./municipal.js";
+import { MunicipalAlerts } from "./alerts.jsx";
 export const nav = {
   "/": "Clock",
   "/debt": "National debt",
@@ -46,6 +47,7 @@ export const pages = {
   "/efficiency": Efficiency,
   "/public-outcomes": PublicOutcomes,
   "/municipal-audits": MunicipalAudits,
+  "/municipal-alerts": MunicipalAlerts,
   "/history": History,
   "/hidden-tax": Hidden,
   "/sources": Sources,
@@ -58,6 +60,7 @@ export const routeNames = {
   "/efficiency": "Government efficiency",
   "/public-outcomes": "Public Outcomes",
   "/municipal-audits": "Municipal audits",
+  "/municipal-alerts": "Municipal alerts",
   "/hidden-tax": "Hidden tax calculator",
 };
 export const directory = Object.fromEntries(codes.map((k) => [link(k), k]));
@@ -131,6 +134,7 @@ function Shell({
   payrollState,
   portfolio,
   audits,
+  alerts,
   indicator,
   yearFilter,
   path,
@@ -258,8 +262,8 @@ function Shell({
             />
             <Picker
               code={code}
-              // The audits cover Brazil only, so a country choice opens its clock.
-              path={section === "/municipal-audits" ? "/" : section}
+              // These pages cover Brazil only, so a country choice opens its clock.
+              path={section.startsWith("/municipal-") ? "/" : section}
               list={restricted.includes(section) ? supported : codes}
             />
           </div>
@@ -301,6 +305,7 @@ function Shell({
           payrollState={payrollState}
           portfolio={portfolio}
           audits={audits}
+          alerts={alerts}
           town={researchRoutes[path]?.town}
           temporary={researchRoutes[path]?.temporary}
           {...feeds}
@@ -323,6 +328,7 @@ function Shell({
           <a href={href("/efficiency")}>{tr("Government efficiency")}</a>
           <a href={href("/public-outcomes")}>{tr("Public Outcomes")}</a>
           <a href={url("/municipal-audits")}>{tr("Municipal audits")}</a>
+          <a href={url("/municipal-alerts")}>{tr("Municipal alerts")}</a>
           <a href={href("/sources")}>{tr("Method & sources")}</a>
           <a href={url("/sitemap")}>{tr("Site map")}</a>
         </div>

@@ -76,26 +76,22 @@ async function* unzip(body) {
 }
 
 const cells = (line) => line.trim().replace(/^"|"$/g, "").split('";"');
-const amount = (text) => Number(text.replaceAll(".", "").replace(",", "."));
-const iso = (text) => text.split("/").reverse().join("-") || null;
+export const amount = (text) =>
+  Number(text.replaceAll(".", "").replace(",", "."));
+export const iso = (text) => text.split("/").reverse().join("-") || null;
 
-export async function readAgreements(body, wanted) {
-  const numbers = new Set(wanted),
-    rows = {},
-    decoder = new TextDecoder("latin1");
+// Calls take(row, columns) for each agreement. `skip` can drop a line early,
+// from its number alone, because the file has more than 600,000 lines.
+export async function scan(body, names, take, skip = () => false) {
+  const decoder = new TextDecoder("latin1");
   let columns,
     rest = "";
-  function take(line) {
+  function read(line) {
     if (!columns) {
-      const names = cells(line);
+      const header = cells(line);
       columns = Object.fromEntries(
-        Object.entries({
-          status: "SITUAÇÃO CONVÊNIO",
-          value: "VALOR CONVÊNIO",
-          released: "VALOR LIBERADO",
-          end: "DATA FINAL VIGÊNCIA",
-        }).map(([key, name]) => {
-          const index = names.indexOf(name);
+        Object.entries(names).map(([key, name]) => {
+          const index = header.indexOf(name);
           if (index < 0) throw Error("Missing column " + name);
           return [key, index];
         }),
@@ -103,21 +99,37 @@ export async function readAgreements(body, wanted) {
       return;
     }
     const number = line.slice(1, line.indexOf('"', 1));
-    if (!numbers.has(number)) return;
-    const row = cells(line);
-    rows[number] = {
-      status: row[columns.status],
-      value: amount(row[columns.value]),
-      released: amount(row[columns.released]),
-      end: iso(row[columns.end]),
-    };
+    if (number && !skip(number)) take(number, cells(line), columns);
   }
   for await (const bytes of unzip(body)) {
     const lines = (rest + decoder.decode(bytes, { stream: true })).split("\n");
     rest = lines.pop();
-    lines.forEach(take);
+    lines.forEach(read);
   }
-  if (rest) take(rest);
+  if (rest) read(rest);
+}
+
+export async function readAgreements(body, wanted) {
+  const numbers = new Set(wanted),
+    rows = {};
+  await scan(
+    body,
+    {
+      status: "SITUAÇÃO CONVÊNIO",
+      value: "VALOR CONVÊNIO",
+      released: "VALOR LIBERADO",
+      end: "DATA FINAL VIGÊNCIA",
+    },
+    (number, row, at) => {
+      rows[number] = {
+        status: row[at.status],
+        value: amount(row[at.value]),
+        released: amount(row[at.released]),
+        end: iso(row[at.end]),
+      };
+    },
+    (number) => !numbers.has(number),
+  );
   const missing = wanted.filter(
     (n) => !rows[n]?.status || !Number.isFinite(rows[n].value),
   );
@@ -138,16 +150,26 @@ export function merge(old, date, rows) {
   return { date, rows, changes: [...changes, ...old.changes] };
 }
 
-export async function fetchMunicipal(old, wanted, get = fetch) {
+// The newest file, or null when `date` is already the newest.
+export async function download(date, get = fetch) {
   const index = await get(page, {
     headers,
     signal: AbortSignal.timeout(30000),
   });
   if (!index.ok) throw Error("Open data page " + index.status);
-  const date = latest(await index.text());
-  if (date < old.date) throw Error("Older file than the one already read");
-  if (date === old.date && wanted.every((n) => old.rows[n])) return old;
-  const file = await get(archive(date.replaceAll("-", "")), { headers });
+  const next = latest(await index.text());
+  if (next < date) throw Error("Older file than the one already read");
+  if (next === date) return null;
+  const file = await get(archive(next.replaceAll("-", "")), { headers });
   if (!file.ok) throw Error("Agreements file " + file.status);
-  return merge(old, date, await readAgreements(file.body, wanted));
+  return { date: next, body: file.body };
+}
+
+export async function fetchMunicipal(old, wanted, get) {
+  // A town added later has no row yet, so the same file is read again.
+  const complete = wanted.every((n) => old.rows[n]);
+  const file = await download(complete ? old.date : "", get);
+  if (!file) return old;
+  if (file.date < old.date) throw Error("Older file than the one already read");
+  return merge(old, file.date, await readAgreements(file.body, wanted));
 }

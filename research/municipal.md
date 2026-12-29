@@ -55,3 +55,16 @@ Once a day `src/municipal-feed.js` reads the date of the newest file on the open
 ## Updating
 
 Run `python3 scripts/municipal.py agreements.csv` with the unzipped open file. A directory with saved reports is accepted as a second argument. `tests/municipal.test.js` checks the data, the grouping and the live check without a network.
+
+## National alerts
+
+The page `/municipal-alerts` applies fixed rules to every agreement signed by a town hall. The rules are in `src/alerts.js`.
+
+- **Who is included.** Only rows whose `TIPO CONVENENTE` is `Administração Pública Municipal`. The column `TIPO ENTE CONVENENTE` also calls charities, companies and people “Municipal”, so it is not used. Rows with no state, or with `EX` for abroad, are left out.
+- **Rules.** Money was released and the status is `INADIMPLENTE`, `INADIMPLÊNCIA SUSPENSA` or `PRESTAÇÃO DE CONTAS REJEITADA`. Or the agreement ended over five years before the date of the file and its accounts are still pending or under review.
+- **Not included.** Many agreements that ended long ago still have the status `NORMAL` or `ADIMPLENTE`. They get no alert, because the file does not say whether the accounts were settled.
+- **Result for the file of 2026-12-11.** 432,660 agreements in 5,568 towns, R$ 152.4 billion released. 18,121 have an alert, worth R$ 7.1 billion released. That is the full amount of those agreements, not a loss.
+- **Check.** A separate Python count from the raw CSV gave the same number of agreements and alerts in every town, and the same total. Fifty alerts drawn by hash matched the CSV on status, amount, date and agency. This shows the file was read correctly. It does not show that each pending issue is real.
+- **Storage.** The totals and one list for each state are in the D1 table `alerts`, apart from `feeds`, because `feeds` is read whole for every page. Apply `schema.sql` before the first release. The page says so while the table is empty, and the daily run fills it. There is no bundled copy.
+- **Changes.** When a newer file arrives, new alerts, changes of status and agreements that left the file are stored for each state, up to 500.
+- **Names and map.** `scripts/town-names.py` and `scripts/brazil-map.js` rebuild them from IBGE. Thirty-one towns whose names differ between the two sources keep the name in the file, without accents.

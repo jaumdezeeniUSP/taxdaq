@@ -5,9 +5,9 @@ import { External, Note, SourceList, Switch } from "./common.jsx";
 import { order, step } from "./municipal.js";
 
 const reportUrl = (id) => "https://eaud.cgu.gov.br/relatorios/download/" + id;
-const agreementUrl = (number) =>
+export const agreementUrl = (number) =>
   "https://portaldatransparencia.gov.br/convenios/" + number;
-const openData =
+export const openData =
   "https://portaldatransparencia.gov.br/download-de-dados/convenios";
 
 const ministries = {
@@ -30,7 +30,7 @@ const ministries = {
   56000: ["Cities", "Cidades"],
 };
 
-function useText() {
+export function useText() {
   const locale = useLocale();
   const { pt, lang, num } = locale;
   const t = (en, br) => (pt ? br : en);
@@ -112,8 +112,8 @@ function useText() {
 }
 
 // Keeps an open page current. A failed request is tried again a minute later.
-function useLive(initial, town) {
-  const [audits, setAudits] = useState(initial);
+export function useLive(initial, address) {
+  const [data, setData] = useState(initial);
   useEffect(() => {
     let last = Date.now(),
       busy = false;
@@ -122,12 +122,12 @@ function useLive(initial, town) {
       if (document.hidden || busy || Date.now() - last < 900000) return;
       busy = true;
       try {
-        const response = await fetch(
-          "/api/municipal-audits" + (town ? "?town=" + town : ""),
-          { cache: "no-store", signal: abort.signal },
-        );
+        const response = await fetch(address, {
+          cache: "no-store",
+          signal: abort.signal,
+        });
         if (response.ok) {
-          setAudits(await response.json());
+          setData((await response.json()) ?? initial);
           last = Date.now();
         }
       } catch {
@@ -142,14 +142,17 @@ function useLive(initial, town) {
       clearInterval(timer);
       document.removeEventListener("visibilitychange", update);
     };
-  }, [town]);
-  return audits;
+  }, [address]);
+  return data;
 }
 
 const followed = ({ findings, steps }) => findings - steps.none;
 
 export function MunicipalAudits({ audits: initial, town }) {
-  const audits = useLive(initial, town);
+  const audits = useLive(
+    initial,
+    "/api/municipal-audits" + (town ? "?town=" + town : ""),
+  );
   return (
     <div className="muni">
       {town ? (
@@ -163,7 +166,7 @@ export function MunicipalAudits({ audits: initial, town }) {
 }
 
 function Index({ audits }) {
-  const { t, num } = useText();
+  const { t, num, url } = useText();
   const { list } = audits;
   const steps = Object.fromEntries(
     order.map((key) => [key, list.reduce((sum, x) => sum + x.steps[key], 0)]),
@@ -214,6 +217,14 @@ function Index({ audits }) {
         <Breakdown steps={steps} total={total} keys={order} />
       </section>
       <Towns list={list} />
+      <p>
+        <a href={url("/municipal-alerts")}>
+          {t(
+            "See the federal agreements worth checking in all of Brazil",
+            "Veja os convênios federais que merecem ser conferidos no Brasil inteiro",
+          )}
+        </a>
+      </p>
       <Changes audits={audits} />
     </>
   );
@@ -440,7 +451,7 @@ function Item({ item, town, open }) {
   );
 }
 
-function Freshness({ audits }) {
+export function Freshness({ audits }) {
   const { t, day, moment } = useText();
   return (
     <p className="muni-fresh">
@@ -459,7 +470,7 @@ function Freshness({ audits }) {
   );
 }
 
-function Figures({ items }) {
+export function Figures({ items }) {
   return (
     <dl className="muni-figures">
       {items.map(([value, label]) => (
