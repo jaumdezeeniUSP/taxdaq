@@ -1,0 +1,444 @@
+{
+ "date": "2026-12-11",
+ "rows": {
+  "382406": {
+   "status": "CONCLUÍDO",
+   "value": 144000,
+   "released": 144000,
+   "end": "2001-02-26"
+  },
+  "382407": {
+   "status": "CONCLUÍDO",
+   "value": 387000,
+   "released": 387000,
+   "end": "2001-09-27"
+  },
+  "382408": {
+   "status": "CONCLUÍDO",
+   "value": 89935,
+   "released": 89935,
+   "end": "2001-01-16"
+  },
+  "385094": {
+   "status": "CONCLUÍDO",
+   "value": 247500,
+   "released": 247500,
+   "end": "2001-05-28"
+  },
+  "386498": {
+   "status": "CONCLUÍDO",
+   "value": 630000,
+   "released": 630000,
+   "end": "2002-05-01"
+  },
+  "395622": {
+   "status": "INADIMPLÊNCIA SUSPENSA",
+   "value": 2660466.33,
+   "released": 2660466.33,
+   "end": "2008-07-31"
+  },
+  "395623": {
+   "status": "ARQUIVADO",
+   "value": 2145146.32,
+   "released": 2145146.32,
+   "end": "2008-07-31"
+  },
+  "395624": {
+   "status": "INADIMPLÊNCIA SUSPENSA",
+   "value": 862635.47,
+   "released": 861898,
+   "end": "2008-07-31"
+  },
+  "404743": {
+   "status": "CONCLUÍDO",
+   "value": 150000,
+   "released": 150000,
+   "end": "2008-12-31"
+  },
+  "406720": {
+   "status": "CONCLUÍDO",
+   "value": 400000,
+   "released": 400000,
+   "end": "2002-06-11"
+  },
+  "406811": {
+   "status": "CONCLUÍDO",
+   "value": 2730195.43,
+   "released": 1730195.43,
+   "end": "2004-07-31"
+  },
+  "408713": {
+   "status": "INADIMPLÊNCIA SUSPENSA",
+   "value": 3141138,
+   "released": 3141138,
+   "end": "2006-08-02"
+  },
+  "408714": {
+   "status": "INADIMPLÊNCIA SUSPENSA",
+   "value": 3200000,
+   "released": 3200000,
+   "end": "2006-12-04"
+  },
+  "418793": {
+   "status": "CONCLUÍDO",
+   "value": 80000,
+   "released": 80000,
+   "end": "2002-08-05"
+  },
+  "419056": {
+   "status": "CONCLUÍDO",
+   "value": 100000,
+   "released": 100000,
+   "end": "2006-06-30"
+  },
+  "439863": {
+   "status": "INADIMPLÊNCIA SUSPENSA",
+   "value": 45000,
+   "released": 45000,
+   "end": "2003-01-03"
+  },
+  "443013": {
+   "status": "CONCLUÍDO",
+   "value": 1290596.01,
+   "released": 1290596.01,
+   "end": "2005-09-26"
+  },
+  "446751": {
+   "status": "CONCLUÍDO",
+   "value": 3800000,
+   "released": 3800000,
+   "end": "2004-04-10"
+  },
+  "450663": {
+   "status": "CONCLUÍDO",
+   "value": 1100000,
+   "released": 1100000,
+   "end": "2004-04-23"
+  },
+  "450934": {
+   "status": "CONCLUÍDO",
+   "value": 200000,
+   "released": 200000,
+   "end": "2004-05-12"
+  },
+  "453368": {
+   "status": "CONCLUÍDO",
+   "value": 12531143,
+   "released": 5373909,
+   "end": "2006-04-21"
+  },
+  "455139": {
+   "status": "CONCLUÍDO",
+   "value": 646380,
+   "released": 646380,
+   "end": "2004-11-08"
+  },
+  "455718": {
+   "status": "CONCLUÍDO",
+   "value": 80000,
+   "released": 80000,
+   "end": "2003-10-19"
+  },
+  "467989": {
+   "status": "INADIMPLÊNCIA SUSPENSA",
+   "value": 188912.42,
+   "released": 188912.42,
+   "end": "2004-04-25"
+  },
+  "467990": {
+   "status": "CONCLUÍDO",
+   "value": 102000,
+   "released": 102000,
+   "end": "2004-01-21"
+  },
+  "471055": {
+   "status": "INADIMPLÊNCIA SUSPENSA",
+   "value": 1700000,
+   "released": 1360000,
+   "end": "2011-05-16"
+  },
+  "473097": {
+   "status": "CONCLUÍDO",
+   "value": 1166961,
+   "released": 1166961,
+   "end": "2003-07-21"
+  },
+  "484847": {
+   "status": "CONCLUÍDO",
+   "value": 10440,
+   "released": 10440,
+   "end": "2004-07-17"
+  },
+  "486572": {
+   "status": "CONCLUÍDO",
+   "value": 50000,
+   "released": 50000,
+   "end": "2004-07-01"
+  },
+  "487014": {
+   "status": "INADIMPLÊNCIA SUSPENSA",
+   "value": 612000,
+   "released": 612000,
+   "end": "2006-03-04"
+  },
+  "487139": {
+   "status": "CONCLUÍDO",
+   "value": 224484.27,
+   "released": 224484.27,
+   "end": "2004-12-19"
+  },
+  "487245": {
+   "status": "CONCLUÍDO",
+   "value": 440000,
+   "released": 440000,
+   "end": "2004-12-23"
+  },
+  "487724": {
+   "status": "CONCLUÍDO",
+   "value": 49920,
+   "released": 49920,
+   "end": "2004-11-10"
+  },
+  "488068": {
+   "status": "CONCLUÍDO",
+   "value": 121635.36,
+   "released": 121635.36,
+   "end": "2004-05-02"
+  },
+  "490434": {
+   "status": "CONCLUÍDO",
+   "value": 381941.95,
+   "released": 381941.95,
+   "end": "2008-08-16"
+  },
+  "490850": {
+   "status": "CONCLUÍDO",
+   "value": 190000,
+   "released": 190000,
+   "end": "2005-02-27"
+  },
+  "491423": {
+   "status": "CONCLUÍDO",
+   "value": 7700,
+   "released": 7700,
+   "end": "2008-10-31"
+  },
+  "494923": {
+   "status": "CONCLUÍDO",
+   "value": 476012,
+   "released": 476012,
+   "end": "2005-06-19"
+  },
+  "497613": {
+   "status": "INADIMPLÊNCIA SUSPENSA",
+   "value": 1500000,
+   "released": 600000,
+   "end": "2011-05-01"
+  },
+  "498957": {
+   "status": "CONCLUÍDO",
+   "value": 108000,
+   "released": 108000,
+   "end": "2005-03-16"
+  },
+  "499115": {
+   "status": "CONCLUÍDO",
+   "value": 108000,
+   "released": 108000,
+   "end": "2006-03-31"
+  },
+  "499448": {
+   "status": "CONCLUÍDO",
+   "value": 82800,
+   "released": 82800,
+   "end": "2004-12-31"
+  },
+  "503002": {
+   "status": "CONCLUÍDO",
+   "value": 32000,
+   "released": 32000,
+   "end": "2005-12-22"
+  },
+  "503844": {
+   "status": "CONCLUÍDO",
+   "value": 560000,
+   "released": 560000,
+   "end": "2007-12-21"
+  },
+  "504179": {
+   "status": "CONCLUÍDO",
+   "value": 120000,
+   "released": 120000,
+   "end": "2005-07-02"
+  },
+  "505640": {
+   "status": "CONCLUÍDO",
+   "value": 71902.2,
+   "released": 71902.2,
+   "end": "2006-01-22"
+  },
+  "506281": {
+   "status": "CONCLUÍDO",
+   "value": 520000,
+   "released": 520000,
+   "end": "2007-09-01"
+  },
+  "507060": {
+   "status": "CONCLUÍDO",
+   "value": 701970.37,
+   "released": 0,
+   "end": "2006-06-30"
+  },
+  "508540": {
+   "status": "CONCLUÍDO",
+   "value": 100000,
+   "released": 100000,
+   "end": "2006-06-30"
+  },
+  "508680": {
+   "status": "CONCLUÍDO",
+   "value": 120000,
+   "released": 120000,
+   "end": "2006-07-31"
+  },
+  "509028": {
+   "status": "CONCLUÍDO",
+   "value": 50000,
+   "released": 50000,
+   "end": "2008-04-30"
+  },
+  "509615": {
+   "status": "CONCLUÍDO",
+   "value": 192000,
+   "released": 192000,
+   "end": "2005-10-24"
+  },
+  "516391": {
+   "status": "CONCLUÍDO",
+   "value": 900000,
+   "released": 900000,
+   "end": "2008-04-30"
+  },
+  "517135": {
+   "status": "EXCLUÍDO",
+   "value": 70000,
+   "released": 0,
+   "end": "2009-12-31"
+  },
+  "518090": {
+   "status": "CONCLUÍDO",
+   "value": 2000000,
+   "released": 2000000,
+   "end": "2007-09-30"
+  },
+  "518386": {
+   "status": "CONCLUÍDO",
+   "value": 115000,
+   "released": 115000,
+   "end": "2006-12-31"
+  },
+  "519220": {
+   "status": "INADIMPLÊNCIA SUSPENSA",
+   "value": 80000,
+   "released": 80000,
+   "end": "2006-06-19"
+  },
+  "524644": {
+   "status": "CONCLUÍDO",
+   "value": 180000,
+   "released": 180000,
+   "end": "2007-12-09"
+  },
+  "525173": {
+   "status": "CONCLUÍDO",
+   "value": 75000,
+   "released": 75000,
+   "end": "2007-02-26"
+  },
+  "528887": {
+   "status": "CONCLUÍDO",
+   "value": 150000,
+   "released": 150000,
+   "end": "2007-11-30"
+  },
+  "530268": {
+   "status": "ARQUIVADO",
+   "value": 75526.6,
+   "released": 75526.6,
+   "end": "2007-04-01"
+  },
+  "533131": {
+   "status": "CONCLUÍDO",
+   "value": 40000,
+   "released": 40000,
+   "end": "2008-06-30"
+  },
+  "535950": {
+   "status": "ARQUIVADO",
+   "value": 83170.08,
+   "released": 83170.08,
+   "end": "2007-05-05"
+  },
+  "536630": {
+   "status": "CONCLUÍDO",
+   "value": 97500,
+   "released": 97500,
+   "end": "2010-11-30"
+  },
+  "544536": {
+   "status": "CONCLUÍDO",
+   "value": 144279,
+   "released": 144279,
+   "end": "2006-07-01"
+  },
+  "548647": {
+   "status": "CONCLUÍDO",
+   "value": 100000,
+   "released": 100000,
+   "end": "2007-06-16"
+  },
+  "551232": {
+   "status": "CONCLUÍDO",
+   "value": 39000,
+   "released": 39000,
+   "end": "2006-12-31"
+  },
+  "551322": {
+   "status": "CONCLUÍDO",
+   "value": 97500,
+   "released": 97500,
+   "end": "2006-12-31"
+  },
+  "576844": {
+   "status": "CONCLUÍDO",
+   "value": 58500,
+   "released": 58500,
+   "end": "2007-12-31"
+  },
+  "583564": {
+   "status": "CONCLUÍDO",
+   "value": 117000,
+   "released": 117000,
+   "end": "2012-01-20"
+  },
+  "584595": {
+   "status": "CONCLUÍDO",
+   "value": 120000,
+   "released": 120000,
+   "end": "2011-02-20"
+  },
+  "598182": {
+   "status": "INADIMPLÊNCIA SUSPENSA",
+   "value": 1050229.19,
+   "released": 1050229.19,
+   "end": "2013-06-15"
+  },
+  "618025": {
+   "status": "CONCLUÍDO",
+   "value": 125000,
+   "released": 125000,
+   "end": "2009-03-28"
+  }
+ },
+ "changes": []
+}

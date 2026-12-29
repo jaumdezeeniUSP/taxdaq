@@ -30,10 +30,14 @@ import daily from "./data/daily.json";
 import gdp from "./data/gdp.json";
 import impostometro from "./data/impostometro.json";
 import { fetchGDP, fetchCounter } from "./src/current.js";
+import municipal from "./data/municipal.json";
+import agreements from "./data/agreements.json";
+import { fetchMunicipal } from "./src/municipal-feed.js";
+import { view } from "./src/municipal.js";
 import manifest from "./dist/.vite/manifest.json";
 const client = manifest["src/client.jsx"];
 const host = "https://taxdaq.org";
-const fallback = { clocks, daily, gdp, impostometro, spending },
+const fallback = { clocks, daily, gdp, impostometro, spending, agreements },
   paths = [
     ...Object.keys(routeNames),
     ...Object.keys(directory),
@@ -47,6 +51,7 @@ const titles = {
   "/correlation": "Efficiency",
   "/history": "History of taxation and temporary taxes",
   "/sources": "Tax data sources and methodology",
+  "/municipal-audits": "What happened after the audit?",
 };
 const boot = new Set();
 let cached,
@@ -107,6 +112,10 @@ async function feeds(env, code) {
     updated: data.updated,
   };
 }
+async function audits(env, town) {
+  const { agreements, updated } = await read(env);
+  return view(municipal, agreements, updated.agreements ?? null, town);
+}
 export async function publish(env, key) {
   const data = await read(env),
     old = data[key];
@@ -117,7 +126,9 @@ export async function publish(env, key) {
         ? await fetchGDP(data.clocks, old)
         : key === "spending"
           ? await fetchSpending(old)
-          : await refresh(key);
+          : key === "agreements"
+            ? await fetchMunicipal(old, Object.keys(municipal.agreements))
+            : await refresh(key);
   if (key === "impostometro" && next.stamp < old.stamp)
     throw Error("Old counter observation");
   if (key === "daily" && next[0][0] < old[0][0]) throw Error("Old report");
@@ -152,7 +163,12 @@ export default {
       "0 * * * *": "impostometro",
     };
     const key = jobs[controller.cron];
-    if (key) await publish(env, key);
+    try {
+      if (key) await publish(env, key);
+    } finally {
+      // Shares the daily run, because accounts can have a limit on schedules.
+      if (key === "gdp") await publish(env, "agreements");
+    }
   },
   async fetch(req, env, ctx) {
     const u = new URL(req.url),
@@ -207,6 +223,7 @@ export default {
       );
     const wanted =
       researchRoutes[path]?.code ||
+      (path === "/municipal-audits" && "BR") ||
       u.searchParams.get("country") ||
       req.cf?.country;
     const geo = Object.hasOwn(names, wanted) ? wanted : "US";
@@ -216,6 +233,11 @@ export default {
     const country = debtData.countries[code];
     if (path === "/api/debt-news")
       return debtNews(req, code, country.bank, names[code].name);
+    if (path === "/api/municipal-audits")
+      return Response.json(
+        await audits(env, u.searchParams.get("town")?.slice(0, 40)),
+        { headers: { "Cache-Control": "private,max-age=60" } },
+      );
     if (path === "/api/feeds")
       return Response.json(await feeds(env, code), {
         headers: { "Cache-Control": "private,max-age=60" },
@@ -234,7 +256,7 @@ export default {
         const heading = researchRoutes[path]?.temporary
           ? tr("Temporary Taxes That Became Permanent")
           : researchRoutes[path]
-            ? names[code].name +
+            ? (researchRoutes[path].place ?? names[code].name) +
               " · " +
               tr(titles[researchRoutes[path].section])
             : directory[path]
@@ -302,6 +324,9 @@ export default {
       }),
       ...(path === "/public-outcomes" && {
         portfolio: portfolio((await read(env)).spending, code),
+      }),
+      ...((researchRoutes[path]?.section ?? path) === "/municipal-audits" && {
+        audits: await audits(env, researchRoutes[path]?.town),
       }),
       indicator: u.searchParams.get("indicator")?.slice(0, 24),
       yearFilter: u.searchParams.get("year")?.slice(0, 4),

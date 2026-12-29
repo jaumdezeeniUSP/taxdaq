@@ -1,0 +1,4144 @@
+{
+ "checked": "2026-12-29",
+ "towns": [
+  {
+   "slug": "sud-mennucci",
+   "name": "Sud Mennucci",
+   "state": "SP",
+   "report": 867942,
+   "lottery": 27,
+   "audited": 2413361.26,
+   "items": [
+    {
+     "ministry": "22000",
+     "instrument": "CONTRATO DE REPASSE",
+     "amount": 74000.0,
+     "agreement": "517135",
+     "findings": [
+      [
+       "1.1.1",
+       "Recursos Federais transferidos por meio do Contrato de Repasse nº 0171361-68/2004 (SIAFI nº 517135), no entanto, não foram disponibilizados pela Caixa Econômica Federal à prefeitura de Sud Mennucci."
+      ]
+     ]
+    },
+    {
+     "ministry": "22000",
+     "instrument": "CONTRATO DE REPASSE",
+     "amount": null,
+     "agreement": "517135",
+     "findings": [
+      [
+       "1.1.2",
+       "Falta de providências para reconstituição do processo relativo ao Contrato de Repasse nº 0171361-68/2004."
+      ]
+     ]
+    },
+    {
+     "ministry": "26000",
+     "instrument": "FUNDO A FUNDO OU CONCESSãO",
+     "amount": 127362.4,
+     "agreement": null,
+     "findings": [
+      [
+       "2.1.1",
+       "Falta de controles adequados na distribuição dos alimentos às escolas."
+      ]
+     ]
+    },
+    {
+     "ministry": "26000",
+     "instrument": "CONVÊNIO SIAFI 535950",
+     "amount": 84015.88,
+     "agreement": "535950",
+     "findings": [
+      [
+       "2.2.1",
+       "Divergência de valores entre plano de trabalho, prestação de contas e processos envolvendo os recursos do Convênio nº 800452/2005, firmado entre o Fundo Nacional de Desenvolvimento da Educação e a Prefeitura Municipal de Sud Mennucci."
+      ],
+      [
+       "2.2.2",
+       "Realização de despesas após o término da vigência do Convênio nº 800452/2005, firmado entre o Fundo Nacional de Desenvolvimento da Educação e a Prefeitura Municipal de Sud Mennucci."
+      ],
+      [
+       "2.2.3",
+       "Número de propostas válidas em desacordo com determinação da Lei de Licitações."
+      ]
+     ]
+    },
+    {
+     "ministry": "26000",
+     "instrument": "FUNDO A FUNDO OU CONCESSãO",
+     "amount": null,
+     "agreement": null,
+     "findings": [
+      [
+       "2.3.1",
+       "Utilização inadequada dos livros didáticos fornecidos pelo Programa."
+      ],
+      [
+       "2.3.2",
+       "Ausência de equipe técnica/servidor responsável pelo gerenciamento do Programa no município."
+      ],
+      [
+       "2.3.3",
+       "SISCORT não utilizado pela Prefeitura e pelas escolas."
+      ],
+      [
+       "2.3.4",
+       "Inconsistência na operacionalização do Programa."
+      ]
+     ]
+    },
+    {
+     "ministry": "33000",
+     "instrument": null,
+     "amount": null,
+     "agreement": null,
+     "findings": [
+      [
+       "3.1.1",
+       "Inconsistências nos dados cadastrais do registro de óbitos."
+      ]
+     ]
+    },
+    {
+     "ministry": "33000",
+     "instrument": null,
+     "amount": null,
+     "agreement": null,
+     "findings": [
+      [
+       "3.1.2",
+       "Incorreções nos dados cadastrais de aposentados com idade superior a 75 anos."
+      ]
+     ]
+    },
+    {
+     "ministry": "36000",
+     "instrument": "FUNDO A FUNDO OU CONCESSãO",
+     "amount": 678736.0,
+     "agreement": null,
+     "findings": [
+      [
+       "4.1.1",
+       "Falta de realização de curso introdutório."
+      ],
+      [
+       "4.1.2",
+       "Falta de atendimento humanizado."
+      ]
+     ]
+    },
+    {
+     "ministry": "36000",
+     "instrument": "CONVÊNIO SIAFI 548647",
+     "amount": 100000.0,
+     "agreement": "548647",
+     "findings": [
+      [
+       "4.1.3",
+       "Ausência de acompanhamento \"in loco\" do Convênio nº 3435/2005 por parte do órgão concedente dos recursos."
+      ]
+     ]
+    },
+    {
+     "ministry": "36000",
+     "instrument": "FUNDO A FUNDO OU CONCESSãO",
+     "amount": 83870.47,
+     "agreement": null,
+     "findings": [
+      [
+       "4.2.1",
+       "Divergência entre a quantidade de medicamentos enviada pela Fundação para o Remédio Popular - FURP e a quantidade registrada na entrada da Farmácia Municipal, ausência de registro de entrada de medicamentos e conseqüente fragilização do controle de estoque."
+      ],
+      [
+       "4.2.2",
+       "Deficiência na comprovação da realização da contrapartida municipal e de utilização dos recursos recebidos do Ministério da Saúde."
+      ],
+      [
+       "4.2.3",
+       "Deficiência na comprovação da utilização de recursos recebidos do Ministério da Saúde para a aquisição de medicamentos."
+      ],
+      [
+       "4.2.4",
+       "Divergência entre o registro de estoque e a contagem física de medicamentos."
+      ],
+      [
+       "4.2.5",
+       "Existência de medicamentos básicos com prazo de validade expirado."
+      ],
+      [
+       "4.2.6",
+       "Existência de registros de descarte de medicamentos básicos com prazo de validade expirado."
+      ],
+      [
+       "4.2.7",
+       "Fragilidades no controle de estoque de medicamentos que podem resultar em desperdício de recursos públicos."
+      ],
+      [
+       "4.2.8",
+       "Falta de medicamento na Farmácia Municipal."
+      ]
+     ]
+    },
+    {
+     "ministry": "41000",
+     "instrument": null,
+     "amount": null,
+     "agreement": null,
+     "findings": [
+      [
+       "5.1.1",
+       "Implantação do Telecentro Comunitário ainda não realizada, prejudicando a inclusão digital da população."
+      ],
+      [
+       "5.1.2",
+       "Inadequação do local onde será implantado o Telecentro Comunitário."
+      ],
+      [
+       "5.1.3",
+       "Ausência da efetivação da criação do Conselho Gestor para o Telecentro Comunitário dificultando o controle social do empreendimento."
+      ]
+     ]
+    },
+    {
+     "ministry": "55000",
+     "instrument": "FUNDO A FUNDO OU CONCESSãO",
+     "amount": null,
+     "agreement": null,
+     "findings": [
+      [
+       "6.1.1",
+       "Inexistência de conta bancária específica para a movimentação de recursos do FMAS - Fundo Municipal de Assistência Social."
+      ]
+     ]
+    },
+    {
+     "ministry": "55000",
+     "instrument": "FUNDO A FUNDO OU CONCESSãO",
+     "amount": 236877.0,
+     "agreement": null,
+     "findings": [
+      [
+       "6.2.1",
+       "Cadastro de beneficiários do Programa Bolsa Família desatualizado."
+      ],
+      [
+       "6.2.2",
+       "Aluno beneficiário com freqüência escolar inferior à estipulada pelo Programa."
+      ],
+      [
+       "6.2.3",
+       "Indícios de renda per capita das famílias beneficiárias acima da elegível para o Programa Bolsa Família."
+      ],
+      [
+       "6.2.4",
+       "Alunos beneficiários do Programa Bolsa Família não localizados nas escolas cadastradas."
+      ]
+     ]
+    },
+    {
+     "ministry": "55000",
+     "instrument": "FUNDO A FUNDO OU CONCESSãO",
+     "amount": 51901.0,
+     "agreement": null,
+     "findings": [
+      [
+       "6.3.1",
+       "Impropriedades nos repasses de recursos a entidade social e deficiências no controle de distribuição de bens às creches municipais."
+      ],
+      [
+       "6.3.2",
+       "Metas de atendimento a criança não atingidas em uma das creches municipais."
+      ]
+     ]
+    },
+    {
+     "ministry": "56000",
+     "instrument": "CONTRATO DE REPASSE",
+     "amount": 41210.0,
+     "agreement": "551232",
+     "findings": [
+      [
+       "7.1.1",
+       "Falta de notificação dos recursos federais recebidos pela Prefeitura."
+      ]
+     ]
+    },
+    {
+     "ministry": "56000",
+     "instrument": "CONTRATO DE REPASSE",
+     "amount": 102960.0,
+     "agreement": "551322",
+     "findings": [
+      [
+       "7.1.2",
+       "Falta de notificação dos recursos federais recebidos pela Prefeitura."
+      ]
+     ]
+    },
+    {
+     "ministry": "56000",
+     "instrument": "CONTRATO DE REPASSE",
+     "amount": 60326.21,
+     "agreement": "576844",
+     "findings": [
+      [
+       "7.1.3",
+       "Atraso na notificação dos recursos federais recebidos pela Prefeitura."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "ribeira",
+   "name": "Ribeira",
+   "state": "SP",
+   "report": 868075,
+   "lottery": 25,
+   "audited": 1946745.34,
+   "items": [
+    {
+     "ministry": "26000",
+     "instrument": null,
+     "amount": 29024.21,
+     "agreement": null,
+     "findings": [
+      [
+       "1.1.1",
+       "Ausência de formalização de processos de Dispensa de Licitação."
+      ],
+      [
+       "1.1.2",
+       "Ausência de pesquisa de preços para serviço de manutenção dos veículos escolares e de transporte de alunos."
+      ]
+     ]
+    },
+    {
+     "ministry": "33000",
+     "instrument": null,
+     "amount": null,
+     "agreement": null,
+     "findings": [
+      [
+       "2.1.1",
+       null
+      ]
+     ]
+    },
+    {
+     "ministry": "36000",
+     "instrument": "FUNDO A FUNDO OU CONCESSãO",
+     "amount": 9659.37,
+     "agreement": null,
+     "findings": [
+      [
+       "3.1.1",
+       "Prefeitura não comprova a totalidade dos gastos com Vigilância em Saúde."
+      ],
+      [
+       "3.1.2",
+       "Prefeitura não comprovou a disponibilização da contrapartida municipal."
+      ]
+     ]
+    },
+    {
+     "ministry": "36000",
+     "instrument": "FUNDO A FUNDO OU CONCESSãO",
+     "amount": 50963.75,
+     "agreement": null,
+     "findings": [
+      [
+       "3.2.1",
+       "O município não elaborou Relatório de Gestão."
+      ],
+      [
+       "3.2.2",
+       "Composição do Conselho Municipal não atende o disposto na Resolução nº 333."
+      ],
+      [
+       "3.2.3",
+       "Falta de autonomia do conselho municipal de saúde em relação ao poder municipal."
+      ],
+      [
+       "3.2.4",
+       "Atuação do Conselho não pôde ser avaliada."
+      ]
+     ]
+    },
+    {
+     "ministry": "36000",
+     "instrument": "FUNDO A FUNDO OU CONCESSãO",
+     "amount": 170186.0,
+     "agreement": null,
+     "findings": [
+      [
+       "3.2.5",
+       "Falta de escovário no consultório odontológico; falta temporária de sala exclusiva para os cuidados básicos e procedimentos."
+      ],
+      [
+       "3.2.6",
+       "Contratação irregular de agentes e profissionais do Programa Saúde da Família."
+      ],
+      [
+       "3.2.7",
+       null
+      ]
+     ]
+    },
+    {
+     "ministry": "36000",
+     "instrument": "CONVÊNIO SIAFI 519220",
+     "amount": 82400.0,
+     "agreement": "519220",
+     "findings": [
+      [
+       "3.2.8",
+       "Modalidade de Licitação não é pertinente ao valor global do objeto licitado"
+      ],
+      [
+       "3.2.9",
+       "Aquisição de equipamento não previsto no Plano de Trabalho Aprovado."
+      ],
+      [
+       "3.2.10",
+       "Aquisição de equipamento com especificações diferentes do Plano de Trabalho Aprovado."
+      ],
+      [
+       "3.2.11",
+       "Equipamentos adquiridos com recursos do convênio não estão sendo utilizados."
+      ],
+      [
+       "3.2.12",
+       "Processadora de Imagens não localizada na Unidade Integrada de Saúde."
+      ]
+     ]
+    },
+    {
+     "ministry": "41000",
+     "instrument": null,
+     "amount": null,
+     "agreement": null,
+     "findings": [
+      [
+       "4.1.1",
+       "Falta de telefones públicos em bairros de Ribeira."
+      ]
+     ]
+    },
+    {
+     "ministry": "49000",
+     "instrument": null,
+     "amount": 48121.77,
+     "agreement": null,
+     "findings": [
+      [
+       "5.1.1",
+       "O agente financeiro vendeu um produto do banco a beneficiários quando da concessão do crédito."
+      ]
+     ]
+    },
+    {
+     "ministry": "49000",
+     "instrument": "CONTRATO DE REPASSE",
+     "amount": 150000.0,
+     "agreement": "404743",
+     "findings": [
+      [
+       "5.1.2",
+       "Parte das ações previstas no Plano de Trabalho do Convênio 404743 (nº SIAFI) não foi realizada."
+      ]
+     ]
+    },
+    {
+     "ministry": "49000",
+     "instrument": "CONTRATO DE REPASSE",
+     "amount": 7777.0,
+     "agreement": "491423",
+     "findings": [
+      [
+       "5.1.3",
+       "O equipamento adquirido com recursos do Convênio 491423 (nº SIAFI) está sendo utilizado para finalidade diversa daquela definida no Plano de Trabalho."
+      ]
+     ]
+    },
+    {
+     "ministry": "55000",
+     "instrument": "FUNDO A FUNDO OU CONCESSãO",
+     "amount": 53920.0,
+     "agreement": null,
+     "findings": [
+      [
+       "6.1.1",
+       "Meta informada em desacordo com a efetivamente executada."
+      ],
+      [
+       "6.1.2",
+       "Pagamento de despesas indevidas com recursos do Piso de Proteção Social Especial de Média Complexidade."
+      ],
+      [
+       "6.1.3",
+       "Beneficiários infreqüentes receberam bolsa em setembro/2007."
+      ],
+      [
+       "6.1.4",
+       "Recursos de pagamento de bolsa sem utilização."
+      ],
+      [
+       "6.1.5",
+       "Impropriedades na movimentação financeira do recurso."
+      ],
+      [
+       "6.1.6",
+       "Falta de aplicação financeira dos recursos do PETI."
+      ],
+      [
+       "6.1.7",
+       "Inobservância de critérios de seleção de beneficiários."
+      ],
+      [
+       "6.1.8",
+       "Más condições das instalações físicas da jornada ampliada."
+      ],
+      [
+       "6.1.9",
+       "Falta de controles formais no estoque de gêneros alimentícios e de materiais de limpeza."
+      ]
+     ]
+    },
+    {
+     "ministry": "55000",
+     "instrument": "FUNDO A FUNDO OU CONCESSãO",
+     "amount": null,
+     "agreement": null,
+     "findings": [
+      [
+       "6.2.1",
+       "Local de atendimento aos beneficiários do BPC não garante acessibilidade aos idosos e portadores de deficiência."
+      ]
+     ]
+    },
+    {
+     "ministry": "55000",
+     "instrument": "FUNDO A FUNDO OU CONCESSãO",
+     "amount": null,
+     "agreement": null,
+     "findings": [
+      [
+       "6.2.2",
+       "CMAS e o CMETI não acessam o Sistema SUAS-WEB."
+      ]
+     ]
+    },
+    {
+     "ministry": "55000",
+     "instrument": "FUNDO A FUNDO OU CONCESSãO",
+     "amount": 599675.0,
+     "agreement": null,
+     "findings": [
+      [
+       "6.3.1",
+       "Existência de cartões retidos por estabelecimento comercial."
+      ],
+      [
+       "6.3.2",
+       "Cadastro desatualizado do Bolsa Família."
+      ],
+      [
+       "6.3.3",
+       "Crianças não localizadas nas escolas constantes do cadastro."
+      ],
+      [
+       "6.3.4",
+       "Alunos com freqüência escolar abaixo de 85%."
+      ],
+      [
+       "6.3.5",
+       "Cartões não entregues pela Caixa. Ausência de comunicação à Prefeitura de cartões não entregues."
+      ],
+      [
+       "6.3.6",
+       "Deficiência na logística de atendimento da Caixa."
+      ],
+      [
+       "6.3.7",
+       "Falta de atuação do Conselho de Controle Social do Bolsa Família."
+      ]
+     ]
+    },
+    {
+     "ministry": "55000",
+     "instrument": "FUNDO A FUNDO OU CONCESSãO",
+     "amount": 25824.0,
+     "agreement": null,
+     "findings": [
+      [
+       "6.4.1",
+       "Meta informada não está sendo executada."
+      ],
+      [
+       "6.4.2",
+       "Pagamento de despesas indevidas com recursos do Piso Social Básico."
+      ],
+      [
+       "6.4.3",
+       "Falta de aplicação financeira dos recursos do PSB."
+      ],
+      [
+       "6.4.4",
+       "Existência de produtos com prazo de validade vencido no estoque da creche."
+      ]
+     ]
+    },
+    {
+     "ministry": "56000",
+     "instrument": "CONTRATO DE REPASSE",
+     "amount": 109716.23,
+     "agreement": "536630",
+     "findings": [
+      [
+       "7.1.1",
+       "Obra paralisada."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "ourem",
+   "name": "Ourém",
+   "state": "PA",
+   "report": 868361,
+   "lottery": 21,
+   "audited": 4991254.4,
+   "items": [
+    {
+     "ministry": "26000",
+     "instrument": null,
+     "amount": 267419.8,
+     "agreement": null,
+     "findings": [
+      [
+       "1.1.1",
+       "Utilização indevida de modalidade de licitação."
+      ],
+      [
+       "1.1.2",
+       "Aquisição de gêneros alimentícios por meio de dispensa indevida de licitação."
+      ],
+      [
+       "1.1.3",
+       "Inconsistências/irregularidades nos processos de aquisição dos produtos alimentícios."
+      ],
+      [
+       "1.1.4",
+       "Falta nutricionista e maior diversificação do cardápio."
+      ],
+      [
+       "1.1.5",
+       "Fraca atuação do Conselho de Alimentação Escolar."
+      ],
+      [
+       "1.1.6",
+       "Falta de merenda e inadequação na armazenagem e no preparo da merenda, especialmente nas escolas situadas na zona rural."
+      ]
+     ]
+    },
+    {
+     "ministry": "26000",
+     "instrument": "FUNDO A FUNDO OU CONCESSãO",
+     "amount": 1468472.64,
+     "agreement": null,
+     "findings": [
+      [
+       "1.2.1",
+       "Pagamento de despesas inelegíveis"
+      ],
+      [
+       "1.2.2",
+       "Pagamento de despesas de exercícios anteriores."
+      ],
+      [
+       "1.2.3",
+       "Realização de despesas com transporte escolar sem licitação."
+      ],
+      [
+       "1.2.4",
+       "Pagamento a maior."
+      ],
+      [
+       "1.2.5",
+       "Ausência de atesto nos documentos comprobatórios das despesas."
+      ],
+      [
+       "1.2.6",
+       "Deficiências controles da Tesouraria da Prefeitura"
+      ],
+      [
+       "1.2.7",
+       "Ausência de informações nos documentos comprobatórios da execução orçamentária e financeira."
+      ],
+      [
+       "1.2.8",
+       "Realização de despesas sem emissão de Notas de Empenho."
+      ],
+      [
+       "1.2.9",
+       "Ausência de registros contábeis"
+      ],
+      [
+       "1.2.10",
+       "Impropriedades nos procedimentos licitatórios."
+      ],
+      [
+       "1.2.11",
+       "Pagamento de remuneração de servidor inferior ao Salário Mínimo."
+      ]
+     ]
+    },
+    {
+     "ministry": "33000",
+     "instrument": null,
+     "amount": null,
+     "agreement": null,
+     "findings": [
+      [
+       "2.1.1",
+       "Descumprimento da obrigação de enviar as informações referentes aos registros de óbitos ao INSS."
+      ]
+     ]
+    },
+    {
+     "ministry": "33000",
+     "instrument": null,
+     "amount": null,
+     "agreement": null,
+     "findings": [
+      [
+       "2.2.1",
+       "Descumprimento das obrigações exigidas pela legislação de custeio da Seguridade Social."
+      ]
+     ]
+    },
+    {
+     "ministry": "36000",
+     "instrument": "CONVÊNIO SIAFI 467990",
+     "amount": 102000.0,
+     "agreement": "467990",
+     "findings": [
+      [
+       "3.1.1",
+       "Pagamento antecipado, sem a correspondente execução do objeto."
+      ],
+      [
+       "3.1.2",
+       "Não comprovação da utilização dos recursos da Aplicação Financeira. Falta de comprovação da sua respectiva devolução."
+      ],
+      [
+       "3.1.3",
+       "Falhas de autuação e execução do processo licitatório."
+      ],
+      [
+       "3.1.4",
+       "O objeto do Convênio não foi realizado totalmente."
+      ],
+      [
+       "3.1.5",
+       "Projeto inadequado dos módulos sanitários, compromentendo a efetividade do programa."
+      ]
+     ]
+    },
+    {
+     "ministry": "36000",
+     "instrument": "CONVÊNIO SIAFI 439863",
+     "amount": 49500.0,
+     "agreement": "439863",
+     "findings": [
+      [
+       "3.1.6",
+       "Indícios de montagem do processo de licitação."
+      ]
+     ]
+    },
+    {
+     "ministry": "36000",
+     "instrument": "CONVÊNIO SIAFI 467989",
+     "amount": 188912.42,
+     "agreement": "467989",
+     "findings": [
+      [
+       "3.1.7",
+       "Pagamento antecipado, sem a correspondente execução do objeto."
+      ],
+      [
+       "3.1.8",
+       "Falta de comprovação do valor total pago."
+      ],
+      [
+       "3.1.9",
+       "Não comprovação da utilização dos recursos da Aplicação Financeira. Falta de comprovação da sua respectiva devolução."
+      ],
+      [
+       "3.1.10",
+       "Indícios de montagem do processo de licitação."
+      ],
+      [
+       "3.1.11",
+       "O objeto do Convênio não foi realizado totalmente."
+      ],
+      [
+       "3.1.12",
+       "Projeto inadequado dos módulos sanitários, comprometendo a efetividade do programa."
+      ]
+     ]
+    },
+    {
+     "ministry": "36000",
+     "instrument": "FUNDO A FUNDO OU CONCESSãO",
+     "amount": 225983.38,
+     "agreement": null,
+     "findings": [
+      [
+       "3.2.1",
+       "Fuga ao Processo Licitatório."
+      ],
+      [
+       "3.2.2",
+       "Notas Fiscais de compras arquivadas com datas rasuradas e incompletas."
+      ],
+      [
+       "3.2.3",
+       "Falta de atesto e de vinculação ao programa no corpo das notas fiscais e recibos de prestação de serviços."
+      ],
+      [
+       "3.2.4",
+       "Atuação deficiente do Conselho Municipal de Saúde."
+      ]
+     ]
+    },
+    {
+     "ministry": "36000",
+     "instrument": "FUNDO A FUNDO OU CONCESSãO",
+     "amount": 20000.0,
+     "agreement": null,
+     "findings": [
+      [
+       "3.2.5",
+       "Falta de equipe de Saúde Bucal nos Postos de Saúde da Família nas localidades de Vila Curuçá e Vila Tupinambás."
+      ],
+      [
+       "3.2.6",
+       "Recibos de pagamentos pela prestação de Serviços de terceiros à Prefeitura sem o devido destaque do cálculo do INSS."
+      ]
+     ]
+    },
+    {
+     "ministry": "36000",
+     "instrument": "FUNDO A FUNDO OU CONCESSãO",
+     "amount": 110000.0,
+     "agreement": null,
+     "findings": [
+      [
+       "3.3.1",
+       "Impropriedades no procedimento licitatório em desacordo com o artigo 38 da Lei 8.666/93."
+      ],
+      [
+       "3.3.2",
+       "Ausência do resultado da pesquisa de preços no processo licitatório."
+      ],
+      [
+       "3.3.3",
+       "Ausência de documentação relativa à regularidade fiscal."
+      ],
+      [
+       "3.3.4",
+       "Descrição do objeto insuficiente e ausência de indicação da quantidade a ser adquirida."
+      ],
+      [
+       "3.3.5",
+       "Aquisição de medicamentos não constantes da relação do edital."
+      ],
+      [
+       "3.3.6",
+       "Irregularidades nos processos licitatórios instaurados no exercício em exame."
+      ],
+      [
+       "3.3.7",
+       "Notas de Entrega de Medicamentos nas Unidades Básicas de Saúde, sem numeração e sem a identificação do recebedor."
+      ],
+      [
+       "3.3.8",
+       "Controle de Estoque deficiente e desatualizado dos medicamentos na Secretaria Municipal de Saúde e Postos de Saúde da Família."
+      ]
+     ]
+    },
+    {
+     "ministry": "55000",
+     "instrument": "FUNDO A FUNDO OU CONCESSãO",
+     "amount": 63660.0,
+     "agreement": null,
+     "findings": [
+      [
+       "4.1.1",
+       "Crianças inscritas no programa continuam trabalhando."
+      ]
+     ]
+    },
+    {
+     "ministry": "55000",
+     "instrument": "EXECUçãO DIRETA",
+     "amount": 2077472.0,
+     "agreement": null,
+     "findings": [
+      [
+       "4.2.1",
+       "Falta de capacitação dos responsáveis técnicos pelo acompanhamento das condicionalidades do Programa Bolsa Família."
+      ],
+      [
+       "4.2.2",
+       "Falta de apuração dos responsáveis e dos valores para ressarcimento ao Erário, referente ao pagamento de benefícios do PBF à famílias com renda familiar mensal per capita superior a R$ 120,00 (cento e vinte reais)."
+      ],
+      [
+       "4.2.3",
+       "Duplicidade cadastral: NIS diferentes e mesmo titular na Folha de Pagamento de maio/2006 do PBF."
+      ],
+      [
+       "4.2.4",
+       "Pagamentos indevidos à famílias residentes em outro Município"
+      ],
+      [
+       "4.2.5",
+       "Fraco desempenho da Vigilância Alimentar e Nutricional - VAN: apenas 52 famílias localizadas na 1ª Vigência de 2006."
+      ],
+      [
+       "4.2.6",
+       "Falta de cumprimento da condicionalidade de frequência escolar."
+      ],
+      [
+       "4.2.7",
+       "Ausência de atuação do conselho de acompanhamento e controle social"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "chuvisca",
+   "name": "Chuvisca",
+   "state": "RS",
+   "report": 868281,
+   "lottery": 22,
+   "audited": 949998.12,
+   "items": [
+    {
+     "ministry": "25000",
+     "instrument": "FUNDO A FUNDO OU CONCESSãO",
+     "amount": 307595.63,
+     "agreement": null,
+     "findings": [
+      [
+       "1.1.1",
+       "Ausência de disponibilização de dossiê relativo a operação ao amparo do PRONAF."
+      ],
+      [
+       "1.1.2",
+       "Ausência de assinaturas em declarações de aptidão relativas a operações realizadas ao amparo do PRONAF."
+      ],
+      [
+       "1.1.3",
+       null
+      ],
+      [
+       "1.1.4",
+       "Ausência de reconhecimento de assinaturas em declarações de aptidão inseridas em dossiês de operações realizadas, constantes da amostra, ao amparo do PRONAF."
+      ],
+      [
+       "1.1.5",
+       "Operações realizadas ao amparo do PRONAF com planejamentos técnicos apresentando resultado anual idêntico."
+      ],
+      [
+       "1.1.6",
+       "Ausência de efetivação do bônus por adimplência em operação ao amparo do PRONAF."
+      ]
+     ]
+    },
+    {
+     "ministry": "26000",
+     "instrument": null,
+     "amount": 33809.4,
+     "agreement": null,
+     "findings": [
+      [
+       "2.1.1",
+       "Inexistência de identificação do PNAE em documentos fiscais comprobatórios de despesa."
+      ],
+      [
+       "2.1.2",
+       "Inexistência de notificação acerca da liberação de recursos por órgãos da administração federal em favor da Prefeitura Municipal."
+      ],
+      [
+       "2.1.3",
+       "Falta de aplicação financeira dos recursos recebidos à conta do PNAE."
+      ],
+      [
+       "2.1.4",
+       "Inexistência e/ou insuficiência de controles de estoque e consumo de alimentos da merenda escolar."
+      ],
+      [
+       "2.1.5",
+       "Aquisição de gêneros não alimentícios com recursos do PNAE."
+      ],
+      [
+       "2.1.6",
+       "Inexistência de registro de acompanhamento e fiscalização do PNAE por parte do Conselho de Alimentação Escolar (CAE)."
+      ]
+     ]
+    },
+    {
+     "ministry": "26000",
+     "instrument": null,
+     "amount": null,
+     "agreement": null,
+     "findings": [
+      [
+       "2.1.7",
+       "Divergência entre as informações constantes no Censo Escolar e aquelas obtidas com base nos diários escolares."
+      ],
+      [
+       "2.1.8",
+       "Inexistência de documentação de identificação de aluno na Escola."
+      ]
+     ]
+    },
+    {
+     "ministry": "26000",
+     "instrument": null,
+     "amount": 4706.7,
+     "agreement": null,
+     "findings": [
+      [
+       "2.2.1",
+       "Falta de identificação do PDDE em documentos comprobatórios de despesa."
+      ],
+      [
+       "2.2.2",
+       "Falta de aplicação financeira dos recursos recebidos à conta do PDDE."
+      ],
+      [
+       "2.2.3",
+       "Falhas na prestação de contas do PDDE."
+      ],
+      [
+       "2.2.4",
+       "Inexistência de notificação acerca da liberação de recursos por órgãos da administração federal em favor da Prefeitura Municipal."
+      ]
+     ]
+    },
+    {
+     "ministry": "26000",
+     "instrument": null,
+     "amount": 62792.52,
+     "agreement": null,
+     "findings": [
+      [
+       "2.2.5",
+       "Falta de identificação do PNATE em documentos fiscais comprobatórios de despesa."
+      ],
+      [
+       "2.2.6",
+       "Falhas na atuação da Equipe Coordenadora do Programa Nacional de Apoio ao Transporte do Escolar (PNATE) no município."
+      ],
+      [
+       "2.2.7",
+       "Falta de aplicação financeira dos recursos recebidos à conta do PNATE."
+      ],
+      [
+       "2.2.8",
+       "Inexistência de notificação acerca da liberação de recursos por órgãos da administração federal em favor da Prefeitura Municipal."
+      ],
+      [
+       "2.2.9",
+       "Veículos escolares com precariedade nas condições de funcionamento."
+      ],
+      [
+       "2.2.10",
+       "Ausência de atuação do CACS-FUNDEF no acompanhamento e controle da execução do PNATE."
+      ]
+     ]
+    },
+    {
+     "ministry": "36000",
+     "instrument": "FUNDO A FUNDO OU CONCESSãO",
+     "amount": 8913.71,
+     "agreement": null,
+     "findings": [
+      [
+       "3.1.1",
+       "Inexistência de Plano Municipal de Saúde para os exercícios de 2004, 2005 e 2006."
+      ],
+      [
+       "3.1.2",
+       "Composição e periodicidade das reuniões do Conselho Municipal de Saúde em desacordo com a legislação."
+      ],
+      [
+       "3.1.3",
+       "Falta de alimentação mensal do banco de dados do SISVAN nos exercícios de 2005 e de 2006."
+      ]
+     ]
+    },
+    {
+     "ministry": "36000",
+     "instrument": "FUNDO A FUNDO OU CONCESSãO",
+     "amount": 1560.0,
+     "agreement": null,
+     "findings": [
+      [
+       "3.1.4",
+       "Extinção do Programa de Agentes Comunitários de Saúde no município; o saldo de recursos do PACS a restituir à União (em razão da não utilização nas atividades-fim do Programa) está pendente de devolução."
+      ]
+     ]
+    },
+    {
+     "ministry": "36000",
+     "instrument": "CONVÊNIO SIAFI 503002",
+     "amount": 82990.0,
+     "agreement": "503002",
+     "findings": [
+      [
+       "3.1.5",
+       "Aquisição de Unidade Móvel de Saúde com especificações e valores diversos do previsto no Plano de Trabalho."
+      ],
+      [
+       "3.1.6",
+       null
+      ]
+     ]
+    },
+    {
+     "ministry": "36000",
+     "instrument": "FUNDO A FUNDO OU CONCESSãO",
+     "amount": 8998.51,
+     "agreement": null,
+     "findings": [
+      [
+       "3.2.1",
+       "Inexistência de controle do estoque e da distribuição de medicamentos; condições físicas inadequadas para a armazenagem desses itens."
+      ],
+      [
+       "3.2.2",
+       "Inexistência de farmacêutico responsável pela dispensação dos medicamentos controlados."
+      ],
+      [
+       "3.2.3",
+       "Ausência de repasses da contrapartida estadual para o Programa de Assistência Farmacêutica Básica nos últimos dezesseis meses."
+      ]
+     ]
+    },
+    {
+     "ministry": "49000",
+     "instrument": "CONTRATO DE REPASSE",
+     "amount": 234820.2,
+     "agreement": null,
+     "findings": [
+      [
+       "4.1.1",
+       "Inexistência ou ausência de fixação de placa indicativa do apoio do Banco da Terra em imóveis adquiridos ao amparo do programa, constantes da amostra."
+      ]
+     ]
+    },
+    {
+     "ministry": "55000",
+     "instrument": "FUNDO A FUNDO OU CONCESSãO",
+     "amount": 4200.0,
+     "agreement": null,
+     "findings": [
+      [
+       "5.1.1",
+       "Falta de aplicação, no mercado financeiro, dos recursos do Programa de Proteção Socioassistencial à Pessoa com Deficiência."
+      ],
+      [
+       "5.1.2",
+       "Falta de identificação do Programa nos documentos fiscais comprobatórios de despesas."
+      ],
+      [
+       "5.1.3",
+       "Inexistência de notificação acerca da liberação de recursos por órgãos da administração federal em favor da Prefeitura Municipal."
+      ]
+     ]
+    },
+    {
+     "ministry": "55000",
+     "instrument": null,
+     "amount": null,
+     "agreement": null,
+     "findings": [
+      [
+       "5.2.1",
+       "Inexistência de registros acerca da atuação do Conselho Municipal de Assistência Social (CMAS)."
+      ]
+     ]
+    },
+    {
+     "ministry": "55000",
+     "instrument": "FUNDO A FUNDO OU CONCESSãO",
+     "amount": 1093.5,
+     "agreement": null,
+     "findings": [
+      [
+       "5.3.1",
+       "Falta de aplicação, no mercado financeiro, dos recursos do Programa de Proteção Socioassistencial à Pessoa Idosa."
+      ],
+      [
+       "5.3.2",
+       "Falta de identificação do Programa nos documentos fiscais comprobatórios de despesas."
+      ],
+      [
+       "5.3.3",
+       "Instalações inadequadas para realização dos encontros dos idosos."
+      ],
+      [
+       "5.3.4",
+       "Inexistência de notificação acerca da liberação de recursos por órgãos da administração federal em favor da Prefeitura Municipal."
+      ]
+     ]
+    },
+    {
+     "ministry": "55000",
+     "instrument": "FUNDO A FUNDO OU CONCESSãO",
+     "amount": 140968.0,
+     "agreement": null,
+     "findings": [
+      [
+       "5.4.1",
+       "Informações divergentes em relação ao cadastro de beneficiários."
+      ],
+      [
+       "5.4.2",
+       "Impropriedades no preenchimento/atualização dos formulários de Cadastramento Único para Programas Sociais do Governo Federal relativas à renda per capita."
+      ],
+      [
+       "5.4.3",
+       "Pagamento de benefícios do Bolsa Família a beneficiários não localizados no município."
+      ],
+      [
+       "5.4.4",
+       "Falta de visita nas escolas e nos postos de saúde, por parte do órgão de controle social, para acompanhar as condicionalidades."
+      ],
+      [
+       "5.4.5",
+       "Procedimento inadequado de atualização cadastral dos beneficiários do Programa Bolsa Família."
+      ],
+      [
+       "5.4.6",
+       "Inexistência de divulgação da relação de beneficiários do Programa Bolsa Família pelo gestor municipal."
+      ],
+      [
+       "5.4.7",
+       "Manutenção de informações incorretas, pela Prefeitura Municipal, no cadastro de beneficiários da CAIXA."
+      ],
+      [
+       "5.4.8",
+       "Inexistência de apresentação, pela CAIXA, de comprovantes de entrega do cartão aos beneficiários do Programa Bolsa Família."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "camocim",
+   "name": "Camocim",
+   "state": "CE",
+   "report": 867931,
+   "lottery": 28,
+   "audited": 39006860.64,
+   "items": [
+    {
+     "ministry": "26000",
+     "instrument": "FUNDO A FUNDO OU CONCESSãO",
+     "amount": 17364655.87,
+     "agreement": null,
+     "findings": [
+      [
+       "1.1.1",
+       "Pagamento com recursos do FUNDEB, parcela dos 60%, a professores que não se encontram em efetivo exercício em sala de aula."
+      ],
+      [
+       "1.1.2",
+       "Não cumprimento do percentual mínimo de 60% dos recursos com a remuneração dos profissionais do magistério."
+      ],
+      [
+       "1.1.3",
+       "Despesas inelegíveis custeadas com recursos Fundo de Manutenção e Desenvolvimento da Educação Básica e de Valorização dos Profissionais da Educação - FUNDEB."
+      ],
+      [
+       "1.1.4",
+       "Impropriedades diversas no Pregão Presencial nº 04/2008 - Processo nº 2008.04.10.02."
+      ]
+     ]
+    },
+    {
+     "ministry": "26000",
+     "instrument": null,
+     "amount": 8753.8,
+     "agreement": null,
+     "findings": [
+      [
+       "1.1.5",
+       "Indícios de desperdícios de materiais adquiridos à conta do PDDE."
+      ],
+      [
+       "1.1.6",
+       "Inexistência de rotina de levantamento das necessidades das escolas atendidas pelo PDDE."
+      ],
+      [
+       "1.1.7",
+       "Não notificação aos partidos políticos e entidades da sociedade civil quanto ao recebimento de recursos federais."
+      ]
+     ]
+    },
+    {
+     "ministry": "26000",
+     "instrument": null,
+     "amount": 337225.74,
+     "agreement": null,
+     "findings": [
+      [
+       "1.1.8",
+       "Contratação de empresas sem a devida qualificação técnica, que funcionam apenas como intermediárias."
+      ],
+      [
+       "1.1.9",
+       "Superfaturamento nos preços dos serviços de transporte escolar."
+      ],
+      [
+       "1.1.10",
+       "Utilização de veículos sem os requisitos legais exigidos para condução coletiva de escolares, comprometendo o conforto e a segurança dos estudantes."
+      ],
+      [
+       "1.1.11",
+       "Contratação de motoristas habilitados em categoria não compatível para transporte escolar."
+      ]
+     ]
+    },
+    {
+     "ministry": "26000",
+     "instrument": null,
+     "amount": null,
+     "agreement": null,
+     "findings": [
+      [
+       "1.1.12",
+       "Deficiências no gerenciamento no PNLD a nível municipal."
+      ],
+      [
+       "1.1.13",
+       "Utilização deficiente do SISCORT no município de Camocim."
+      ]
+     ]
+    },
+    {
+     "ministry": "26000",
+     "instrument": null,
+     "amount": 798440.53,
+     "agreement": null,
+     "findings": [
+      [
+       "1.1.14",
+       "Condições inadequadas de armazenamento dos alimentos da merenda."
+      ],
+      [
+       "1.1.15",
+       "Condições inadequadas de preparo da merenda escolar."
+      ],
+      [
+       "1.1.16",
+       "Falta de capacitação dos conselheiros do CAE."
+      ]
+     ]
+    },
+    {
+     "ministry": "26000",
+     "instrument": "CONVÊNIO SIAFI 598182",
+     "amount": 777777.78,
+     "agreement": "598182",
+     "findings": [
+      [
+       "1.2.1",
+       "Execução do sistema de proteção contra descargas atmosféricas (SPDA) em desacordo com o projeto."
+      ],
+      [
+       "1.2.2",
+       "Atraso excessivo no cronograma físico de obra objeto do Convênio."
+      ]
+     ]
+    },
+    {
+     "ministry": "36000",
+     "instrument": "FUNDO A FUNDO OU CONCESSãO",
+     "amount": 1437795.35,
+     "agreement": null,
+     "findings": [
+      [
+       "2.1.1",
+       "Despesas indevidas com pessoal sem vínculo ao quadro de servidores pertencentes às Unidades Básica de Saúde, pagos com recursos do Bloco de Atenção Básica."
+      ]
+     ]
+    },
+    {
+     "ministry": "36000",
+     "instrument": "FUNDO A FUNDO OU CONCESSãO",
+     "amount": 2610650.0,
+     "agreement": null,
+     "findings": [
+      [
+       "2.1.2",
+       "Infra-estrutura deficiente de Unidades Básicas de Saúde."
+      ],
+      [
+       "2.1.3",
+       "Veículos irregulares e depreciados utilizados para transporte de profissionais de saúde."
+      ],
+      [
+       "2.1.4",
+       "Profissionais de Saúde atuando nas Unidades Básicas de Saúde sem registros nos Conselhos no Estado Ceará."
+      ]
+     ]
+    },
+    {
+     "ministry": "36000",
+     "instrument": "CONVÊNIO SIAFI 618025",
+     "amount": 125000.0,
+     "agreement": "618025",
+     "findings": [
+      [
+       "2.1.5",
+       "Falta de execução do objeto do convênio nº 1208/2007."
+      ]
+     ]
+    },
+    {
+     "ministry": "36000",
+     "instrument": "FUNDO A FUNDO OU CONCESSãO",
+     "amount": 418518.0,
+     "agreement": null,
+     "findings": [
+      [
+       "2.2.1",
+       "Medicamentos armazenados em ambiente inadequado."
+      ],
+      [
+       "2.2.2",
+       "Quantidade significativa de medicamentos descartados."
+      ],
+      [
+       "2.2.3",
+       "Remessa de medicamentos em desacordo com a Programação Pactuada Integrada."
+      ]
+     ]
+    },
+    {
+     "ministry": "36000",
+     "instrument": "FUNDO A FUNDO OU CONCESSãO",
+     "amount": 198909.86,
+     "agreement": null,
+     "findings": [
+      [
+       "2.3.1",
+       "Veículos do setor de endemias transitando sem licenciamento e sendo utilizado em transporte irregular de pessoas."
+      ]
+     ]
+    },
+    {
+     "ministry": "55000",
+     "instrument": "FUNDO A FUNDO OU CONCESSãO",
+     "amount": 71900.0,
+     "agreement": null,
+     "findings": [
+      [
+       "3.1.1",
+       "Inadequação das instalações físicas utilizadas para jornada ampliada."
+      ],
+      [
+       "3.1.2",
+       "Ausência de treinamento para monitor que atua na jornada ampliada em 2009."
+      ],
+      [
+       "3.1.3",
+       "Divergência entre o número de alunos cadastrados no SISPETI e o constante da lista de frequência da jornada."
+      ],
+      [
+       "3.1.4",
+       "Ausência de controle de frequência na escola das crianças/adolescentes participantes da Jornada Ampliada."
+      ],
+      [
+       "3.1.5",
+       "Ausência de providências no tocante às frequências abaixo de 85% da carga horária mensal na jornada."
+      ]
+     ]
+    },
+    {
+     "ministry": "55000",
+     "instrument": "FUNDO A FUNDO OU CONCESSãO",
+     "amount": null,
+     "agreement": null,
+     "findings": [
+      [
+       "3.2.1",
+       "Ausência de apresentação ao CMAS das despesas realizadas com recursos do IGD - Índice de Gestão Descentralizada."
+      ],
+      [
+       "3.2.2",
+       "Indisponibilidade de meios adequados para o CMAS - Conselho Municipal de Assistência Social, no exercício de suas atribuições de acompanhamento do Programa Bolsa Família e outros programas assistenciais no município."
+      ],
+      [
+       "3.2.3",
+       "Ausência de acesso ao sistema SUAS-WEB por parte dos membros da CMETI - Comissão Municipal de Erradicação do Trabalho Infantil."
+      ]
+     ]
+    },
+    {
+     "ministry": "55000",
+     "instrument": "FUNDO A FUNDO OU CONCESSãO",
+     "amount": 8530513.0,
+     "agreement": null,
+     "findings": [
+      [
+       "3.3.1",
+       "Cadastro desatualizado - Alunos não localizados nas escolas constantes da amostra."
+      ],
+      [
+       "3.3.2",
+       "Famílias não localizadas nos endereços informados no Cadastro Único, fato indicativo de desatualização cadastral."
+      ],
+      [
+       "3.3.3",
+       "Indícios de beneficiários com renda per capita superior à estabelecida na legislação do programa."
+      ],
+      [
+       "3.3.4",
+       "Falhas na gestão de benefícios."
+      ],
+      [
+       "3.3.5",
+       "Não divulgação da relação de beneficiários do Programa Bolsa Família pelo Gestor."
+      ]
+     ]
+    },
+    {
+     "ministry": "55000",
+     "instrument": "FUNDO A FUNDO OU CONCESSãO",
+     "amount": 227569.41,
+     "agreement": null,
+     "findings": [
+      [
+       "3.3.6",
+       "Morosidade na utilização de recursos do IGD - Índice de Gestão Descentralizada, durante o exercício de 2008."
+      ],
+      [
+       "3.3.7",
+       "Não identificação do programa nos documentos das despesas realizadas com recursos do IGD."
+      ]
+     ]
+    },
+    {
+     "ministry": "55000",
+     "instrument": "FUNDO A FUNDO OU CONCESSãO",
+     "amount": 270000.0,
+     "agreement": null,
+     "findings": [
+      [
+       "3.4.1",
+       "Morosidade na utilização de recursos do CRAS, durante o exercício de 2008."
+      ],
+      [
+       "3.4.2",
+       "Ausência de placa padrão de identificação do local de funcionamento do CRAS."
+      ]
+     ]
+    },
+    {
+     "ministry": "55000",
+     "instrument": "FUNDO A FUNDO OU CONCESSãO",
+     "amount": 223560.0,
+     "agreement": null,
+     "findings": [
+      [
+       "3.4.3",
+       "Morosidade na utilização de recursos do PBT, durante o exercício de 2008."
+      ]
+     ]
+    },
+    {
+     "ministry": "56000",
+     "instrument": "CONTRATO DE REPASSE",
+     "amount": 115331.96,
+     "agreement": "419056",
+     "findings": [
+      [
+       "4.1.1",
+       "Indícios de montagem do processo licitatório Convite nº 008/2001."
+      ]
+     ]
+    },
+    {
+     "ministry": "56000",
+     "instrument": "CONTRATO DE REPASSE",
+     "amount": 110049.36,
+     "agreement": "508540",
+     "findings": [
+      [
+       "4.2.1",
+       "Indícios de montagem do processo licitatório Convite nº 004/2004."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "alagoa",
+   "name": "Alagoa",
+   "state": "MG",
+   "report": 868115,
+   "lottery": 25,
+   "audited": 777397.03,
+   "items": [
+    {
+     "ministry": "26000",
+     "instrument": null,
+     "amount": 40838.4,
+     "agreement": null,
+     "findings": [
+      [
+       "1.1.1",
+       "Deficiência nos controles de estoque e distribuição da merenda escolar."
+      ],
+      [
+       "1.1.2",
+       "Prefeitura não notificou partidos políticos e entidades quanto ao recebimento de recursos federais."
+      ]
+     ]
+    },
+    {
+     "ministry": "26000",
+     "instrument": null,
+     "amount": 34329.34,
+     "agreement": null,
+     "findings": [
+      [
+       "1.2.1",
+       "Prefeitura não notificou partidos políticos e entidades quanto ao recebimento de recursos federais."
+      ]
+     ]
+    },
+    {
+     "ministry": "33000",
+     "instrument": null,
+     "amount": null,
+     "agreement": null,
+     "findings": [
+      [
+       "2.1.1",
+       "Divergências entre os óbitos registrados no Cartório e os constantes no sistema de controle do INSS."
+      ]
+     ]
+    },
+    {
+     "ministry": "33000",
+     "instrument": null,
+     "amount": null,
+     "agreement": null,
+     "findings": [
+      [
+       "2.1.2",
+       "Falecimento de beneficiário idoso não registrado na base de dados do INSS."
+      ]
+     ]
+    },
+    {
+     "ministry": "36000",
+     "instrument": "FUNDO A FUNDO OU CONCESSãO",
+     "amount": 13651.2,
+     "agreement": null,
+     "findings": [
+      [
+       "3.1.1",
+       "Contratação de Agente de Combate a Endemias sem prévio processo seletivo."
+      ]
+     ]
+    },
+    {
+     "ministry": "36000",
+     "instrument": "FUNDO A FUNDO OU CONCESSãO",
+     "amount": 45973.75,
+     "agreement": null,
+     "findings": [
+      [
+       "3.2.1",
+       "Inexistência de Plano Municipal de Saúde para os exercícios de 2006 e 2007."
+      ],
+      [
+       "3.2.2",
+       "Inexistência de prestação de contas dos recursos aplicados em 2006 nas ações de saúde."
+      ],
+      [
+       "3.2.3",
+       "Fundo Municipal de Saúde não constituído como unidade orçamentária autônoma."
+      ],
+      [
+       "3.2.4",
+       "Inexistência de controle diário dos veículos abastecidos com recursos da Atenção Básica de Saúde."
+      ]
+     ]
+    },
+    {
+     "ministry": "36000",
+     "instrument": "FUNDO A FUNDO OU CONCESSãO",
+     "amount": null,
+     "agreement": null,
+     "findings": [
+      [
+       "3.2.5",
+       "Contratação de Agentes Comunitários de Saúde sem prévio processo seletivo."
+      ],
+      [
+       "3.2.6",
+       "Vínculo empregatício de médico e enfermeiro da Equipe de Saúde da Família por meio de cargos comissionados."
+      ],
+      [
+       "3.2.7",
+       "Inexistência de controle formal da jornada diária de trabalho dos profissionais integrantes da Equipe de Saúde da Família."
+      ],
+      [
+       "3.2.8",
+       "Precariedade no agendamento dos pacientes do Programa de Saúde Bucal."
+      ]
+     ]
+    },
+    {
+     "ministry": "36000",
+     "instrument": "FUNDO A FUNDO OU CONCESSãO",
+     "amount": 22899.0,
+     "agreement": null,
+     "findings": [
+      [
+       "3.3.1",
+       "Deficiências nos controles de estoque de medicamentos da Farmácia Básica."
+      ],
+      [
+       "3.3.2",
+       "Descumprimento, pelo Estado, dos valores estabelecidos para distribuição de medicamentos da Farmácia Básica, nos exercícios de 2005, 2006 e 2007."
+      ],
+      [
+       "3.3.3",
+       "Descumprimento, pelo Estado, dos valores estabelecidos para distribuição de medicamentos da Farmácia Básica para controle de hipertensão e diabetes, nos exercícios de 2006 e 2007."
+      ],
+      [
+       "3.3.4",
+       "Saldos a executar do Programa Farmácia Básica apurados com erro pela Secretaria de Estado da Saúde de Minas Gerais."
+      ],
+      [
+       "3.3.5",
+       "Inexistência de requisições pelo responsável da Farmácia Básica para aquisições de medicamentos."
+      ]
+     ]
+    },
+    {
+     "ministry": "51000",
+     "instrument": "CONTRATO DE REPASSE",
+     "amount": 54000.0,
+     "agreement": "509028",
+     "findings": [
+      [
+       "4.1.1",
+       null
+      ],
+      [
+       "4.1.2",
+       "Obra de quadra poliesportiva, custeada por contrato de repasse, executada com baixa qualidade e em divergência ao previsto no Plano de Trabalho."
+      ],
+      [
+       "4.1.3",
+       "Pagamento sem respaldo contratual em obra de construção de quadra poliesportiva custeada por contrato de repasse."
+      ]
+     ]
+    },
+    {
+     "ministry": "54000",
+     "instrument": "CONTRATO DE REPASSE",
+     "amount": 44530.0,
+     "agreement": "533131",
+     "findings": [
+      [
+       "5.1.1",
+       "Inexistência de placa de identificação da origem dos recursos em obra de reestruturação de praça custeada por contrato de repasse."
+      ],
+      [
+       "5.1.2",
+       "Execução da obra da Praça Manoel Mendes de Carvalho em desacordo com o previsto em Contrato de Repasse."
+      ],
+      [
+       "5.1.3",
+       "Prefeitura não notificou partidos políticos e entidades quanto ao recebimento de recursos federais."
+      ],
+      [
+       "5.1.4",
+       "Licitação na modalidade Convite para execução de obra sem o mínimo de três propostas válidas."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "francisco-dantas",
+   "name": "Francisco Dantas",
+   "state": "RN",
+   "report": 867956,
+   "lottery": 27,
+   "audited": 1869627.44,
+   "items": [
+    {
+     "ministry": "26000",
+     "instrument": "CONVÊNIO SIAFI 453368",
+     "amount": 85435.08,
+     "agreement": "453368",
+     "findings": [
+      [
+       "1.1.1",
+       "Não comprovação da execução de ações constantes do Plano de Trabalho vinculado ao Convênio nº 086/2002, do Projeto Alvorada III"
+      ]
+     ]
+    },
+    {
+     "ministry": "26000",
+     "instrument": "FUNDO A FUNDO OU CONCESSãO",
+     "amount": 39336.0,
+     "agreement": null,
+     "findings": [
+      [
+       "1.2.1",
+       "Atuação insatisfatória do Conselho de Alimentação Escolar - CAE"
+      ],
+      [
+       "1.2.2",
+       "Ausência de comprovação da contratação da Nutricionista"
+      ],
+      [
+       "1.2.3",
+       "Constituição irregular do Conselho de Alimentação Escolar - CAE do município de Francisco Dantas."
+      ],
+      [
+       "1.2.4",
+       "Inexistência de controle de estoque e de distribuição de alimentos às escolas."
+      ],
+      [
+       "1.2.5",
+       "Falta de identificação do programa nas notas fiscais comprobatórias das despesas do PNAE."
+      ],
+      [
+       "1.2.6",
+       "Inexistência de notificação aos partidos políticos, sindicatos de trabalhadores e entidades empresariais, do recebimento de recursos do PNAE."
+      ],
+      [
+       "1.2.7",
+       "Inexistência de processo licitatório para aquisição dos produtos alimentícios do PNAE."
+      ],
+      [
+       "1.2.8",
+       "Grande volume de cheques devolvidos na conta específica do PNAE."
+      ]
+     ]
+    },
+    {
+     "ministry": "26000",
+     "instrument": "FUNDO A FUNDO OU CONCESSãO",
+     "amount": null,
+     "agreement": null,
+     "findings": [
+      [
+       "1.2.9",
+       "Divergência no quantitativo de alunos informado no Censo 2007 e o verificado nos respectivos diários de classe."
+      ],
+      [
+       "1.2.10",
+       "Falhas no preenchimento das fichas de matrícula e ausência das certidões dos alunos."
+      ]
+     ]
+    },
+    {
+     "ministry": "26000",
+     "instrument": "FUNDO A FUNDO OU CONCESSãO",
+     "amount": 5384.8,
+     "agreement": null,
+     "findings": [
+      [
+       "1.3.1",
+       "Impropriedades na contratação de serviços e na aquisição de produtos com recursos do PDDE."
+      ],
+      [
+       "1.3.2",
+       "Ausência de levantamento de prioridades para aplicação dos recursos, inobservando o Art. 13, II, f da Resolução/FNDE/CD nº 09/2007."
+      ],
+      [
+       "1.3.3",
+       "Bens patrimoniais adquiridos com recursos do PDDE, sem tombamento e não inventariados."
+      ],
+      [
+       "1.3.4",
+       "Falta de identificação do programa na documentação comprobatória das despesas."
+      ],
+      [
+       "1.3.5",
+       "Falta de notificação dos recursos federais recebidos, prevista na Lei nº 9.452/1997."
+      ]
+     ]
+    },
+    {
+     "ministry": "26000",
+     "instrument": "FUNDO A FUNDO OU CONCESSãO",
+     "amount": 16972.22,
+     "agreement": null,
+     "findings": [
+      [
+       "1.3.6",
+       "Utilização de veículos inadequados para o transporte de alunos no âmbito do PNATE."
+      ],
+      [
+       "1.3.7",
+       "Contratação de Prestação de Serviços com Servidor Público Municipal."
+      ],
+      [
+       "1.3.8",
+       "Ausência de Processo Licitatório na contratação de serviços de transporte escolar e fracionamento da despesa."
+      ],
+      [
+       "1.3.9",
+       "Contrato de Prestação de Serviços de locação de transporte escolar sem constar as assinaturas dos interessados."
+      ],
+      [
+       "1.3.10",
+       "Existência de dois contratos de serviços de locação de transporte escolar, com o mesmo objeto e para o mesmo período."
+      ],
+      [
+       "1.3.11",
+       "Pagamento a pessoa diversa do favorecido, referentes ao PNATE."
+      ],
+      [
+       "1.3.12",
+       "Condutor de transporte escolar com habilitação inadequada, em descumprimento ao disposto no Código de Trânsito Brasileiro."
+      ],
+      [
+       "1.3.13",
+       "Identificação inadequada do veículo escolar, em descumprimento a determinação disposta no Código de Trânsito Brasileiro."
+      ]
+     ]
+    },
+    {
+     "ministry": "26000",
+     "instrument": "FUNDO A FUNDO OU CONCESSãO",
+     "amount": null,
+     "agreement": null,
+     "findings": [
+      [
+       "1.3.14",
+       "Ausência de equipe técnica/servidor responsável pelo Programa Nacional do Livro Didático"
+      ],
+      [
+       "1.3.15",
+       "O Município não utiliza o Sistema de Controle e Remanejamento de Reserva Técnica - Siscort."
+      ],
+      [
+       "1.3.16",
+       "Distribuição insuficiente de livros do PNLD, por disciplina, aos alunos."
+      ],
+      [
+       "1.3.17",
+       "Não utilização de livro do PNLD pelos alunos da escola."
+      ],
+      [
+       "1.3.18",
+       "Escola não comprovou a promoção de ações para garantir a conservação do livro didático"
+      ],
+      [
+       "1.3.19",
+       "Deficiência no gerenciamento / acompanhamento do PNLD por parte da escola / Município"
+      ]
+     ]
+    },
+    {
+     "ministry": "33000",
+     "instrument": null,
+     "amount": null,
+     "agreement": null,
+     "findings": [
+      [
+       "2.1.1",
+       "Óbitos constantes do Livro C não registrados no SISOBI"
+      ]
+     ]
+    },
+    {
+     "ministry": "33000",
+     "instrument": null,
+     "amount": null,
+     "agreement": null,
+     "findings": [
+      [
+       "2.1.2",
+       "Divergência de informações obtidas junto aos idosos em relação às constantes do cadastro disponibilizado para exames."
+      ]
+     ]
+    },
+    {
+     "ministry": "36000",
+     "instrument": "FUNDO A FUNDO OU CONCESSãO",
+     "amount": 155106.25,
+     "agreement": null,
+     "findings": [
+      [
+       "3.1.1",
+       "Ausência de Plano Municipal de Saúde para o exercício de 2008 e da Prestação de Contas/2007, aprovada pelo Conselho Municipal de Saúde"
+      ],
+      [
+       "3.1.2",
+       "Ausência de apoio por parte da Prefeitura para o pleno funcionamento do Conselho Municipal de Saúde - CMS."
+      ],
+      [
+       "3.1.3",
+       null
+      ],
+      [
+       "3.1.4",
+       "Irregularidade na aplicação dos recursos do PAB FIXO."
+      ],
+      [
+       "3.1.5",
+       "Irregularidades/impropriedades na liquidação de despesas referentes a aquisição de medicamentos, com recursos do PAB Fixo, num montante R$ 10.658,00."
+      ],
+      [
+       "3.1.6",
+       "Processos licitatórios, para aquisição de medicamentos para manutenção da Secretaria de Saúde do Município, eivados de vícios relacionados à emissão e à validade de documentos que o compõem."
+      ],
+      [
+       "3.1.7",
+       "Processos licitatórios sem correlação com os comprovantes de despesas."
+      ]
+     ]
+    },
+    {
+     "ministry": "36000",
+     "instrument": "FUNDO A FUNDO OU CONCESSãO",
+     "amount": 279645.0,
+     "agreement": null,
+     "findings": [
+      [
+       "3.1.8",
+       "Descumprimento, por parte dos profissionais de saúde, da carga horária semanal prevista para atendimento no Programa de Saúde da Família-PSF."
+      ],
+      [
+       "3.1.9",
+       "Impropriedade na contratação de ACS e profissionais de saúde."
+      ],
+      [
+       "3.1.10",
+       "Deficiência no Gerenciamento do Programa de Saúde da Família, decorrente da ausência de critério na divisão de áreas de atuação nas equipes de ACS."
+      ],
+      [
+       "3.1.11",
+       "Inconsistência nos dados alimentados nos sistemas alimentados nos sistemas de controle das ações do PSF pela Prefeitura."
+      ],
+      [
+       "3.1.12",
+       "Inexistência de Unidade Básica de Saúde-UBS para uso exclusivo no PSF, bem como infra-estrutura inadequada da Unidade Mista utilizada para o desenvolvimento das ações do Programa."
+      ],
+      [
+       "3.1.13",
+       "Pagamento indevido de despesas correspondentes a serviços prestados pelos profissionais de saúde."
+      ]
+     ]
+    },
+    {
+     "ministry": "36000",
+     "instrument": "FUNDO A FUNDO OU CONCESSãO",
+     "amount": 26641.27,
+     "agreement": null,
+     "findings": [
+      [
+       "3.2.1",
+       "Ausência de efetivação da contrapartida estadual e municipal e de controle por parte da Secretaria de Estado da Saúde Pública- RN."
+      ],
+      [
+       "3.2.2",
+       "Ineficiência dos controles da distribuição e armazenamento dos medicamentos da Farmácia Básica."
+      ],
+      [
+       "3.2.3",
+       "Irregularidade na aplicação dos recursos do programa Farmácia Básica."
+      ]
+     ]
+    },
+    {
+     "ministry": "36000",
+     "instrument": "FUNDO A FUNDO OU CONCESSãO",
+     "amount": 15087.64,
+     "agreement": null,
+     "findings": [
+      [
+       "3.3.1",
+       "Irregularidade no pagamento de despesas com recurso transferido para o programa de Endemias."
+      ],
+      [
+       "3.3.2",
+       "Pagamentos de despesas mediante saque da conta específica do programa de Endemias, sem emissão de cheque nominativo."
+      ],
+      [
+       "3.3.3",
+       "Realização de despesas incompatíveis com as ações do programa de Endemias."
+      ]
+     ]
+    },
+    {
+     "ministry": "41000",
+     "instrument": null,
+     "amount": null,
+     "agreement": null,
+     "findings": [
+      [
+       "4.1.1",
+       "Kit Telecentro incompleto."
+      ],
+      [
+       "4.1.2",
+       "Adequações físicas para implantação do Telecentro, relacionadas a segurança e vedação, acessibilidade e instalações elétricas, ainda não executadas."
+      ],
+      [
+       "4.1.3",
+       "Conselho Gestor do Telecentro ainda não constituído."
+      ]
+     ]
+    },
+    {
+     "ministry": "51000",
+     "instrument": "CONTRATO DE REPASSE",
+     "amount": 120000.0,
+     "agreement": "584595",
+     "findings": [
+      [
+       "5.1.1",
+       "Ausência, no edital e nas propostas apresentadas, de orçamento contendo a composição de todos os custos unitários."
+      ],
+      [
+       "5.1.2",
+       "Empresa habilitada para o Convite nº 008/2007 sem apresentar documentação exigida no edital."
+      ],
+      [
+       "5.1.3",
+       "Falhas na execução da obra e realização em desacordo com o previsto."
+      ]
+     ]
+    },
+    {
+     "ministry": "55000",
+     "instrument": "FUNDO A FUNDO OU CONCESSãO",
+     "amount": 35135.0,
+     "agreement": null,
+     "findings": [
+      [
+       "6.1.1",
+       "Jornada ampliada do PETI interrompida nos meses de férias escolares, contrariando regras do Programa."
+      ],
+      [
+       "6.1.2",
+       "Inclusão de famílias cujos filhos não exerciam atividades laborais, infringindo assim as normas do Programa."
+      ],
+      [
+       "6.1.3",
+       "A Prefeitura não tem oferecido, nos últimos dois anos, cursos objetivando a geração de trabalho e ampliação da renda para as famílias participantes do programa."
+      ],
+      [
+       "6.1.4",
+       "As despesas com remuneração de monitores PETI excederam 30% dos recursos repassados."
+      ],
+      [
+       "6.1.5",
+       "Saques efetuados de forma irregular na conta corrente do PETI."
+      ],
+      [
+       "6.1.6",
+       "O gestor não controla a frequência dos alunos na jornada e na escola."
+      ],
+      [
+       "6.1.7",
+       "Fracionamento de despesas nas aquisições de gêneros alimentícios para o PETI."
+      ]
+     ]
+    },
+    {
+     "ministry": "55000",
+     "instrument": "FUNDO A FUNDO OU CONCESSãO",
+     "amount": null,
+     "agreement": null,
+     "findings": [
+      [
+       "6.2.1",
+       "Ausência de Diagnóstico das Áreas de Risco e Vulnerabilidade Social, descumprindo exigência da NOB SUAS para os habilitados na Gestão Básica."
+      ],
+      [
+       "6.2.2",
+       "Estrutura para atendimento do BPC inadequada, em especial, aos portadores de deficiência, público alvo do Programa."
+      ]
+     ]
+    },
+    {
+     "ministry": "55000",
+     "instrument": "FUNDO A FUNDO OU CONCESSãO",
+     "amount": null,
+     "agreement": null,
+     "findings": [
+      [
+       "6.2.3",
+       "Documentação da comprovação do controle/fiscalização dos recursos do Fundo Municipal de Assistência Social, pelo CMAS, não disponibilizada."
+      ],
+      [
+       "6.2.4",
+       "Inexistência de comprovação da supervisão pelo CMAS da execução dos programas assistenciais."
+      ],
+      [
+       "6.2.5",
+       "A documentação comprobatória da criação e do funcionamento da CMETI não foi disponibilizada."
+      ],
+      [
+       "6.2.6",
+       "A CMETI não acompanha a execução do Programa PETI."
+      ]
+     ]
+    },
+    {
+     "ministry": "55000",
+     "instrument": "TERMO DE PARCERIA",
+     "amount": 165135.0,
+     "agreement": null,
+     "findings": [
+      [
+       "6.3.1",
+       "Cisterna com placa de identificação apagada / ilegível"
+      ],
+      [
+       "6.3.2",
+       "Cisterna construída em local inadequado, próximo a árvores com raízes fortes."
+      ],
+      [
+       "6.3.3",
+       "Cisternas apresentando vazamentos."
+      ],
+      [
+       "6.3.4",
+       "Indícios de renda per capita incompatível com os critérios de elegibilidade do Programa."
+      ]
+     ]
+    },
+    {
+     "ministry": "55000",
+     "instrument": "FUNDO A FUNDO OU CONCESSãO",
+     "amount": 775405.0,
+     "agreement": null,
+     "findings": [
+      [
+       "6.4.1",
+       "Não comprovação da instituição da Coordenação Municipal do Programa Bolsa Família."
+      ],
+      [
+       "6.4.2",
+       "Inexistência de ações que evidenciassem a mobilização da prefeitura / coordenação no sentido de orientar as famílias a manter o cadastro atualizado."
+      ],
+      [
+       "6.4.3",
+       "Ausência de divulgação da relação dos beneficiários do Programa, em descumprimento ao Decreto nº 5.209/2004."
+      ],
+      [
+       "6.4.4",
+       "Ausência de implementação de programas e/ou ações complementares pela Prefeitura aos beneficiários do PBF."
+      ],
+      [
+       "6.4.5",
+       "Não comprovação da constituição e da atuação da Instância de Controle Social do PBF."
+      ],
+      [
+       "6.4.6",
+       "Índices mensais de freqüência escolar inferiores a 85%(oitenta e cinco por cento), em descumprimento à Portaria Interministerial n.° 3.789/2004."
+      ],
+      [
+       "6.4.7",
+       "Inobservância e desconhecimento da por parte dos dirigentes das escolas de suas atribuições legais."
+      ],
+      [
+       "6.4.8",
+       "Alunos beneficiários do PBF não localizados nas Escolas da amostra."
+      ],
+      [
+       "6.4.9",
+       "Cadastro Único desatualizado."
+      ],
+      [
+       "6.4.10",
+       "Pagamento de benefícios a famílias residentes em outros Municípios."
+      ],
+      [
+       "6.4.11",
+       "Beneficiários com evidências de renda per capita superior ao estipulado na legislação do Programa."
+      ],
+      [
+       "6.4.12",
+       "Beneficiários com indícios de renda per capita superior ao estipulado na legislação do Programa."
+      ],
+      [
+       "6.4.13",
+       "Benefício Básico do PBF pago a famílias com renda per capita superior a R$ 62,00."
+      ],
+      [
+       "6.4.14",
+       "Benefício do PBF pago indevidamente aos servidores da Prefeitura Municipal."
+      ]
+     ]
+    },
+    {
+     "ministry": "55000",
+     "instrument": "FUNDO A FUNDO OU CONCESSãO",
+     "amount": 28920.0,
+     "agreement": null,
+     "findings": [
+      [
+       "6.5.1",
+       "Realização de contratação direta com recursos do PBT sem a devida justificativa de preços."
+      ],
+      [
+       "6.5.2",
+       "Não execução da meta prevista de atendimento a 68 famílias pelo ASEF, no exercício de 2007."
+      ],
+      [
+       "6.5.3",
+       "Atendimento Inadequado oferecido aos beneficiários do PBT, com inexistência de sanitários exclusivo para as crianças, público-alvo do Programa."
+      ],
+      [
+       "6.5.4",
+       "Não comprovação, por meio de documentação hábil, de despesas do PBT, no montante de R$ 25.400,00."
+      ]
+     ]
+    },
+    {
+     "ministry": "56000",
+     "instrument": "CONTRATO DE REPASSE",
+     "amount": 121424.17,
+     "agreement": "583564",
+     "findings": [
+      [
+       "7.1.1",
+       "Licitantes deixaram de apresentar documentação para habilitação, exigida no edital do Convite nº 004/2007, para serviços de drenagem e pavimentação de ruas."
+      ],
+      [
+       "7.1.2",
+       "Prefeitura não executou toda a pavimentação prevista no plano de trabalho do Contrato de Repasse nº 0196692-95/2006."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "divinesia",
+   "name": "Divinésia",
+   "state": "MG",
+   "report": 868180,
+   "lottery": 24,
+   "audited": 860263.93,
+   "items": [
+    {
+     "ministry": "36000",
+     "instrument": "FUNDO A FUNDO OU CONCESSãO",
+     "amount": 59700.0,
+     "agreement": null,
+     "findings": [
+      [
+       "1.1.1",
+       "Falhas na operacionalização do Fundo Municipal de Saúde de Divinésia/MG."
+      ],
+      [
+       "1.1.2",
+       "Não utilização dos recursos transferidos para as ações de Vigilância Sanitária."
+      ],
+      [
+       "1.1.3",
+       "Necessidade de aprimoramentos no processo de planejamento das ações de saúde no município de Divinésia/MG."
+      ],
+      [
+       "1.1.4",
+       "Inadequação da prestação de contas (Relatório de Gestão) dos recursos transferidos fundo a fundo na área de saúde."
+      ],
+      [
+       "1.1.5",
+       "Participação de empresas com sócio comum em Convite realizado para a compra de medicamentos."
+      ],
+      [
+       "1.1.6",
+       "Pagamento de despesas não elegíveis com recursos da atenção básica."
+      ],
+      [
+       "1.1.7",
+       "Ausência de legitimidade dos conselheiros representantes dos trabalhadores e dos usuários do SUS junto ao Conselho Municipal de Saúde de Divinésia/MG."
+      ]
+     ]
+    },
+    {
+     "ministry": "36000",
+     "instrument": "FUNDO A FUNDO OU CONCESSãO",
+     "amount": 15484.19,
+     "agreement": null,
+     "findings": [
+      [
+       "1.2.1",
+       "Descumprimento, pelo Estado, dos valores estabelecidos para distribuição de medicamentos básicos à população de Divinésia/MG nos exercícios de 2006 e 2007 relativos ao Incentivo à Assistência Farmacêutica Básica - IAFAB."
+      ]
+     ]
+    },
+    {
+     "ministry": "51000",
+     "instrument": "CONTRATO DE REPASSE",
+     "amount": 115000.0,
+     "agreement": "518386",
+     "findings": [
+      [
+       "2.1.1",
+       "Inobservância à Lei nº 8.666/93 na realização da Tomada de Preço nº 001/2005, objetivando a construção de quadra poliesportiva coberta, objeto do Contrato de Repasse nº 0171.092-04/2004."
+      ]
+     ]
+    },
+    {
+     "ministry": "55000",
+     "instrument": "FUNDO A FUNDO OU CONCESSãO",
+     "amount": 266121.0,
+     "agreement": null,
+     "findings": [
+      [
+       "3.1.1",
+       "Pagamento de benefícios sociais a famílias com evidências/indícios de renda per capita superior à estipulada no Programa Bolsa Família."
+      ],
+      [
+       "3.1.2",
+       "Ausência de divulgação da relação de beneficiários do Programa Bolsa Família."
+      ],
+      [
+       "3.1.3",
+       "Gerenciamento inadequado do Cadastro Único para programas sociais do Governo Federal."
+      ],
+      [
+       "3.1.4",
+       "Atuação deficiente do Conselho de Controle Social do Bolsa Família."
+      ],
+      [
+       "3.1.5",
+       "Ausência de coordenação municipal do Programa Bolsa Família."
+      ],
+      [
+       "3.1.6",
+       "Falhas no acompanhamento da freqüência escolar pelo Gestor Municipal."
+      ],
+      [
+       "3.1.7",
+       "Irregularidades na concessão de benefícios do Programa Bolsa Família, objeto de Procedimento Administrativo em curso no Ministério Público Estadual-MG."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "macapa",
+   "name": "Macapá",
+   "state": "AP",
+   "report": 868450,
+   "lottery": 20,
+   "audited": 49382013.31,
+   "items": [
+    {
+     "ministry": "26000",
+     "instrument": "CONVÊNIO SIAFI 487724",
+     "amount": 68129.98,
+     "agreement": "487724",
+     "findings": [
+      [
+       "1.1.1",
+       "Ausência de notificação da liberação dos recursos federais"
+      ],
+      [
+       "1.1.2",
+       "Certificado de Registro e Licenciamento vencido."
+      ],
+      [
+       "1.1.3",
+       "Ausência de controle documental da utilização dos veículos"
+      ],
+      [
+       "1.1.4",
+       "Ausência de formalização de Contrato"
+      ]
+     ]
+    },
+    {
+     "ministry": "26000",
+     "instrument": "CONVÊNIO SIAFI 488068",
+     "amount": 122846.0,
+     "agreement": "488068",
+     "findings": [
+      [
+       "1.2.1",
+       "Aproveitamento de licitações e de dispensa de licitação realizadas antes da vigência do convênio."
+      ]
+     ]
+    },
+    {
+     "ministry": "26000",
+     "instrument": null,
+     "amount": 97344.05,
+     "agreement": null,
+     "findings": [
+      [
+       "1.3.1",
+       "Pagamento a fornecedor sem a efetiva entrega dos materiais adquiridos."
+      ]
+     ]
+    },
+    {
+     "ministry": "26000",
+     "instrument": null,
+     "amount": 681476.4,
+     "agreement": null,
+     "findings": [
+      [
+       "1.4.1",
+       "Ausência de Contrato a ser firmado com os vencedores das licitações realizadas."
+      ],
+      [
+       "1.4.2",
+       "Contratação direta sem a devida formalização do procedimento de Dispensa."
+      ],
+      [
+       "1.4.3",
+       "Aquisição de alimentos destinados à merenda escolar sem a realização do devido processo licitatório."
+      ],
+      [
+       "1.4.4",
+       "Fracionamento de despesa na aquisição de gêneros alimentícios."
+      ],
+      [
+       "1.4.5",
+       "Ausência de notificação da liberação dos recursos federais, oriundos do PNAE, prevista no artigo 2° da Lei 9.452/1997."
+      ],
+      [
+       "1.4.6",
+       "Ausência de comprovação da aquisição de alimentos em quantidade suficiente para todo o ano letivo."
+      ]
+     ]
+    },
+    {
+     "ministry": "26000",
+     "instrument": "CONVÊNIO SIAFI 395623",
+     "amount": 645823.05,
+     "agreement": "395623",
+     "findings": [
+      [
+       "1.5.1",
+       "Desaparecimento de livros adquirido com recursos do convênio."
+      ],
+      [
+       "1.5.2",
+       "Descumprimento de especificações técnicas da obra realizada com recursos do Convênio 032/2000."
+      ],
+      [
+       "1.5.3",
+       "Atesto em Nota Fiscal sem a execução completa dos serviços faturados."
+      ],
+      [
+       "1.5.4",
+       "Ineficiência e ineficácia na execução das etapas do convênio."
+      ]
+     ]
+    },
+    {
+     "ministry": "26000",
+     "instrument": "CONVÊNIO SIAFI 395622",
+     "amount": 897962.18,
+     "agreement": "395622",
+     "findings": [
+      [
+       "1.5.5",
+       "Descumprimento de especificações técnicas existentes no projeto arquitetônico da obra realizada com recursos do Convênio 031/2000."
+      ],
+      [
+       "1.5.6",
+       "Atesto em Nota Fiscal sem a execução completa dos serviços faturados."
+      ],
+      [
+       "1.5.7",
+       "Ineficiência e ineficácia na execução das etapas do convênio."
+      ]
+     ]
+    },
+    {
+     "ministry": "26000",
+     "instrument": "CONVÊNIO SIAFI 395624",
+     "amount": 198808.33,
+     "agreement": "395624",
+     "findings": [
+      [
+       "1.5.8",
+       "Bens adquiridos com recursos do convênio 033/2000 não localizados na Escola a que se destinavam."
+      ],
+      [
+       "1.5.9",
+       "Ineficiência e ineficácia na execução das etapas do convênio."
+      ]
+     ]
+    },
+    {
+     "ministry": "26000",
+     "instrument": null,
+     "amount": 44445.8,
+     "agreement": null,
+     "findings": [
+      [
+       "1.6.1",
+       "Utilização da conta corrente específica em finalidades diversas às do programa."
+      ]
+     ]
+    },
+    {
+     "ministry": "28000",
+     "instrument": "CONVÊNIO SIAFI 406811",
+     "amount": 2730195.43,
+     "agreement": "406811",
+     "findings": [
+      [
+       "2.1.1",
+       "Ausência de notificação aos Partidos Políticos, aos Sindicatos de Trabalhadores e às Entidades Empresariais, da liberação de recursos pelo Governo Federal ao Município."
+      ],
+      [
+       "2.1.2",
+       "Cobrança de taxa de aquisição do Edital como comprovação de regularidade fiscal em processo licitatório."
+      ]
+     ]
+    },
+    {
+     "ministry": "28000",
+     "instrument": "CONTRATO DE REPASSE",
+     "amount": 310134.92,
+     "agreement": "518090",
+     "findings": [
+      [
+       "2.2.1",
+       "Ausência de notificação aos Partidos Políticos, aos Sindicatos de Trabalhadores e às Entidades Empresariais, da liberação de recursos pelo Governo Federal ao Município."
+      ],
+      [
+       "2.2.2",
+       "Cobrança de taxa de aquisição do Edital como comprovação de regularidade fiscal em processo licitatório."
+      ],
+      [
+       "2.2.3",
+       "Exigência de qualificação econômico-financeira além do que permite a Lei 8.666/93."
+      ],
+      [
+       "2.2.4",
+       "Ausência de justificativa para a exigência dos índices contábeis presentes no Edital."
+      ],
+      [
+       "2.2.5",
+       "Adjudicação de licitação a empresa que não apresentou toda a documentação de habilitação exigida pelo Edital."
+      ],
+      [
+       "2.2.6",
+       "Apresentação parcial da documentação que formaliza o Contrato de Repasse."
+      ]
+     ]
+    },
+    {
+     "ministry": "28000",
+     "instrument": "CONTRATO DE REPASSE",
+     "amount": 943788.35,
+     "agreement": "516391",
+     "findings": [
+      [
+       "2.2.7",
+       "Ausência de notificação aos Partidos Políticos, aos Sindicatos de Trabalhadores e às Entidades Empresariais, da liberação de recursos pelo Governo Federal ao Município."
+      ]
+     ]
+    },
+    {
+     "ministry": "30000",
+     "instrument": "CONVÊNIO SIAFI 487014",
+     "amount": 680000.0,
+     "agreement": "487014",
+     "findings": [
+      [
+       "3.1.1",
+       "Ausência de inventário dos bens adquiridos com recursos do convênio."
+      ],
+      [
+       "3.1.2",
+       "Atingimento parcial dos objetivos do Projeto Cidadão Mirim."
+      ],
+      [
+       "3.1.3",
+       "Contratação de empresa por meio de convite sem o mínimo de três propostas válidas."
+      ],
+      [
+       "3.1.4",
+       "Ausência de Termos de Responsabilidade por ocasião da entregas de bens."
+      ],
+      [
+       "3.1.5",
+       "Desvio de finalidade e ausência de localização dos bens permanentes adquiridos com recursos do convênio nº 088/2003."
+      ],
+      [
+       "3.1.6",
+       "Ausência de comprovação da aplicação de material de consumo adquiridos com recursos do Convênio 088/2003 - Projeto Cidadão Mirim."
+      ],
+      [
+       "3.1.7",
+       "Adjudicação de licitação com proposta acima do valor orçado."
+      ],
+      [
+       "3.1.8",
+       "Ausência de pesquisa de preços em pelo menos duas outras empresas do ramo pertinente ao objeto licitado."
+      ]
+     ]
+    },
+    {
+     "ministry": "30000",
+     "instrument": "CONVÊNIO SIAFI 507060",
+     "amount": 659736.9,
+     "agreement": "507060",
+     "findings": [
+      [
+       "3.2.1",
+       "Atraso na Execução do Objeto."
+      ]
+     ]
+    },
+    {
+     "ministry": "36000",
+     "instrument": "CONVÊNIO SIAFI 382406",
+     "amount": 159691.32,
+     "agreement": "382406",
+     "findings": [
+      [
+       "4.1.1",
+       "Ausência de documentação que comprove que a propriedade imóvel onde foi construído o objeto do Convênio nº 841/1999 pertença ao Município de Macapá."
+      ],
+      [
+       "4.1.2",
+       "Inexistência da localização do objeto no plano de trabalho relativo ao convênio Nº 0841/1999."
+      ],
+      [
+       "4.1.3",
+       "Inexistência de comunicação aos partidos políticos, aos sindicatos de trabalhadores e as entidades empresariais da liberação dos recursos do Convênio Nº 0841/99."
+      ]
+     ]
+    },
+    {
+     "ministry": "36000",
+     "instrument": "CONVÊNIO SIAFI 385094",
+     "amount": 574000.0,
+     "agreement": "385094",
+     "findings": [
+      [
+       "4.1.4",
+       "Ausência da documentação referente ao processo licitatório."
+      ]
+     ]
+    },
+    {
+     "ministry": "36000",
+     "instrument": "CONVÊNIO SIAFI 382408",
+     "amount": 99928.0,
+     "agreement": "382408",
+     "findings": [
+      [
+       "4.1.5",
+       "Ausência da documentação referente ao processo licitatório."
+      ]
+     ]
+    },
+    {
+     "ministry": "36000",
+     "instrument": "CONVÊNIO SIAFI 386498",
+     "amount": 696893.51,
+     "agreement": "386498",
+     "findings": [
+      [
+       "4.1.6",
+       "Inexistência de levantamento do inventário de bens adquiridos com os recursos do convênio nº 1618/99."
+      ],
+      [
+       "4.1.7",
+       "Ausência de apresentação do Plano de Trabalho referente ao Termo de Convênio nº 1618/1999."
+      ],
+      [
+       "4.1.8",
+       "Inexistência de documentação que comprove a propriedade do local onde foi executado o convênio em nome do Município de Macapá."
+      ],
+      [
+       "4.1.9",
+       "Ausência de manutenção preventiva e corretiva no Posto de Saúde Marcelo Cândia."
+      ],
+      [
+       "4.1.10",
+       "Ausência de Notificação aos Partidos Políticos, Sindicatos de Trabalhadores e as Entidades Empresarias sobre a liberação dos Recursos do Convênio nº 1618/1999."
+      ],
+      [
+       "4.1.11",
+       "Inexistência de Termos de Responsabilidade relativos aos bens adquiridos com os recursos do Convênio nº 1618/1999."
+      ],
+      [
+       "4.1.12",
+       "Não localização de equipamentos adquiridos com recursos do Convênio nº 1618/1999 destinados ao Centro de Saúde Marcelo Cândia."
+      ],
+      [
+       "4.1.13",
+       "Equipamentos adquiridos com recursos do Convênio nº 1618/1999 destinados ao Centro de Saúde Marcelo Cândia não instalados."
+      ]
+     ]
+    },
+    {
+     "ministry": "36000",
+     "instrument": "CONVÊNIO SIAFI 382407",
+     "amount": 430000.0,
+     "agreement": "382407",
+     "findings": [
+      [
+       "4.1.14",
+       "Os procedimentos licitatórios e de execução da obra não foram apresentados."
+      ]
+     ]
+    },
+    {
+     "ministry": "36000",
+     "instrument": "CONVÊNIO SIAFI 443013",
+     "amount": 1224489.0,
+     "agreement": "443013",
+     "findings": [
+      [
+       "4.2.1",
+       "Ausência de Programa de Manutenção e Limpeza do Canal do Bairro Nova Esperança."
+      ],
+      [
+       "4.2.2",
+       "Ausência informações e orientações quanto à prevenção da malária nas Adjacências do Canal do Bairro Nova Esperança."
+      ],
+      [
+       "4.2.3",
+       "Cobrança de taxa de aquisição do Edital como comprovação de regularidade fiscal em processo licitatório."
+      ],
+      [
+       "4.2.4",
+       "Inexistência de comunicação aos partidos políticos, aos sindicatos de trabalhadores e as entidades empresariais da liberação dos recursos do convênio."
+      ],
+      [
+       "4.2.5",
+       "Inexistência de prestação de contas final relativa ao Convênio nº 1894/01."
+      ]
+     ]
+    },
+    {
+     "ministry": "36000",
+     "instrument": "CONVÊNIO SIAFI 490434",
+     "amount": 412910.22,
+     "agreement": "490434",
+     "findings": [
+      [
+       "4.3.1",
+       "Objeto de natureza divisível licitado por preço global."
+      ]
+     ]
+    },
+    {
+     "ministry": "36000",
+     "instrument": "FUNDO A FUNDO OU CONCESSãO",
+     "amount": null,
+     "agreement": null,
+     "findings": [
+      [
+       "4.4.1",
+       "Programa de Saúde da Família não possui atendimento continuado."
+      ]
+     ]
+    },
+    {
+     "ministry": "36000",
+     "instrument": "FUNDO A FUNDO OU CONCESSãO",
+     "amount": null,
+     "agreement": null,
+     "findings": [
+      [
+       "4.4.2",
+       "Número de famílias por agente comunitário de saúde superior ao limite de 150."
+      ]
+     ]
+    },
+    {
+     "ministry": "36000",
+     "instrument": "CONVÊNIO SIAFI 497613",
+     "amount": 663759.53,
+     "agreement": "497613",
+     "findings": [
+      [
+       "4.4.3",
+       "Ausência de publicação do Edital de Concorrência Pública nº 001/2004- CPL/SEMOSP/PMM em jornal de grande circulação."
+      ],
+      [
+       "4.4.4",
+       "Ausência de comprovação da prestação de garantia para execução do contrato."
+      ],
+      [
+       "4.4.5",
+       "Ausência do projeto executivo."
+      ],
+      [
+       "4.4.6",
+       "Ausência de publicação do extrato do contrato."
+      ]
+     ]
+    },
+    {
+     "ministry": "36000",
+     "instrument": "CONVÊNIO SIAFI 408713",
+     "amount": 3684279.83,
+     "agreement": "408713",
+     "findings": [
+      [
+       "4.4.7",
+       "Recebimento irregular da obra relativa ao convênio nº 2466/2000 - Construção do Hospital do Câncer de Macapá."
+      ],
+      [
+       "4.4.8",
+       "Ausência de comprovação de propriedade do imóvel onde está sendo construído o Hospital do Câncer em nome do Município de Macapá."
+      ]
+     ]
+    },
+    {
+     "ministry": "36000",
+     "instrument": "CONVÊNIO SIAFI 406720",
+     "amount": 400000.0,
+     "agreement": "406720",
+     "findings": [
+      [
+       "4.4.9",
+       "Pagamento antecipado e ausência de garantia contratual."
+      ]
+     ]
+    },
+    {
+     "ministry": "36000",
+     "instrument": "CONVÊNIO SIAFI 471055",
+     "amount": 2040000.0,
+     "agreement": "471055",
+     "findings": [
+      [
+       "4.4.10",
+       "Ausência de publicação do Edital de Concorrência 002/2003 em Jornal de grande circulação, contrariando o previsto no inciso III, do art. 20, da Lei nº 8666/93."
+      ],
+      [
+       "4.4.11",
+       "Utilização de índices econômico - financeiros acima da mediana do setor no edital 002/2003 (convênio 3875/2002), comprometendo a ISONOMIA entre os participantes do certame licitatório e de cláusula limitadora da participação de empresas não sediadas no Estado do Amapá."
+      ],
+      [
+       "4.4.12",
+       null
+      ],
+      [
+       "4.4.13",
+       "Ausência de notificação aos partidos políticos, sindicatos de trabalhadores e entidades empresariais dos recursos repassados à prefeitura, conforme previsto no § 2º, do art. 116, da lei n. 8.666/93, e lei n. 9.452, de 20 de março de 1997."
+      ]
+     ]
+    },
+    {
+     "ministry": "36000",
+     "instrument": "CONVÊNIO SIAFI 408714",
+     "amount": 3500000.0,
+     "agreement": "408714",
+     "findings": [
+      [
+       "4.4.14",
+       "Execução do convênio em desacordo com o plano de trabalho aprovado pelo concedente."
+      ],
+      [
+       "4.4.15",
+       "Medição e pagamento de serviços que não foram executados."
+      ]
+     ]
+    },
+    {
+     "ministry": "36000",
+     "instrument": "CONVÊNIO SIAFI 506281",
+     "amount": 572000.0,
+     "agreement": "506281",
+     "findings": [
+      [
+       "4.4.16",
+       "Ausência de contrato entre a Prefeitura de Macapá e firma vencedora do certame licitatório."
+      ]
+     ]
+    },
+    {
+     "ministry": "36000",
+     "instrument": "CONVÊNIO SIAFI 509615",
+     "amount": 211200.0,
+     "agreement": "509615",
+     "findings": [
+      [
+       "4.4.17",
+       "Ausência de contrato entre a Prefeitura de Macapá e firma vencedora do certame licitatório."
+      ]
+     ]
+    },
+    {
+     "ministry": "36000",
+     "instrument": "FUNDO A FUNDO OU CONCESSãO",
+     "amount": 285835.0,
+     "agreement": null,
+     "findings": [
+      [
+       "4.5.1",
+       "Infra-Estrutura Física e Sanitária apresentando deficiências."
+      ],
+      [
+       "4.5.2",
+       "Falta de equipamentos e de manutenção preventiva."
+      ],
+      [
+       "4.5.3",
+       "Leito de UTI não atende os requisitos mínimos."
+      ],
+      [
+       "4.5.4",
+       "Falta de medicamentos importantes na prevenção de doenças hemolíticas."
+      ],
+      [
+       "4.5.5",
+       "Erro na codificação de procedimento cirúrgico."
+      ],
+      [
+       "4.5.6",
+       "Inconsistências no Cadastro Hospitalar"
+      ],
+      [
+       "4.5.7",
+       "Inexistência de cobrança de diárias."
+      ]
+     ]
+    },
+    {
+     "ministry": "36000",
+     "instrument": "FUNDO A FUNDO OU CONCESSãO",
+     "amount": 943727.98,
+     "agreement": null,
+     "findings": [
+      [
+       "4.6.1",
+       "Indícios de Superfaturamento na aquisição de medicamentos."
+      ]
+     ]
+    },
+    {
+     "ministry": "53000",
+     "instrument": "CONVÊNIO SIAFI 446751",
+     "amount": 3800000.0,
+     "agreement": "446751",
+     "findings": [
+      [
+       "5.1.1",
+       "Indicação incompleta de fonte de recursos para a execução dos serviços licitados."
+      ]
+     ]
+    },
+    {
+     "ministry": "53000",
+     "instrument": "CONVÊNIO SIAFI 450663",
+     "amount": 1100000.0,
+     "agreement": "450663",
+     "findings": [
+      [
+       "5.2.1",
+       "Contrapartida parcialmente integralizada."
+      ],
+      [
+       "5.2.2",
+       "Realização de despesas com tarifas bancárias."
+      ]
+     ]
+    },
+    {
+     "ministry": "53000",
+     "instrument": "CONVÊNIO SIAFI 450934",
+     "amount": 200000.0,
+     "agreement": "450934",
+     "findings": [
+      [
+       "5.3.1",
+       "Contrapartida não integralizada."
+      ]
+     ]
+    },
+    {
+     "ministry": "55000",
+     "instrument": "CONVÊNIO SIAFI 490850",
+     "amount": 190000.0,
+     "agreement": "490850",
+     "findings": [
+      [
+       "6.1.1",
+       "Falta de comprovação de realização de processo licitatório para contratação de empresa para execução de obra pública."
+      ]
+     ]
+    },
+    {
+     "ministry": "55000",
+     "instrument": "FUNDO A FUNDO OU CONCESSãO",
+     "amount": 524440.0,
+     "agreement": null,
+     "findings": [
+      [
+       "6.2.1",
+       "Inoperância da Comissão Municipal de Erradicação do Trabalho Infantil (CMETI)."
+      ],
+      [
+       "6.2.2",
+       "Pagamento de bolsas do PETI, sem a observância do cumprimento da frequência mínima na jornada ampliada."
+      ],
+      [
+       "6.2.3",
+       "Ausência de controle da participação das famílias beneficiárias do PETI em atividades sócio-educativas e projetos de geração de trabalho e renda."
+      ],
+      [
+       "6.2.4",
+       "Atrasos superiores a três meses no pagamento das bolsas às famílias e aos monitores do Programa de Erradicação do Trabalho Infantil - PETI."
+      ]
+     ]
+    },
+    {
+     "ministry": "55000",
+     "instrument": "CONVÊNIO SIAFI 487139",
+     "amount": 224484.27,
+     "agreement": "487139",
+     "findings": [
+      [
+       "6.2.5",
+       "Ausência de notificação aos Partidos Políticos, aos Sindicatos de Trabalhadores e às Entidades Empresariais, da liberação de recursos pelo Governo Federal ao Município."
+      ],
+      [
+       "6.2.6",
+       "Falhas, execução de despesas não previstas nos objetivos da Ação e apresentação de Prestação de Contas incompleta, na execução do Convênio TR/Mas/541/2003."
+      ]
+     ]
+    },
+    {
+     "ministry": "55000",
+     "instrument": "FUNDO A FUNDO OU CONCESSãO",
+     "amount": 87498.5,
+     "agreement": null,
+     "findings": [
+      [
+       "6.3.1",
+       "Inclusão de beneficiário no Programa Agente Jovem que não se enquadra nos requisitos para seleção do programa."
+      ],
+      [
+       "6.3.2",
+       "Condições físicas precárias nos locais de realização das atividades de capacitação do Projeto Agente Jovem."
+      ]
+     ]
+    },
+    {
+     "ministry": "55000",
+     "instrument": "CONVÊNIO SIAFI 487245",
+     "amount": 440000.0,
+     "agreement": "487245",
+     "findings": [
+      [
+       "6.4.1",
+       "Ausência de prestação de contas de recursos recebidos da União."
+      ]
+     ]
+    },
+    {
+     "ministry": "55000",
+     "instrument": null,
+     "amount": null,
+     "agreement": null,
+     "findings": [
+      [
+       "6.5.1",
+       "Ausência de repasse de dados do Programa Bolsa Família ao CMAS por parte do Município de Macapá."
+      ]
+     ]
+    },
+    {
+     "ministry": "55000",
+     "instrument": "CONVÊNIO SIAFI 524644",
+     "amount": 180000.0,
+     "agreement": "524644",
+     "findings": [
+      [
+       "6.6.1",
+       "Não disponibilização de contrapartida de recursos financeiros em convênio firmado com a União."
+      ]
+     ]
+    },
+    {
+     "ministry": "55000",
+     "instrument": "FUNDO A FUNDO OU CONCESSãO",
+     "amount": 108000.0,
+     "agreement": null,
+     "findings": [
+      [
+       "6.6.2",
+       "Atrasos no pagamento dos profissionais contratados para prestar serviços aos Centros de Referência em Assistência Social."
+      ],
+      [
+       "6.6.3",
+       "Má estruturação e gestão dos Centros de Referência em Assistência Social."
+      ],
+      [
+       "6.6.4",
+       "Ausência de comprovação de recolhimento de contribuição previdenciária referente a descontos efetuados em pagamentos de prestadores de serviços contratados com recursos do Programa de Atenção Integral à Família - PAIF."
+      ]
+     ]
+    },
+    {
+     "ministry": "55000",
+     "instrument": "CONVÊNIO SIAFI 499115",
+     "amount": 108000.0,
+     "agreement": "499115",
+     "findings": [
+      [
+       "6.6.5",
+       "Efetuação de contrapartida em desacordo com o previsto no termo do Convênio n.º 687/MAS/2003."
+      ],
+      [
+       "6.6.6",
+       "Ineficiência na execução do objeto do Convênio n.º 687/MAS/2003."
+      ]
+     ]
+    },
+    {
+     "ministry": "55000",
+     "instrument": "FUNDO A FUNDO OU CONCESSãO",
+     "amount": 12150.0,
+     "agreement": null,
+     "findings": [
+      [
+       "6.7.1",
+       "Ausência de controle de atendimento no Programa de Atenção à Pessoa Idosa."
+      ]
+     ]
+    },
+    {
+     "ministry": "55000",
+     "instrument": "CONVÊNIO SIAFI 504179",
+     "amount": 120000.0,
+     "agreement": "504179",
+     "findings": [
+      [
+       "6.7.2",
+       "Apresentação parcial da documentação que formaliza o Convênio."
+      ],
+      [
+       "6.7.3",
+       "Ausência da notificação aos Partidos Políticos, aos Sindicatos de Trabalhadores e às Entidades Empresariais, da liberação de recursos pelo Governo Federal ao Município."
+      ],
+      [
+       "6.7.4",
+       "Inexecução e não devolução dos recursos do Convênio."
+      ]
+     ]
+    },
+    {
+     "ministry": "55000",
+     "instrument": "CONVÊNIO SIAFI 525173",
+     "amount": 75000.0,
+     "agreement": "525173",
+     "findings": [
+      [
+       "6.7.5",
+       "Ausência da documentação de formalização do Convênio."
+      ],
+      [
+       "6.7.6",
+       "Ausência de notificação aos Partidos Políticos, aos Sindicatos de Trabalhadores e às Entidades Empresariais, da liberação de recursos pelo Governo Federal ao Município."
+      ]
+     ]
+    },
+    {
+     "ministry": "55000",
+     "instrument": null,
+     "amount": 7029066.0,
+     "agreement": null,
+     "findings": [
+      [
+       "6.8.1",
+       "Inoperância do Controle Social do Bolsa Família e não comprovação da constituição formal do Controle Social e da Coordenação Municipal do Programa por parte da Prefeitura."
+      ],
+      [
+       "6.8.2",
+       "Inoperância da Prefeitura na atualização dos dados dos beneficiários e no acompanhamento das condicionalidades do Programa Bolsa Família."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "formosa",
+   "name": "Formosa",
+   "state": "GO",
+   "report": 868378,
+   "lottery": 21,
+   "audited": 18895883.7,
+   "items": [
+    {
+     "ministry": "26000",
+     "instrument": "CONVÊNIO SIAFI 486572",
+     "amount": 59000.0,
+     "agreement": "486572",
+     "findings": [
+      [
+       "1.1.1",
+       "Nota fiscal sem identificação da origem dos recursos."
+      ]
+     ]
+    },
+    {
+     "ministry": "26000",
+     "instrument": "CONVÊNIO SIAFI 484847",
+     "amount": 10000.0,
+     "agreement": "484847",
+     "findings": [
+      [
+       "1.1.2",
+       "Ausência de identificação do bens adquiridos com recursos do Convênio."
+      ],
+      [
+       "1.1.3",
+       "Notas fiscais não identificadas com o número do Convênio."
+      ]
+     ]
+    },
+    {
+     "ministry": "26000",
+     "instrument": null,
+     "amount": 74358.32,
+     "agreement": null,
+     "findings": [
+      [
+       "1.2.1",
+       "Descumprimento da Lei 9.452/1997."
+      ],
+      [
+       "1.2.2",
+       "Ausência de 3 propostas válidas por item, no Convite nº 045/2005."
+      ],
+      [
+       "1.2.3",
+       "Termo de Adjudicação procedido antes da abertura das propostas."
+      ]
+     ]
+    },
+    {
+     "ministry": "26000",
+     "instrument": null,
+     "amount": 559173.8,
+     "agreement": null,
+     "findings": [
+      [
+       "1.3.1",
+       "Descumprimento da Lei nº 9.452/1997."
+      ]
+     ]
+    },
+    {
+     "ministry": "26000",
+     "instrument": "CONVÊNIO SIAFI 505640",
+     "amount": 71920.15,
+     "agreement": "505640",
+     "findings": [
+      [
+       "1.3.2",
+       "Ausência de Identificação do Número e do Título do Convênio em Documentos Fiscais Emitidos."
+      ],
+      [
+       "1.3.3",
+       "Ausência de Comprovação de Regularidade Fiscal dos Fornecedores Quando da Realização de Pagamentos pela Prefeitura Municipal."
+      ],
+      [
+       "1.3.4",
+       "Realização de Pagamentos a Terceiros pela Prefeitura Municipal de Formosa sem a Devida Cobertura Contratual, bem como em Valores Superiores ao Formalmente Contratado."
+      ],
+      [
+       "1.3.5",
+       "Ausência de Comprovação da Aplicação Total da Contrapartida, bem como Divergências de Valores na Prestação de Contas Final."
+      ],
+      [
+       "1.3.6",
+       "Descumprimento da Lei nº 9.452/97."
+      ]
+     ]
+    },
+    {
+     "ministry": "26000",
+     "instrument": null,
+     "amount": null,
+     "agreement": null,
+     "findings": [
+      [
+       "1.3.7",
+       "Divergência no número total de matrículas em 2005."
+      ]
+     ]
+    },
+    {
+     "ministry": "26000",
+     "instrument": null,
+     "amount": 47875.3,
+     "agreement": null,
+     "findings": [
+      [
+       "1.4.1",
+       "Falhas nos controles de recebimento dos bens e materiais adquiridos com recursos do PDDE."
+      ]
+     ]
+    },
+    {
+     "ministry": "26000",
+     "instrument": null,
+     "amount": 4542.8,
+     "agreement": null,
+     "findings": [
+      [
+       "1.4.2",
+       "Descumprimento da Lei nº 9.452/1997."
+      ]
+     ]
+    },
+    {
+     "ministry": "26000",
+     "instrument": null,
+     "amount": 64196.36,
+     "agreement": null,
+     "findings": [
+      [
+       "1.4.3",
+       "Recursos do Programa PNATE sem utilização."
+      ],
+      [
+       "1.4.4",
+       "Falta de aplicação dos recursos do PNATE no mercado financeiro."
+      ]
+     ]
+    },
+    {
+     "ministry": "26000",
+     "instrument": "CONVÊNIO SIAFI 530268",
+     "amount": 76289.5,
+     "agreement": "530268",
+     "findings": [
+      [
+       "1.5.1",
+       "Falhas nos Procedimentos Formais de Licitação."
+      ],
+      [
+       "1.5.2",
+       "Descumprimento da Lei nº 9.452/1997."
+      ]
+     ]
+    },
+    {
+     "ministry": "36000",
+     "instrument": "FUNDO A FUNDO OU CONCESSãO",
+     "amount": 248739.55,
+     "agreement": null,
+     "findings": [
+      [
+       "2.1.1",
+       "Veículo sem identificação do programa."
+      ]
+     ]
+    },
+    {
+     "ministry": "36000",
+     "instrument": "FUNDO A FUNDO OU CONCESSãO",
+     "amount": 1370736.0,
+     "agreement": null,
+     "findings": [
+      [
+       "2.2.1",
+       "Estruturação Inadequada do Conselho Municipal de Saúde."
+      ],
+      [
+       "2.2.2",
+       "Atuação Inadequada do Conselho Municipal de Saúde."
+      ],
+      [
+       "2.2.3",
+       "Ausência de Relatório de Gestão e Prestação de Contas Relativas a Recursos Repassados pelo FNS."
+      ],
+      [
+       "2.2.4",
+       "Ausência de Elementos Essenciais na Formulação do Plano Municipal de Saúde."
+      ],
+      [
+       "2.2.5",
+       "Fundo Municipal de Saúde não Estruturado."
+      ],
+      [
+       "2.2.6",
+       "Falta de Comprovação dos Gastos Realizados com os Recursos Repassados ao Programa."
+      ],
+      [
+       "2.2.7",
+       "Composição Indevida do Conselho Municipal de Saúde."
+      ]
+     ]
+    },
+    {
+     "ministry": "36000",
+     "instrument": "CONVÊNIO SIAFI 494923",
+     "amount": 512300.0,
+     "agreement": "494923",
+     "findings": [
+      [
+       "2.2.8",
+       "Aplicação parcial da contrapartida pelo convenente."
+      ],
+      [
+       "2.2.9",
+       "Ausência de identificação do número e do título do Convênio nas Notas Fiscais emitidas."
+      ]
+     ]
+    },
+    {
+     "ministry": "36000",
+     "instrument": "CONVÊNIO SIAFI 503844",
+     "amount": 588000.0,
+     "agreement": "503844",
+     "findings": [
+      [
+       "2.2.10",
+       "Formalização inadequada do termo de convênio n° 885/2004."
+      ]
+     ]
+    },
+    {
+     "ministry": "36000",
+     "instrument": "CONVÊNIO SIAFI 418793",
+     "amount": 88000.0,
+     "agreement": "418793",
+     "findings": [
+      [
+       "2.2.11",
+       "Ausência de apresentação da documentação comprobatória das despesas realizadas e da prestação de contas."
+      ],
+      [
+       "2.2.12",
+       "Ausência da aplicação da contrapartida pelo convenente."
+      ],
+      [
+       "2.2.13",
+       "Ausência de comprovação do recolhimento do saldo remanescente da conta do convênio."
+      ],
+      [
+       "2.2.14",
+       "Direcionamento na compra do veículo (a ser utilizado como UTI-Móvel - ambulância)."
+      ]
+     ]
+    },
+    {
+     "ministry": "36000",
+     "instrument": "CONVÊNIO SIAFI 455718",
+     "amount": 88000.0,
+     "agreement": "455718",
+     "findings": [
+      [
+       "2.2.15",
+       "Ausência de apresentação da documentação comprobatória da despesa realizada."
+      ],
+      [
+       "2.2.16",
+       "Falhas no procedimento licitatório."
+      ],
+      [
+       "2.2.17",
+       "Aplicação parcial da contrapartida pelo convenente."
+      ],
+      [
+       "2.2.18",
+       "Ausência de comprovação do recolhimento do saldo remanescente da conta do convênio."
+      ]
+     ]
+    },
+    {
+     "ministry": "36000",
+     "instrument": "FUNDO A FUNDO OU CONCESSãO",
+     "amount": 142496.13,
+     "agreement": null,
+     "findings": [
+      [
+       "2.3.1",
+       "Falta de controle quanto à aquisição e distribuição dos medicamentos básicos realizados pela Secretaria Municipal de Saúde."
+      ]
+     ]
+    },
+    {
+     "ministry": "51000",
+     "instrument": "CONTRATO DE REPASSE",
+     "amount": 134081.68,
+     "agreement": "508680",
+     "findings": [
+      [
+       "3.1.1",
+       "Falhas nos Procedimentos Formais de Licitação."
+      ],
+      [
+       "3.1.2",
+       "Ausência de Identificação do Número e do Título do Convênio em Notas Fiscais Emitidas."
+      ],
+      [
+       "3.1.3",
+       "Ausência de Comprovação de Regularidade Fiscal do Fornecedor Quando da Realização de Pagamentos."
+      ],
+      [
+       "3.1.4",
+       "Ausência de Comprovação pela Prefeitura Municipal de Formosa de emissão de Termos Provisório e Definitivo do Objeto Contratual."
+      ],
+      [
+       "3.1.5",
+       "Descumprimento da Lei nº 9.452/97."
+      ]
+     ]
+    },
+    {
+     "ministry": "51000",
+     "instrument": "CONTRATO DE REPASSE",
+     "amount": 187547.71,
+     "agreement": "528887",
+     "findings": [
+      [
+       "3.1.6",
+       "Falhas nos Procedimentos Formais de Licitação."
+      ],
+      [
+       "3.1.7",
+       "Ausência de Identificação do Número e do Título do Convênio em Nota Fiscal Emitida."
+      ],
+      [
+       "3.1.8",
+       "Descumprimento da Lei nº 9.452/97."
+      ]
+     ]
+    },
+    {
+     "ministry": "53000",
+     "instrument": "CONVÊNIO SIAFI 473097",
+     "amount": 1563795.48,
+     "agreement": "473097",
+     "findings": [
+      [
+       "4.1.1",
+       "Utilização de recursos para o pagamento de serviços não pactuados no convênio."
+      ]
+     ]
+    },
+    {
+     "ministry": "53000",
+     "instrument": "CONVÊNIO SIAFI 544536",
+     "amount": 160310.0,
+     "agreement": "544536",
+     "findings": [
+      [
+       "4.2.1",
+       "Utilização de recursos em finalidade diversa da estabelecida no plano de trabalho do convênio."
+      ]
+     ]
+    },
+    {
+     "ministry": "55000",
+     "instrument": "CONVÊNIO SIAFI 455139",
+     "amount": 718200.0,
+     "agreement": "455139",
+     "findings": [
+      [
+       "5.1.1",
+       "Documentação solicitada pela Controladoria Geral da União não apresentada em tempo hábil."
+      ],
+      [
+       "5.1.2",
+       "Falta de identificação do Convênio nas Notas Fiscais e apresentação de Prestação de Contas fora do prazo."
+      ]
+     ]
+    },
+    {
+     "ministry": "55000",
+     "instrument": "FUNDO A FUNDO OU CONCESSãO",
+     "amount": 114583.03,
+     "agreement": null,
+     "findings": [
+      [
+       "5.2.1",
+       "Concessão de bolsa a agentes jovens que não satisfizeram a condição de freqüência mínima."
+      ],
+      [
+       "5.2.2",
+       "Meta informada não está sendo executada."
+      ]
+     ]
+    },
+    {
+     "ministry": "55000",
+     "instrument": "FUNDO A FUNDO OU CONCESSãO",
+     "amount": 54464.0,
+     "agreement": null,
+     "findings": [
+      [
+       "5.2.3",
+       "Recursos não aplicados no mercado financeiro."
+      ],
+      [
+       "5.2.4",
+       "Meta informada não está sendo executada."
+      ]
+     ]
+    },
+    {
+     "ministry": "55000",
+     "instrument": "CONVÊNIO SIAFI 499448",
+     "amount": 82800.0,
+     "agreement": "499448",
+     "findings": [
+      [
+       "5.3.1",
+       "Documentação solicitada pela Controladoria Geral da União não apresentada em tempo hábil."
+      ]
+     ]
+    },
+    {
+     "ministry": "55000",
+     "instrument": null,
+     "amount": null,
+     "agreement": null,
+     "findings": [
+      [
+       "5.4.1",
+       "Conselho Municipal de Assistência Social não realiza supervisões/acompanhamento dos programas assistenciais executados no município."
+      ]
+     ]
+    },
+    {
+     "ministry": "55000",
+     "instrument": "FUNDO A FUNDO OU CONCESSãO",
+     "amount": null,
+     "agreement": null,
+     "findings": [
+      [
+       "5.5.1",
+       "Falta de conta específica para execução de recursos próprios no FMAS - Fundo Municipal de Assistência Social."
+      ]
+     ]
+    },
+    {
+     "ministry": "55000",
+     "instrument": "CONVÊNIO SIAFI 498957",
+     "amount": 108000.0,
+     "agreement": "498957",
+     "findings": [
+      [
+       "5.5.2",
+       "Prestação de Contas em desacordo com a IN STN Nº01/97"
+      ]
+     ]
+    },
+    {
+     "ministry": "55000",
+     "instrument": "EXECUçãO DIRETA",
+     "amount": 5699960.0,
+     "agreement": null,
+     "findings": [
+      [
+       "5.6.1",
+       "Inoperância do Conselho Municipal de Controle Social."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "agreements": {
+  "517135": {
+   "town": "SUD MENNUCCI/SP",
+   "state": false,
+   "process": "CR.NR.0171361-68"
+  },
+  "535950": {
+   "town": "SUD MENNUCCI/SP",
+   "state": false,
+   "process": "23400029691200539"
+  },
+  "548647": {
+   "town": "SUD MENNUCCI/SP",
+   "state": false,
+   "process": "00025004017462200570"
+  },
+  "551232": {
+   "town": "SUD MENNUCCI/SP",
+   "state": false,
+   "process": "CR.NR.0187449-48"
+  },
+  "551322": {
+   "town": "SUD MENNUCCI/SP",
+   "state": false,
+   "process": "CR.NR.0188595-49"
+  },
+  "576844": {
+   "town": "SUD MENNUCCI/SP",
+   "state": false,
+   "process": "CR.NR.0199022-47"
+  },
+  "519220": {
+   "town": "RIBEIRA/SP",
+   "state": false,
+   "process": "00025000058146200415"
+  },
+  "404743": {
+   "town": "RIBEIRA/SP",
+   "state": false,
+   "process": "CR.NR.0105229-68"
+  },
+  "491423": {
+   "town": "RIBEIRA/SP",
+   "state": false,
+   "process": "CR.NR.0157796-24"
+  },
+  "536630": {
+   "town": "RIBEIRA/SP",
+   "state": false,
+   "process": "CR.NR.0179599-97"
+  },
+  "467990": {
+   "town": "OUREM/PA",
+   "state": false,
+   "process": "25200.006107/02-14"
+  },
+  "439863": {
+   "town": "OUREM/PA",
+   "state": false,
+   "process": "25200.002500/01-40"
+  },
+  "467989": {
+   "town": "OUREM/PA",
+   "state": false,
+   "process": "25100.006073/01-05"
+  },
+  "503002": {
+   "town": "CHUVISCA/RS",
+   "state": false,
+   "process": "00025000070706200400"
+  },
+  "598182": {
+   "town": "CAMOCIM/CE",
+   "state": false,
+   "process": "23400002708200772"
+  },
+  "618025": {
+   "town": "CAMOCIM/CE",
+   "state": false,
+   "process": "00025000218168200785"
+  },
+  "419056": {
+   "town": "CAMOCIM/CE",
+   "state": false,
+   "process": "CR.NR.0101821-58"
+  },
+  "508540": {
+   "town": "CAMOCIM/CE",
+   "state": false,
+   "process": "CR.NR.0165514-80"
+  },
+  "509028": {
+   "town": "ALAGOA/MG",
+   "state": false,
+   "process": "CR.NR.0166892-81"
+  },
+  "533131": {
+   "town": "ALAGOA/MG",
+   "state": false,
+   "process": "CR.NR.0176016-87"
+  },
+  "453368": {
+   "town": "NATAL/RN",
+   "state": true,
+   "process": "23000.004781/200287"
+  },
+  "584595": {
+   "town": "FRANCISCO DANTAS/RN",
+   "state": false,
+   "process": "CR.NR.0198446-45"
+  },
+  "583564": {
+   "town": "FRANCISCO DANTAS/RN",
+   "state": false,
+   "process": "CR.NR.0196692-95"
+  },
+  "518386": {
+   "town": "DIVINESIA/MG",
+   "state": false,
+   "process": "CR.NR.0171092-04"
+  },
+  "487724": {
+   "town": "MACAPA/AP",
+   "state": false,
+   "process": "23400010528200331"
+  },
+  "488068": {
+   "town": "MACAPA/AP",
+   "state": false,
+   "process": "23400003236200341"
+  },
+  "395623": {
+   "town": "MACAPA/AP",
+   "state": true,
+   "process": "23000.005196/200032"
+  },
+  "395622": {
+   "town": "MACAPA/AP",
+   "state": true,
+   "process": "23000.005198/200021"
+  },
+  "395624": {
+   "town": "MACAPA/AP",
+   "state": true,
+   "process": "23000.005153/200057"
+  },
+  "406811": {
+   "town": "MACAPA/AP",
+   "state": false,
+   "process": "1940/2000"
+  },
+  "518090": {
+   "town": "MACAPA/AP",
+   "state": false,
+   "process": "CR.NR.0171676-67"
+  },
+  "516391": {
+   "town": "MACAPA/AP",
+   "state": false,
+   "process": "CR.NR.0168705-53"
+  },
+  "487014": {
+   "town": "MACAPA/AP",
+   "state": true,
+   "process": "08020.002074/2003-13"
+  },
+  "507060": {
+   "town": "MACAPA/AP",
+   "state": false,
+   "process": "08020.001933/2003-49"
+  },
+  "382406": {
+   "town": "MACAPA/AP",
+   "state": false,
+   "process": "00000250000267469941"
+  },
+  "385094": {
+   "town": "MACAPA/AP",
+   "state": false,
+   "process": "00000250000285499911"
+  },
+  "382408": {
+   "town": "MACAPA/AP",
+   "state": false,
+   "process": "00000250000285509909"
+  },
+  "386498": {
+   "town": "MACAPA/AP",
+   "state": false,
+   "process": "00000250000293699975"
+  },
+  "382407": {
+   "town": "MACAPA/AP",
+   "state": false,
+   "process": "00000250000293709954"
+  },
+  "443013": {
+   "town": "MACAPA/AP",
+   "state": false,
+   "process": "25115.000922/01-40"
+  },
+  "490434": {
+   "town": "MACAPA/AP",
+   "state": false,
+   "process": "25100.057470/03-07"
+  },
+  "497613": {
+   "town": "MACAPA/AP",
+   "state": false,
+   "process": "25013.000059/2003-31"
+  },
+  "408713": {
+   "town": "MACAPA/AP",
+   "state": false,
+   "process": "00000250000140810039"
+  },
+  "406720": {
+   "town": "MACAPA/AP",
+   "state": false,
+   "process": "25000.010846/00-52"
+  },
+  "471055": {
+   "town": "MACAPA/AP",
+   "state": false,
+   "process": "00025000043214200271"
+  },
+  "408714": {
+   "town": "MACAPA/AP",
+   "state": false,
+   "process": "00000250000092990044"
+  },
+  "506281": {
+   "town": "MACAPA/AP",
+   "state": false,
+   "process": "00025000068935200456"
+  },
+  "509615": {
+   "town": "MACAPA/AP",
+   "state": false,
+   "process": "00025000057803200407"
+  },
+  "446751": {
+   "town": "MACAPA/AP",
+   "state": false,
+   "process": "59000.002800/2001-05"
+  },
+  "450663": {
+   "town": "MACAPA/AP",
+   "state": false,
+   "process": "59000.003688/2001-11"
+  },
+  "450934": {
+   "town": "MACAPA/AP",
+   "state": false,
+   "process": "59050.001124/2001-59"
+  },
+  "490850": {
+   "town": "MACAPA/AP",
+   "state": false,
+   "process": "44000.000926/2002-41"
+  },
+  "487139": {
+   "town": "MACAPA/AP",
+   "state": false,
+   "process": "71000.002909/2003-00"
+  },
+  "487245": {
+   "town": "MACAPA/AP",
+   "state": false,
+   "process": "71000.002908/2003-57"
+  },
+  "524644": {
+   "town": "MACAPA/AP",
+   "state": false,
+   "process": "71000.003810/2004-06"
+  },
+  "499115": {
+   "town": "MACAPA/AP",
+   "state": false,
+   "process": "71000.002696/2003-16"
+  },
+  "504179": {
+   "town": "MACAPA/AP",
+   "state": false,
+   "process": "71000.003235/2003-52"
+  },
+  "525173": {
+   "town": "MACAPA/AP",
+   "state": false,
+   "process": "71000.003807/2004-84"
+  },
+  "486572": {
+   "town": "FORMOSA/GO",
+   "state": false,
+   "process": "23400010498200362"
+  },
+  "484847": {
+   "town": "FORMOSA/GO",
+   "state": false,
+   "process": "23000013122200312"
+  },
+  "505640": {
+   "town": "FORMOSA/GO",
+   "state": false,
+   "process": "23400009397200420"
+  },
+  "530268": {
+   "town": "FORMOSA/GO",
+   "state": false,
+   "process": "23400006981200512"
+  },
+  "494923": {
+   "town": "FORMOSA/GO",
+   "state": false,
+   "process": "25005.002379/2003-24"
+  },
+  "503844": {
+   "town": "FORMOSA/GO",
+   "state": false,
+   "process": "00025000059611200427"
+  },
+  "418793": {
+   "town": "FORMOSA/GO",
+   "state": false,
+   "process": "00025000049215200149"
+  },
+  "455718": {
+   "town": "FORMOSA/GO",
+   "state": false,
+   "process": "00025000056801200221"
+  },
+  "508680": {
+   "town": "FORMOSA/GO",
+   "state": false,
+   "process": "CR.NR.0164534-93"
+  },
+  "528887": {
+   "town": "FORMOSA/GO",
+   "state": false,
+   "process": "CR.NR.0176441-36"
+  },
+  "473097": {
+   "town": "FORMOSA/GO",
+   "state": false,
+   "process": "59050.000927/2001-96"
+  },
+  "544536": {
+   "town": "FORMOSA/GO",
+   "state": false,
+   "process": "59150000028200599"
+  },
+  "455139": {
+   "town": "FORMOSA/GO",
+   "state": false,
+   "process": "44005.003179/2002-52"
+  },
+  "499448": {
+   "town": "FORMOSA/GO",
+   "state": false,
+   "process": "71000.000271/2004-45"
+  },
+  "498957": {
+   "town": "FORMOSA/GO",
+   "state": false,
+   "process": "71000.002224/2003-55"
+  }
+ }
+}

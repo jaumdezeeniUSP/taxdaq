@@ -1,0 +1,57 @@
+# Municipal audits
+
+Verified on 29 December 2026. The page follows the findings of federal audits in ten Brazilian towns and shows the last step that public records reveal for the agreements behind them. `data/municipal.json` holds the findings and `data/agreements.json` holds the first copy of the statuses, from the government file of 11 December 2026.
+
+## The towns
+
+The Comptroller General (CGU) drew towns in public lotteries and audited the federal money they received. Its [report portal](https://eaud.cgu.gov.br) holds 842 reports titled “Sorteio de Municípios” from lotteries 20 to 33. We ranked them by the SHA-256 of `2026-12-29|<report id>` and took the ten lowest, before reading any report. Anyone can repeat the draw.
+
+| Town             | State | Lottery | Report                                                       |
+| ---------------- | ----- | ------- | ------------------------------------------------------------ |
+| Sud Mennucci     | SP    | 27      | [867942](https://eaud.cgu.gov.br/relatorios/download/867942) |
+| Ribeira          | SP    | 25      | [868075](https://eaud.cgu.gov.br/relatorios/download/868075) |
+| Ourém            | PA    | 21      | [868361](https://eaud.cgu.gov.br/relatorios/download/868361) |
+| Chuvisca         | RS    | 22      | [868281](https://eaud.cgu.gov.br/relatorios/download/868281) |
+| Camocim          | CE    | 28      | [867931](https://eaud.cgu.gov.br/relatorios/download/867931) |
+| Alagoa           | MG    | 25      | [868115](https://eaud.cgu.gov.br/relatorios/download/868115) |
+| Francisco Dantas | RN    | 27      | [867956](https://eaud.cgu.gov.br/relatorios/download/867956) |
+| Divinésia        | MG    | 24      | [868180](https://eaud.cgu.gov.br/relatorios/download/868180) |
+| Macapá           | AP    | 20      | [868450](https://eaud.cgu.gov.br/relatorios/download/868450) |
+| Formosa          | GO    | 21      | [868378](https://eaud.cgu.gov.br/relatorios/download/868378) |
+
+## Rules
+
+- **Findings.** `scripts/municipal.py` reads the PDF of each report. It keeps the number and title of every finding, the ministry, the amount audited and the total the report prints. The build stops if the numbers in the body differ from the list in the report’s own summary. The ten reports hold 540 findings.
+- **Matching.** A block of findings is linked to an agreement only by a number printed in that block. Most headings print the agreement number of SIAFI, the federal accounting system. Otherwise the first number in the text that belongs to an agreement or contract of the same town is used. A similar object or amount is never enough. A block without such a number has no record to follow. The block of finding 1.1.2 in Formosa names agreement 484847 in its heading and also covers 484340 and 484846 in its text. It is linked to the first.
+- **Withheld titles.** Six titles point at one person or company: 3.2.7 in Ribeira, 4.1.1 in Alagoa, 1.1.3 and 3.1.6 in Chuvisca, 3.1.3 in Francisco Dantas and 4.4.12 in Macapá. The page shows the number and links to the report instead. A finding is not a conviction, and those named may have answered it since. Finding 2.1.1 in Ribeira has no title because the report prints only “X”.
+
+## What a status means
+
+Statuses come from the [open file of federal agreements](https://portaldatransparencia.gov.br/download-de-dados/convenios), described in its [data dictionary](https://portaldatransparencia.gov.br/dicionario-de-dados/convenios). The meanings below follow a [glossary](https://tce.pb.gov.br/wp-content/uploads/2024/12/glossario.pdf) that adapts the SIAFI manual. The grouping is ours.
+
+| Step on the page        | Official status                                                                   | Meaning                                                                                |
+| ----------------------- | --------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------- |
+| Completed               | `CONCLUÍDO`, accounts approved, with or without reservations                      | The agreement ended with the due process of rendering accounts                         |
+| Default suspended       | `INADIMPLÊNCIA SUSPENSA`                                                          | The holder asked a court or agency to suspend the default. The decision is provisional |
+| In default              | `INADIMPLENTE`, accounts rejected                                                 | Documents or accounts are late, or the accounts were rejected                          |
+| Closed, no reason given | `ARQUIVADO`, `BAIXADO`, `CANCELADO`, `CONVÊNIO ANULADO`, `EXCLUÍDO`, `RESCINDIDO` | The record was closed in another way. The file does not say why                        |
+| In progress             | Any other status, including one added later                                       | No final step is on record                                                             |
+
+The glossary says `ARQUIVADO` is for agreements that ended by 25 July 2002. The three archived agreements here ended in 2007 and 2008, so that definition does not explain them.
+
+## The live check
+
+Once a day `src/municipal-feed.js` reads the date of the newest file on the open data page. A date already seen downloads nothing. A newer file, a ZIP of about 70 MB, is read as a stream and only the agreements we follow are kept. Each change of status is stored with the date of the file that showed it. An older date, a missing agreement or column, or an incomplete file stops the update and the last good copy stays.
+
+## Limits
+
+- A status covers a whole agreement, not a finding. `CONCLUÍDO` does not say that a finding was corrected.
+- An audit finding is not a conviction.
+- Court cases, decisions of the Federal Court of Accounts (TCU) and repayments are not connected. No record here does not mean that nothing was done.
+- Amounts are nominal reais. The amount audited is not a loss, and it can differ from the agreement’s value.
+- Five linked agreements were signed by a state, not by the town: 453368 in Francisco Dantas, and 395622, 395623, 395624 and 487014 in Macapá. Their amounts can cover other places. The first is worth R$ 12.5 million, of which the report assigns R$ 85,435.08 to Francisco Dantas.
+- Ten towns cannot represent Brazil.
+
+## Updating
+
+Run `python3 scripts/municipal.py agreements.csv` with the unzipped open file. A directory with saved reports is accepted as a second argument. `tests/municipal.test.js` checks the data, the grouping and the live check without a network.

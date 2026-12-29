@@ -23,6 +23,8 @@ import { Countries, Correlation, Efficiency } from "./explore.jsx";
 import { Debt } from "./debt.jsx";
 import { PublicOutcomes } from "./public-outcomes.jsx";
 import { SalaryComparison } from "./salary.jsx";
+import { MunicipalAudits } from "./municipal.jsx";
+import { towns } from "./municipal.js";
 export const nav = {
   "/": "Clock",
   "/debt": "National debt",
@@ -43,6 +45,7 @@ export const pages = {
   "/correlation": Correlation,
   "/efficiency": Efficiency,
   "/public-outcomes": PublicOutcomes,
+  "/municipal-audits": MunicipalAudits,
   "/history": History,
   "/hidden-tax": Hidden,
   "/sources": Sources,
@@ -54,6 +57,7 @@ export const routeNames = {
   "/sitemap": "Search the TAXDAQ site map",
   "/efficiency": "Government efficiency",
   "/public-outcomes": "Public Outcomes",
+  "/municipal-audits": "Municipal audits",
   "/hidden-tax": "Hidden tax calculator",
 };
 export const directory = Object.fromEntries(codes.map((k) => [link(k), k]));
@@ -69,6 +73,13 @@ researchRoutes["/history/temporary-taxes-that-became-permanent"] = {
   code: "US",
   temporary: true,
 };
+for (const [town, name, state] of towns)
+  researchRoutes["/municipal-audits/" + town] = {
+    section: "/municipal-audits",
+    code: "BR",
+    town,
+    place: name + ", " + state,
+  };
 export const route = (path, k) =>
   path === "/"
     ? link(k)
@@ -119,6 +130,7 @@ function Shell({
   peerDebt,
   payrollState,
   portfolio,
+  audits,
   indicator,
   yearFilter,
   path,
@@ -246,7 +258,8 @@ function Shell({
             />
             <Picker
               code={code}
-              path={section}
+              // The audits cover Brazil only, so a country choice opens its clock.
+              path={section === "/municipal-audits" ? "/" : section}
               list={restricted.includes(section) ? supported : codes}
             />
           </div>
@@ -287,6 +300,8 @@ function Shell({
           peerDebt={peerDebt}
           payrollState={payrollState}
           portfolio={portfolio}
+          audits={audits}
+          town={researchRoutes[path]?.town}
           temporary={researchRoutes[path]?.temporary}
           {...feeds}
           indicator={indicator}
@@ -307,6 +322,7 @@ function Shell({
           <a href={href("/hidden-tax")}>{tr("Hidden taxes")}</a>
           <a href={href("/efficiency")}>{tr("Government efficiency")}</a>
           <a href={href("/public-outcomes")}>{tr("Public Outcomes")}</a>
+          <a href={url("/municipal-audits")}>{tr("Municipal audits")}</a>
           <a href={href("/sources")}>{tr("Method & sources")}</a>
           <a href={url("/sitemap")}>{tr("Site map")}</a>
         </div>
@@ -362,7 +378,7 @@ function SiteIndex() {
       path,
       r.temporary
         ? tr("Temporary Taxes That Became Permanent")
-        : names[r.code].name + " · " + tr(routeNames[r.section]),
+        : (r.place ?? names[r.code].name) + " · " + tr(routeNames[r.section]),
       r.temporary ? null : r.code,
     ]),
     ...Object.entries(directory).map(([p, k]) => [
