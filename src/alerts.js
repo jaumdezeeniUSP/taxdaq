@@ -127,7 +127,7 @@ export function byState(towns) {
 }
 
 // What one page needs. The index carries no agreement, only totals.
-export function alertsView({ index, checked, list, town }) {
+export function alertsView({ index, checked, list, town, back }) {
   const { date, totals, towns } = index;
   const named = (codes) =>
     Object.fromEntries(
@@ -141,6 +141,10 @@ export function alertsView({ index, checked, list, town }) {
       alerts: list.alerts.filter((a) => a.town === town),
       changes: list.changes.filter((c) => c.town === town),
       names: named([town]),
+      back: back && {
+        ...back,
+        payments: back.payments.filter((p) => p.code === town),
+      },
     };
   if (list) {
     const inside = Object.entries(towns).filter(
@@ -163,5 +167,5 @@ export function alertsView({ index, checked, list, town }) {
       names: named(changes.map((c) => c.town)),
     };
   }
-  return { ...base, totals, states: byState(towns) };
+  return { ...base, totals, states: byState(towns), back };
 }

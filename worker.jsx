@@ -24,6 +24,7 @@ import { portfolio } from "./src/public-outcomes.js";
 import debtData from "./data/debt.json";
 import { debtNews } from "./src/debt-news.js";
 import spending from "./data/spending.json";
+import nineToFive from "./data/nine-to-five.json";
 import { fetchSpending } from "./src/spending-feed.js";
 import clocks from "./data/clocks.json";
 import daily from "./data/daily.json";
@@ -37,6 +38,8 @@ import { view } from "./src/municipal.js";
 import townNames from "./data/town-names.json";
 import { fetchAlerts } from "./src/alerts-feed.js";
 import { alertsView } from "./src/alerts.js";
+import leniency from "./data/leniency.json";
+import { returned } from "./src/returned.js";
 import manifest from "./dist/.vite/manifest.json";
 const client = manifest["src/client.jsx"];
 const host = "https://taxdaq.org";
@@ -53,6 +56,7 @@ const titles = {
   "/countries": "Global tax rankings and world map",
   "/correlation": "Efficiency",
   "/history": "History of taxation and temporary taxes",
+  "/medicine-prices": "What public buyers in Brazil pay for medicines",
   "/sources": "Tax data sources and methodology",
   "/municipal-audits": "What happened after the audit?",
   "/municipal-alerts": "Federal agreements worth checking",
@@ -134,13 +138,18 @@ async function alerts(env, { town, state, search }) {
   try {
     if (!national || Date.now() > nationalUntil) {
       national = await alertRow(env, "index");
+      if (national)
+        national.back = {
+          date: leniency.refreshed,
+          payments: returned(leniency, national.value.towns),
+        };
       nationalUntil = Date.now() + 60000;
     }
   } catch (e) {
     console.error("National alerts unavailable", String(e));
   }
   if (!national) return null;
-  const { value: index, checked } = national;
+  const { value: index, checked, back } = national;
   if (search)
     return Object.entries(index.towns).map(([code, t]) => [
       code,
@@ -154,6 +163,7 @@ async function alerts(env, { town, state, search }) {
   return alertsView({
     index,
     checked,
+    back,
     ...(row && { list: { state: wanted, ...row.value } }),
     ...(row && known && { town }),
   });
@@ -410,12 +420,20 @@ export default {
       geo,
       start: Date.now(),
       ...(compare && { compare }),
-      ...(path === "/salary" && {
+      ...(["/salary", "/my-taxes"].includes(
+        researchRoutes[path]?.section || path,
+      ) && {
         payrollState: u.searchParams.get("state")?.slice(0, 3).toUpperCase(),
       }),
       ...(path === "/debt" && {
         debt: snapshot(code),
         ...(compare && { peerDebt: snapshot(compare) }),
+      }),
+      ...(path === "/nine-to-five" && {
+        accounts: {
+          countries: nineToFive.countries,
+          omitted: nineToFive.omitted,
+        },
       }),
       ...(path === "/public-outcomes" && {
         portfolio: portfolio((await read(env)).spending, code),

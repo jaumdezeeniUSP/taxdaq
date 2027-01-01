@@ -68,3 +68,13 @@ The page `/municipal-alerts` applies fixed rules to every agreement signed by a 
 - **Storage.** The totals and one list for each state are in the D1 table `alerts`, apart from `feeds`, because `feeds` is read whole for every page. Apply `schema.sql` before the first release. The page says so while the table is empty, and the daily run fills it. There is no bundled copy.
 - **Changes.** When a newer file arrives, new alerts, changes of status and agreements that left the file are stored for each state, up to 500.
 - **Names and map.** `scripts/town-names.py` and `scripts/brazil-map.js` rebuild them from IBGE. Thirty-one towns whose names differ between the two sources keep the name in the file, without accents.
+
+### Money that came back
+
+The page also shows the payments of leniency agreements to town health funds, from `data/leniency.json`. See [the method](leniency.md).
+
+- **Matching.** The panel names a fund as `FMS - Town/UF`. `src/returned.js` matches the town by name and state, ignoring accents and small words such as “de”. All 41 funds match one town. A fund that does not match is still listed, without a link.
+- **Not linked to a finding or an alert.** The panel does not say which contract or town loss a payment answers. So it is never added to or subtracted from the alerts.
+- **None of the ten audited towns** received such a payment, so their pages do not show this section.
+- **Company names stay out of the page.** They are in the official list it links to.
+- **Not live.** The file is a snapshot. `scripts/leniency.py` rebuilds it.

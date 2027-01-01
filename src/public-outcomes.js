@@ -82,6 +82,12 @@ export function portfolio(spending, code) {
     return {
       area,
       cost,
+      // The three figures behind the cost, so the page can show the arithmetic.
+      factors: {
+        income,
+        spending: own.years[costYear].pct,
+        weight: own.mix.weights[functions.indexOf(area)],
+      },
       ...result,
       peers,
     };
@@ -104,6 +110,7 @@ export function returns(code) {
   return {
     year: 2025,
     ratio: interest / added,
+    amounts: { rest, interest, wear, added },
     // The order also places the coins, so new assets come last.
     parts: Object.entries({ rest, interest, wear, added }).map(
       ([key, value]) => ({ key, share: (100 * value) / total }),

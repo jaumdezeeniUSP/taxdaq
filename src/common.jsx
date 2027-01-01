@@ -11,10 +11,11 @@ import {
 } from "lucide-react";
 import { comparisonPath } from "./comparison.js";
 import { slug } from "./model.js";
-export function Flag({ code }) {
+export function Flag({ code, lazy }) {
   return (
     <img
       className="flag"
+      loading={lazy ? "lazy" : undefined}
       alt=""
       width="22"
       height="16"
@@ -42,6 +43,7 @@ export function Select({
   set,
   options,
   label,
+  icon,
   language = false,
   onOpen,
 }) {
@@ -159,7 +161,12 @@ export function Select({
   }, [cursor]);
   return (
     <div ref={root} className={language ? "language-select" : "select"}>
-      {!language && <label htmlFor={id}>{label}</label>}
+      {!language && (
+        <label htmlFor={id}>
+          {icon}
+          {label}
+        </label>
+      )}
       <button
         id={id}
         type="button"

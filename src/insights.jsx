@@ -2,6 +2,8 @@ import React, { memo, useState } from "react";
 import { useLocale } from "./locale.js";
 import { historyFor, taxDays } from "./insights.js";
 import { Switch } from "./common.jsx";
+import { Explain } from "./explain.jsx";
+import { dayShareExplanation } from "./explain-pages.js";
 
 function Trend({ rows, precision = 2, label }) {
   const { num, pt } = useLocale();
@@ -131,13 +133,25 @@ function Trend({ rows, precision = 2, label }) {
     </div>
   );
 }
-function Days({ rate, label }) {
+function Days({ rate, label, ...of }) {
   const { num, tr, pt } = useLocale();
   const days = taxDays(rate);
   return (
     <div className="days-line">
       <div className="line">
-        <span>{label}</span>
+        <span>
+          {label}
+          <Explain
+            title={label}
+            get={() =>
+              dayShareExplanation({
+                ...of,
+                rate,
+                t: (en, br) => (pt ? br : en),
+              })
+            }
+          />
+        </span>
         <b>
           {num(rate, 2)}% · {num(days)} {tr("days")}
         </b>
@@ -236,18 +250,24 @@ export function TaxDays({ code, burden, benchmark }) {
         <div>
           {burden != null && (
             <Days
+              kind="yours"
               rate={burden * 100}
               label={t("Your estimate", "Sua estimativa")}
             />
           )}
           {benchmark && (
             <Days
+              kind="ibpt"
+              year={benchmark.year}
+              link={["IBPT", benchmark.url]}
               rate={benchmark.rate}
               label={t("IBPT · Brazil ", "IBPT · Brasil ") + benchmark.year}
             />
           )}
           {wage && (
             <Days
+              kind="wage"
+              year={wage.year}
               rate={wage.wage}
               label={
                 t("Average worker", "Trabalhador médio") + " · " + wage.year
@@ -256,6 +276,9 @@ export function TaxDays({ code, burden, benchmark }) {
           )}
           {tax && (
             <Days
+              kind="gdp"
+              year={tax.year}
+              source={tax.source}
               rate={tax.tax}
               label={
                 t("GDP equivalent", "Equivalente em PIB") +

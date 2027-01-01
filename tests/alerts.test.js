@@ -1,6 +1,8 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
 import { alertsView, collector, signal } from "../src/alerts.js";
+import { returned } from "../src/returned.js";
 import { fetchAlerts } from "../src/alerts-feed.js";
 import { stream, zip } from "./zip.js";
 
@@ -153,4 +155,52 @@ test("the file is filtered to town halls and refused when incomplete", async () 
   assert.equal(states.PA.alerts[0].released, 1234.56);
   assert.equal(await fetchAlerts(date, old, names, get(5000)), null);
   await assert.rejects(fetchAlerts("", old, names, get(10)), /Incomplete/);
+});
+
+test("a payment goes to one town, and is listed even without a match", () => {
+  const pay = (to, value) => ({ date: "2022-05-30", to, value });
+  const data = {
+    recipients: {
+      "FMS - Cabo Santo Agostinho/PE": "returned",
+      "FMS - Dias D´avila/BA": "returned",
+      "FMS - Areia/PB": "returned",
+      "FES - Bahia": "returned",
+      "FMS - Fine/PB": "penalty",
+    },
+    agreements: [
+      {
+        number: 30,
+        payments: [
+          pay("FMS - Cabo Santo Agostinho/PE", 3),
+          pay("FMS - Dias D´avila/BA", 2),
+          pay("FMS - Areia/PB", 1),
+          pay("FES - Bahia", 9),
+          pay("FMS - Fine/PB", 9),
+        ],
+      },
+    ],
+  };
+  const towns = {
+    "01": { name: "Cabo de Santo Agostinho", state: "PE" },
+    "02": { name: "Dias d'Ávila", state: "BA" },
+    "03": { name: "Areia", state: "RN" },
+  };
+  assert.deepEqual(
+    returned(data, towns).map((p) => [p.code, p.name, p.value]),
+    [
+      ["01", "Cabo de Santo Agostinho", 3],
+      ["02", "Dias d'Ávila", 2],
+      [undefined, "Areia", 1],
+    ],
+  );
+  towns["04"] = { name: "Cabo Santo Agostinho", state: "PE" };
+  assert.equal(returned(data, towns)[0].code, undefined);
+});
+
+test("the payments to towns add up to the total in the research note", () => {
+  const data = JSON.parse(readFileSync("data/leniency.json", "utf8"));
+  const list = returned(data, {});
+  assert.equal(list.length, 41);
+  const cents = list.reduce((sum, p) => sum + Math.round(p.value * 100), 0);
+  assert.equal(cents, 3404942348);
 });

@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 540" font-family="Arial, sans-serif" role="img" aria-label="Number of towns by distance from an FPM threshold in four IBGE counts">
+<rect width="760" height="540" fill="#fff"/>
+<text x="20" y="26" font-size="17" font-weight="bold" fill="#111">Towns by distance from the nearest FPM threshold</text>
+<text x="20" y="45" font-size="12" fill="#444">Eight thresholds up to 50,940. Bars are 0.5% wide. Orange earns the next step.</text>
+<text x="20" y="74" font-size="13" font-weight="bold" fill="#111">1980 Census, before these thresholds</text>
+<line x1="50" x2="370" y1="248" y2="248" stroke="#ddd"/><text x="45" y="252" font-size="11" text-anchor="end" fill="#555">0</text>
+<line x1="50" x2="370" y1="198" y2="198" stroke="#ddd"/><text x="45" y="202" font-size="11" text-anchor="end" fill="#555">50</text>
+<line x1="50" x2="370" y1="148" y2="148" stroke="#ddd"/><text x="45" y="152" font-size="11" text-anchor="end" fill="#555">100</text>
+<line x1="50" x2="370" y1="98" y2="98" stroke="#ddd"/><text x="45" y="102" font-size="11" text-anchor="end" fill="#555">150</text>
+<rect x="50.0" y="197" width="11.8" height="51" fill="#5b7083"/>
+<rect x="63.3" y="207" width="11.8" height="41" fill="#5b7083"/>
+<rect x="76.7" y="214" width="11.8" height="34" fill="#5b7083"/>
+<rect x="90.0" y="195" width="11.8" height="53" fill="#5b7083"/>
+<rect x="103.3" y="210" width="11.8" height="38" fill="#5b7083"/>
+<rect x="116.7" y="199" width="11.8" height="49" fill="#5b7083"/>
+<rect x="130.0" y="207" width="11.8" height="41" fill="#5b7083"/>
+<rect x="143.3" y="206" width="11.8" height="42" fill="#5b7083"/>
+<rect x="156.7" y="201" width="11.8" height="47" fill="#5b7083"/>
+<rect x="170.0" y="204" width="11.8" height="44" fill="#5b7083"/>
+<rect x="183.3" y="204" width="11.8" height="44" fill="#5b7083"/>
+<rect x="196.7" y="197" width="11.8" height="51" fill="#5b7083"/>
+<rect x="210.0" y="204" width="11.8" height="44" fill="#c2560c"/>
+<rect x="223.3" y="198" width="11.8" height="50" fill="#c2560c"/>
+<rect x="236.7" y="208" width="11.8" height="40" fill="#c2560c"/>
+<rect x="250.0" y="208" width="11.8" height="40" fill="#c2560c"/>
+<rect x="263.3" y="208" width="11.8" height="40" fill="#c2560c"/>
+<rect x="276.7" y="197" width="11.8" height="51" fill="#c2560c"/>
+<rect x="290.0" y="197" width="11.8" height="51" fill="#c2560c"/>
+<rect x="303.3" y="208" width="11.8" height="40" fill="#c2560c"/>
+<rect x="316.7" y="211" width="11.8" height="37" fill="#c2560c"/>
+<rect x="330.0" y="194" width="11.8" height="54" fill="#c2560c"/>
+<rect x="343.3" y="202" width="11.8" height="46" fill="#c2560c"/>
+<rect x="356.7" y="199" width="11.8" height="49" fill="#c2560c"/>
+<text x="50.0" y="263" font-size="11" text-anchor="middle" fill="#555">-6%</text>
+<text x="210.0" y="263" font-size="11" text-anchor="middle" fill="#555">threshold</text>
+<text x="370.0" y="263" font-size="11" text-anchor="middle" fill="#555">+6%</text>
+<text x="395" y="74" font-size="13" font-weight="bold" fill="#111">2010 Census</text>
+<line x1="425" x2="745" y1="248" y2="248" stroke="#ddd"/><text x="420" y="252" font-size="11" text-anchor="end" fill="#555">0</text>
+<line x1="425" x2="745" y1="198" y2="198" stroke="#ddd"/><text x="420" y="202" font-size="11" text-anchor="end" fill="#555">50</text>
+<line x1="425" x2="745" y1="148" y2="148" stroke="#ddd"/><text x="420" y="152" font-size="11" text-anchor="end" fill="#555">100</text>
+<line x1="425" x2="745" y1="98" y2="98" stroke="#ddd"/><text x="420" y="102" font-size="11" text-anchor="end" fill="#555">150</text>
+<rect x="425.0" y="198" width="11.8" height="50" fill="#5b7083"/>
+<rect x="438.3" y="209" width="11.8" height="39" fill="#5b7083"/>
+<rect x="451.7" y="209" width="11.8" height="39" fill="#5b7083"/>
+<rect x="465.0" y="196" width="11.8" height="52" fill="#5b7083"/>
+<rect x="478.3" y="206" width="11.8" height="42" fill="#5b7083"/>
+<rect x="491.7" y="209" width="11.8" height="39" fill="#5b7083"/>
+<rect x="505.0" y="222" width="11.8" height="26" fill="#5b7083"/>
+<rect x="518.3" y="211" width="11.8" height="37" fill="#5b7083"/>
+<rect x="531.7" y="214" width="11.8" height="34" fill="#5b7083"/>
+<rect x="545.0" y="220" width="11.8" height="28" fill="#5b7083"/>
+<rect x="558.3" y="225" width="11.8" height="23" fill="#5b7083"/>
+<rect x="571.7" y="228" width="11.8" height="20" fill="#5b7083"/>
+<rect x="585.0" y="121" width="11.8" height="127" fill="#c2560c"/>
+<rect x="598.3" y="117" width="11.8" height="131" fill="#c2560c"/>
+<rect x="611.7" y="164" width="11.8" height="84" fill="#c2560c"/>
+<rect x="625.0" y="173" width="11.8" height="75" fill="#c2560c"/>
+<rect x="638.3" y="184" width="11.8" height="64" fill="#c2560c"/>
+<rect x="651.7" y="188" width="11.8" height="60" fill="#c2560c"/>
+<rect x="665.0" y="186" width="11.8" height="62" fill="#c2560c"/>
+<rect x="678.3" y="174" width="11.8" height="74" fill="#c2560c"/>
+<rect x="691.7" y="178" width="11.8" height="70" fill="#c2560c"/>
+<rect x="705.0" y="187" width="11.8" height="61" fill="#c2560c"/>
+<rect x="718.3" y="187" width="11.8" height="61" fill="#c2560c"/>
+<rect x="731.7" y="187" width="11.8" height="61" fill="#c2560c"/>
+<text x="425.0" y="263" font-size="11" text-anchor="middle" fill="#555">-6%</text>
+<text x="585.0" y="263" font-size="11" text-anchor="middle" fill="#555">threshold</text>
+<text x="745.0" y="263" font-size="11" text-anchor="middle" fill="#555">+6%</text>
+<text x="20" y="312" font-size="13" font-weight="bold" fill="#111">2022 Census preview, December 2022</text>
+<line x1="50" x2="370" y1="486" y2="486" stroke="#ddd"/><text x="45" y="490" font-size="11" text-anchor="end" fill="#555">0</text>
+<line x1="50" x2="370" y1="436" y2="436" stroke="#ddd"/><text x="45" y="440" font-size="11" text-anchor="end" fill="#555">50</text>
+<line x1="50" x2="370" y1="386" y2="386" stroke="#ddd"/><text x="45" y="390" font-size="11" text-anchor="end" fill="#555">100</text>
+<line x1="50" x2="370" y1="336" y2="336" stroke="#ddd"/><text x="45" y="340" font-size="11" text-anchor="end" fill="#555">150</text>
+<rect x="50.0" y="422" width="11.8" height="64" fill="#5b7083"/>
+<rect x="63.3" y="443" width="11.8" height="43" fill="#5b7083"/>
+<rect x="76.7" y="442" width="11.8" height="44" fill="#5b7083"/>
+<rect x="90.0" y="447" width="11.8" height="39" fill="#5b7083"/>
+<rect x="103.3" y="428" width="11.8" height="58" fill="#5b7083"/>
+<rect x="116.7" y="446" width="11.8" height="40" fill="#5b7083"/>
+<rect x="130.0" y="437" width="11.8" height="49" fill="#5b7083"/>
+<rect x="143.3" y="436" width="11.8" height="50" fill="#5b7083"/>
+<rect x="156.7" y="436" width="11.8" height="50" fill="#5b7083"/>
+<rect x="170.0" y="437" width="11.8" height="49" fill="#5b7083"/>
+<rect x="183.3" y="441" width="11.8" height="45" fill="#5b7083"/>
+<rect x="196.7" y="432" width="11.8" height="54" fill="#5b7083"/>
+<rect x="210.0" y="393" width="11.8" height="93" fill="#c2560c"/>
+<rect x="223.3" y="395" width="11.8" height="91" fill="#c2560c"/>
+<rect x="236.7" y="402" width="11.8" height="84" fill="#c2560c"/>
+<rect x="250.0" y="417" width="11.8" height="69" fill="#c2560c"/>
+<rect x="263.3" y="418" width="11.8" height="68" fill="#c2560c"/>
+<rect x="276.7" y="428" width="11.8" height="58" fill="#c2560c"/>
+<rect x="290.0" y="428" width="11.8" height="58" fill="#c2560c"/>
+<rect x="303.3" y="422" width="11.8" height="64" fill="#c2560c"/>
+<rect x="316.7" y="436" width="11.8" height="50" fill="#c2560c"/>
+<rect x="330.0" y="426" width="11.8" height="60" fill="#c2560c"/>
+<rect x="343.3" y="428" width="11.8" height="58" fill="#c2560c"/>
+<rect x="356.7" y="427" width="11.8" height="59" fill="#c2560c"/>
+<text x="50.0" y="501" font-size="11" text-anchor="middle" fill="#555">-6%</text>
+<text x="210.0" y="501" font-size="11" text-anchor="middle" fill="#555">threshold</text>
+<text x="370.0" y="501" font-size="11" text-anchor="middle" fill="#555">+6%</text>
+<text x="395" y="312" font-size="13" font-weight="bold" fill="#111">2022 Census, final</text>
+<line x1="425" x2="745" y1="486" y2="486" stroke="#ddd"/><text x="420" y="490" font-size="11" text-anchor="end" fill="#555">0</text>
+<line x1="425" x2="745" y1="436" y2="436" stroke="#ddd"/><text x="420" y="440" font-size="11" text-anchor="end" fill="#555">50</text>
+<line x1="425" x2="745" y1="386" y2="386" stroke="#ddd"/><text x="420" y="390" font-size="11" text-anchor="end" fill="#555">100</text>
+<line x1="425" x2="745" y1="336" y2="336" stroke="#ddd"/><text x="420" y="340" font-size="11" text-anchor="end" fill="#555">150</text>
+<rect x="425.0" y="444" width="11.8" height="42" fill="#5b7083"/>
+<rect x="438.3" y="440" width="11.8" height="46" fill="#5b7083"/>
+<rect x="451.7" y="436" width="11.8" height="50" fill="#5b7083"/>
+<rect x="465.0" y="450" width="11.8" height="36" fill="#5b7083"/>
+<rect x="478.3" y="441" width="11.8" height="45" fill="#5b7083"/>
+<rect x="491.7" y="452" width="11.8" height="34" fill="#5b7083"/>
+<rect x="505.0" y="450" width="11.8" height="36" fill="#5b7083"/>
+<rect x="518.3" y="448" width="11.8" height="38" fill="#5b7083"/>
+<rect x="531.7" y="458" width="11.8" height="28" fill="#5b7083"/>
+<rect x="545.0" y="448" width="11.8" height="38" fill="#5b7083"/>
+<rect x="558.3" y="451" width="11.8" height="35" fill="#5b7083"/>
+<rect x="571.7" y="448" width="11.8" height="38" fill="#5b7083"/>
+<rect x="585.0" y="372" width="11.8" height="114" fill="#c2560c"/>
+<rect x="598.3" y="366" width="11.8" height="120" fill="#c2560c"/>
+<rect x="611.7" y="353" width="11.8" height="133" fill="#c2560c"/>
+<rect x="625.0" y="404" width="11.8" height="82" fill="#c2560c"/>
+<rect x="638.3" y="403" width="11.8" height="83" fill="#c2560c"/>
+<rect x="651.7" y="412" width="11.8" height="74" fill="#c2560c"/>
+<rect x="665.0" y="423" width="11.8" height="63" fill="#c2560c"/>
+<rect x="678.3" y="413" width="11.8" height="73" fill="#c2560c"/>
+<rect x="691.7" y="422" width="11.8" height="64" fill="#c2560c"/>
+<rect x="705.0" y="436" width="11.8" height="50" fill="#c2560c"/>
+<rect x="718.3" y="431" width="11.8" height="55" fill="#c2560c"/>
+<rect x="731.7" y="436" width="11.8" height="50" fill="#c2560c"/>
+<text x="425.0" y="501" font-size="11" text-anchor="middle" fill="#555">-6%</text>
+<text x="585.0" y="501" font-size="11" text-anchor="middle" fill="#555">threshold</text>
+<text x="745.0" y="501" font-size="11" text-anchor="middle" fill="#555">+6%</text>
+<text x="20" y="532" font-size="11" fill="#555">Source: IBGE. State capitals excluded. Calculation: scripts/fpm-thresholds.py</text></svg>

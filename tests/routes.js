@@ -55,6 +55,13 @@ async function check() {
           body.includes('rel="canonical" href="' + canonical + '"') &&
           body.includes("application/ld+json"),
       );
+      const { code, clocks, start } = JSON.parse(
+        body.match(
+          /<script type="application\/json" id="initial">(.*?)<\/script>/s,
+        )[1],
+      );
+      const showLoans = code === "BR";
+      assert.equal(footer.includes("/installments"), showLoans, pathname);
       const menu = body.match(/<nav[^>]*>(.*?)<\/nav>/s)[1];
       assert.deepEqual(
         [...menu.matchAll(/<a [^>]+>(.*?)<\/a>/g)].map((m) => m[1]),
@@ -63,6 +70,7 @@ async function check() {
           "National debt",
           "My Taxes",
           "Calculator",
+          ...(showLoans ? ["Loans"] : []),
           "Countries",
           "Efficiency",
           "Sources",
@@ -72,11 +80,6 @@ async function check() {
       assert.ok(title && !titles.has(title));
       titles.add(title);
       if (/^\/(pt-br\/)?countries\/[^/]+$/.test(pathname)) {
-        const { code, clocks, start } = JSON.parse(
-          body.match(
-            /<script type="application\/json" id="initial">(.*?)<\/script>/s,
-          )[1],
-        );
         const board = body.match(/id="collections">(.*?)<\/section>/s)?.[1];
         assert.ok(board?.includes('class="leak"'));
         assert.ok(

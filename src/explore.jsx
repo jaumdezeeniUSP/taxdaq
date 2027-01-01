@@ -7,6 +7,12 @@ import countries from "world-atlas/countries-110m.json";
 import { codes, names, compareScore } from "./model.js";
 import { Picker, Select, Flag, Note } from "./common.jsx";
 import { pearson, position } from "./babel.js";
+import { Explain } from "./explain.jsx";
+import {
+  explainedRankings,
+  rankingExplanation,
+  scoreExplanation,
+} from "./explain-pages.js";
 const tax = {
   tax: "Tax revenue / GDP",
   wage: "Effective personal rate",
@@ -216,7 +222,22 @@ export function Countries({ code, indicator, yearFilter }) {
           <tbody>
             {Object.entries(rankings).map(([k, t]) => (
               <tr key={k}>
-                <td>{tr(t)}</td>
+                <td>
+                  {tr(t)}
+                  {explainedRankings.includes(k) && (
+                    <Explain
+                      title={tr(t) + " · " + names[a].name}
+                      get={() =>
+                        rankingExplanation({
+                          code: a,
+                          year,
+                          field: k,
+                          t: (en, br) => (pt ? br : en),
+                        })
+                      }
+                    />
+                  )}
+                </td>
                 {[a, b].map((c, i) => (
                   <td key={i}>{val(get(c, year, k), k)}</td>
                 ))}
@@ -501,7 +522,28 @@ export function Efficiency({ code }) {
                 {["gdpp", "age", "tax", "expenses", out].map((f) => (
                   <th key={f}>{tr(measures[f])}</th>
                 ))}
-                <th>{tr("Score")}</th>
+                <th>
+                  {tr("Score")}
+                  <Explain
+                    title={tr("Score") + " · " + names[base].name}
+                    get={() =>
+                      scoreExplanation({
+                        peers,
+                        row: peers.find((r) => r.c === base),
+                        out,
+                        lower: ["gini", "safety"].includes(out),
+                        weight,
+                        resource,
+                        names: {
+                          outcome: tr(quality[out]),
+                          tax: tr(measures.tax),
+                          expenses: tr(measures.expenses),
+                        },
+                        t: (en, br) => (pt ? br : en),
+                      })
+                    }
+                  />
+                </th>
               </tr>
             </thead>
             <tbody>

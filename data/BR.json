@@ -82,7 +82,16 @@
     ],
     "sales": 0.21951219512195122,
     "share": 0.6,
-    "note": "Twelve equal salary payments. Annual IRPF with the 20% simplified deduction capped at R$17,640 and income-based relief through R$88,200, plus employee INSS. São Paulo ICMS is 18% of the selected gross spending. Excludes 13th salary, special deductions, federal consumption taxes and other levies."
+    "note": "Twelve equal salary payments. Annual IRPF with the 20% simplified deduction capped at R$17,640 and income-based relief through R$88,200, plus employee INSS. São Paulo ICMS is 18% of the selected gross spending. Excludes 13th salary, special deductions, federal consumption taxes and other levies.",
+    "states": {
+      "SP": { "name": "São Paulo" },
+      "ES": {
+        "name": "Espírito Santo",
+        "label": "2026 · Espírito Santo, single",
+        "sales": 0.20481927710843373,
+        "note": "Twelve equal salary payments. Annual IRPF with the 20% simplified deduction capped at R$17,640 and income-based relief through R$88,200, plus employee INSS. Espírito Santo ICMS is 17% of the selected gross spending. Excludes 13th salary, special deductions, federal consumption taxes and other levies."
+      }
+    }
   },
   "products": {
     "Gasoline": [0, 2.25, 6.65, "litre", "ANP national price for regular gasoline, 3–9 May 2026. Holds R$1.57 in state and R$0.68 in federal taxes fixed per litre."],
@@ -144,6 +153,7 @@
     ["INSS · Employee contributions for 2026", "https://www.gov.br/inss/pt-br/direitos-e-deveres/inscricao-e-contribuicao/tabela-de-contribuicao-mensal/tabela-de-contribuicao-mensal"],
     ["São Paulo Assembly · ICMS law 6,374, articles 33–34 and amendments", "https://www.al.sp.gov.br/repositorio/legislacao/lei/1989/alteracao-lei-6374-01.03.1989.html"],
     ["São Paulo Treasury · Tax-inclusive ICMS calculation", "https://legislacao.fazenda.sp.gov.br/Paginas/RC5141_2015.aspx"],
+    ["Espírito Santo Treasury · ICMS law 7,000, articles 11 and 20 and amendments", "https://sefaz.es.gov.br/media/Legisla%C3%A7%C3%A3o/Destaques/document-send-php-7.pdf"],
     ["ANP · Gasoline price composition, 3–9 May 2026", "https://www.gov.br/anp/pt-br/assuntos/precos-e-defesa-da-concorrencia/precos/arq-sintese-semanal/2026/sintese-precos-19.pdf"],
     ["São Paulo Treasury · Basic grocery basket and table salt", "https://legislacao.fazenda.sp.gov.br/Paginas/RC26357_2022.aspx"],
     ["São Paulo Treasury · Electricity rates", "https://legislacao.fazenda.sp.gov.br/Paginas/Informativo-SPF.aspx"],

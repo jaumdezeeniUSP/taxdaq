@@ -1,0 +1,1178 @@
+{
+ "about": "Tests of the medicine price reference. See research/medicine-reference.md.",
+ "checked": "2026-12-30",
+ "published": {
+  "medicines": 2681,
+  "catalog codes": 2139,
+  "under 10 buyers": 899,
+  "purchases": 112957,
+  "buyers": 1322,
+  "from": "2025-12-31",
+  "to": "2026-12-30"
+ },
+ "rows": {
+  "Compras.gov.br": {
+   "read": 274063,
+   "unit missing, unclear or in conflict with the name": 24621,
+   "no unit price": 966,
+   "bought abroad": 1
+  },
+  "BPS": {
+   "read": 61441,
+   "unit missing, unclear or in conflict with the name": 517
+  },
+  "both": {
+   "lots added to another": 5018,
+   "in both sources": 7017
+  },
+  "purchases": 297364
+ },
+ "read one by one": {
+  "right": 180,
+  "cannot tell": 17,
+  "wrong": 3,
+  "right, but the text only repeats the catalog or says nothing of the medicine": 151,
+  "wrong, range": [
+   0.0051,
+   0.0432
+  ],
+  "wrong or cannot tell, range": [
+   0.0657,
+   0.1494
+  ]
+ },
+ "registrations": {
+  "tablets and capsules": {
+   "with a listed registration": 19180,
+   "substance differs": 109,
+   "form or content differs": 223,
+   "strength compared": 18279,
+   "strength differs": 301
+  },
+  "other forms": {
+   "with a listed registration": 16644,
+   "substance differs": 266,
+   "form or content differs": 1866,
+   "strength compared": 15574,
+   "strength differs": 1863
+  }
+ },
+ "spread": {
+  "purchases": 107971,
+  "medicines": 1900,
+  "explained": {
+   "quantity": {
+    "explained": 0.1685,
+    "range": [
+     0.1446,
+     0.1886
+    ]
+   },
+   "region": {
+    "explained": 0.0233,
+    "range": [
+     0.0094,
+     0.0351
+    ]
+   },
+   "month": {
+    "explained": -0.0032,
+    "range": [
+     -0.0077,
+     0.0021
+    ]
+   },
+   "level of government": {
+    "explained": 0.0266,
+    "range": [
+     0.0142,
+     0.0397
+    ]
+   },
+   "purchase method": {
+    "explained": 0.059,
+    "range": [
+     0.0434,
+     0.0736
+    ]
+   },
+   "all together": {
+    "explained": 0.2119,
+    "range": [
+     0.1873,
+     0.24
+    ]
+   }
+  },
+  "price change for ten times the quantity": -0.1427,
+  "upper over lower quarter": 1.338,
+  "upper over lower quarter, adjusted": 1.313
+ },
+ "choice on January to June 2026, loss": {
+  "plain": 0.16813,
+  "quantity": 0.15622,
+  "quantity and region": 0.15474
+ },
+ "test on July to December 2026": {
+  "reference": {
+   "purchases": 54835,
+   "buyers": 950,
+   "medicines": 2772,
+   "below": 0.2655,
+   "inside": 0.4624,
+   "above": 0.2721,
+   "inside range": [
+    0.4477,
+    0.476
+   ],
+   "inside, buyers equal": 0.3904,
+   "above, buyers equal": 0.3867,
+   "typical error": 0.1557,
+   "typical error range": [
+    0.1492,
+    0.1636
+   ],
+   "within a quarter": 0.6644,
+   "loss": 0.13783
+  },
+  "buyers new to the medicine": {
+   "purchases": 36838,
+   "buyers": 920,
+   "medicines": 2684,
+   "below": 0.2553,
+   "inside": 0.4547,
+   "above": 0.2901,
+   "inside range": [
+    0.4368,
+    0.47
+   ],
+   "inside, buyers equal": 0.3859,
+   "above, buyers equal": 0.39,
+   "typical error": 0.1637,
+   "typical error range": [
+    0.1555,
+    0.1731
+   ],
+   "within a quarter": 0.6457,
+   "loss": 0.14854
+  },
+  "medicines bought ten times or more": {
+   "purchases": 48344,
+   "buyers": 896,
+   "medicines": 1220,
+   "below": 0.2657,
+   "inside": 0.4655,
+   "above": 0.2688,
+   "inside range": [
+    0.4504,
+    0.48
+   ],
+   "inside, buyers equal": 0.3881,
+   "above, buyers equal": 0.3858,
+   "typical error": 0.1526,
+   "typical error range": [
+    0.1462,
+    0.16
+   ],
+   "within a quarter": 0.6731,
+   "loss": 0.13426
+  },
+  "cities only": {
+   "purchases": 23390,
+   "buyers": 271,
+   "medicines": 2121,
+   "below": 0.2658,
+   "inside": 0.4764,
+   "above": 0.2578,
+   "inside range": [
+    0.4498,
+    0.4993
+   ],
+   "inside, buyers equal": 0.4478,
+   "above, buyers equal": 0.3138,
+   "typical error": 0.1568,
+   "typical error range": [
+    0.1473,
+    0.1696
+   ],
+   "within a quarter": 0.6659,
+   "loss": 0.131
+  },
+  "plain median": {
+   "purchases": 54835,
+   "buyers": 950,
+   "medicines": 2772,
+   "below": 0.2338,
+   "inside": 0.4912,
+   "above": 0.275,
+   "inside range": [
+    0.474,
+    0.5064
+   ],
+   "inside, buyers equal": 0.4035,
+   "above, buyers equal": 0.4315,
+   "typical error": 0.1657,
+   "typical error range": [
+    0.1562,
+    0.175
+   ],
+   "within a quarter": 0.6382,
+   "loss": 0.15323
+  },
+  "plain median less reference (added after the first run)": {
+   "typical error": 0.0101,
+   "typical error range": [
+    0.0033,
+    0.0153
+   ],
+   "loss": 0.01541,
+   "loss range": [
+    0.0131,
+    0.0179
+   ],
+   "loss, buyers equal": 0.03862,
+   "loss, buyers equal, range": [
+    0.0346,
+    0.0431
+   ]
+  },
+  "another medicine (placebo)": {
+   "purchases": 54835,
+   "buyers": 950,
+   "medicines": 2772,
+   "below": 0.4668,
+   "inside": 0.0508,
+   "above": 0.4824,
+   "inside range": [
+    0.0489,
+    0.0529
+   ],
+   "inside, buyers equal": 0.0472,
+   "above, buyers equal": 0.5766,
+   "typical error": 5.7276,
+   "typical error range": [
+    5.5643,
+    5.8892
+   ],
+   "within a quarter": 0.0721,
+   "loss": 1.10043
+  },
+  "BPS alone": {
+   "purchases": 38436,
+   "buyers": 754,
+   "medicines": 911,
+   "below": 0.2177,
+   "inside": 0.4496,
+   "above": 0.3327,
+   "inside range": [
+    0.4315,
+    0.4688
+   ],
+   "inside, buyers equal": 0.3173,
+   "above, buyers equal": 0.5335,
+   "typical error": 0.18,
+   "typical error range": [
+    0.169,
+    0.1913
+   ],
+   "within a quarter": 0.6131,
+   "loss": 0.15961
+  },
+  "reference, same purchases as BPS": {
+   "purchases": 38436,
+   "buyers": 754,
+   "medicines": 911,
+   "below": 0.2626,
+   "inside": 0.4696,
+   "above": 0.2678,
+   "inside range": [
+    0.4525,
+    0.486
+   ],
+   "inside, buyers equal": 0.3682,
+   "above, buyers equal": 0.4121,
+   "typical error": 0.1528,
+   "typical error range": [
+    0.1456,
+    0.1611
+   ],
+   "within a quarter": 0.6773,
+   "loss": 0.13076
+  }
+ },
+ "purchases are items": {
+  "items in the test": 54835,
+  "purchases they come from": 4530
+ },
+ "by size and kind of purchase (added after a review)": {
+  "all": {
+   "purchases": 54835,
+   "buyers": 950,
+   "above": 0.2721,
+   "above range": [
+    0.2552,
+    0.2905
+   ],
+   "inside": 0.4624,
+   "typical price over the middle": 1.002
+  },
+  "under 10 units": {
+   "purchases": 821,
+   "buyers": 284,
+   "above": 0.5956,
+   "above range": [
+    0.5263,
+    0.6533
+   ],
+   "inside": 0.2497,
+   "typical price over the middle": 1.47
+  },
+  "10 to 99 units": {
+   "purchases": 4266,
+   "buyers": 606,
+   "above": 0.4255,
+   "above range": [
+    0.3921,
+    0.4632
+   ],
+   "inside": 0.3244,
+   "typical price over the middle": 1.067
+  },
+  "100 to 499 units": {
+   "purchases": 11028,
+   "buyers": 709,
+   "above": 0.3022,
+   "above range": [
+    0.2793,
+    0.3238
+   ],
+   "inside": 0.3886,
+   "typical price over the middle": 0.997
+  },
+  "under 500 units": {
+   "purchases": 16115,
+   "buyers": 887,
+   "above": 0.3498,
+   "above range": [
+    0.3261,
+    0.373
+   ],
+   "inside": 0.3646,
+   "typical price over the middle": 1.02
+  },
+  "500 to 9,999 units": {
+   "purchases": 23126,
+   "buyers": 607,
+   "above": 0.2361,
+   "above range": [
+    0.2201,
+    0.2541
+   ],
+   "inside": 0.4654,
+   "typical price over the middle": 0.98
+  },
+  "10,000 units or more": {
+   "purchases": 15594,
+   "buyers": 375,
+   "above": 0.2451,
+   "above range": [
+    0.2193,
+    0.2699
+   ],
+   "inside": 0.5592,
+   "typical price over the middle": 1.018
+  },
+  "auction": {
+   "purchases": 51007,
+   "buyers": 695,
+   "above": 0.2508,
+   "above range": [
+    0.2342,
+    0.2678
+   ],
+   "inside": 0.4763,
+   "typical price over the middle": 0.994
+  },
+  "auction, under 500 units": {
+   "purchases": 13248,
+   "buyers": 630,
+   "above": 0.2941,
+   "above range": [
+    0.2721,
+    0.3181
+   ],
+   "inside": 0.3913,
+   "typical price over the middle": 0.991
+  },
+  "direct": {
+   "purchases": 3686,
+   "buyers": 389,
+   "above": 0.5562,
+   "above range": [
+    0.5098,
+    0.6036
+   ],
+   "inside": 0.28,
+   "typical price over the middle": 1.276
+  },
+  "direct, under 500 units": {
+   "purchases": 2775,
+   "buyers": 364,
+   "above": 0.6007,
+   "above range": [
+    0.552,
+    0.645
+   ],
+   "inside": 0.2465,
+   "typical price over the middle": 1.377
+  },
+  "direct, 500 units or more": {
+   "purchases": 911,
+   "buyers": 151,
+   "above": 0.4204,
+   "above range": [
+    0.3438,
+    0.501
+   ],
+   "inside": 0.382,
+   "typical price over the middle": 1.086
+  },
+  "court order (BPS)": {
+   "purchases": 115,
+   "buyers": 14,
+   "above": 0.313,
+   "above range": [
+    0.2451,
+    0.4204
+   ],
+   "inside": 0.4696,
+   "typical price over the middle": 1.007
+  },
+  "buyers with 4 purchases or fewer in the test": {
+   "purchases": 570,
+   "buyers": 326,
+   "above": 0.4474,
+   "above range": [
+    0.3981,
+    0.5018
+   ],
+   "inside": 0.3579,
+   "typical price over the middle": 1.12
+  },
+  "cities, under 500 units": {
+   "purchases": 4470,
+   "buyers": 247,
+   "above": 0.3002,
+   "above range": [
+    0.2584,
+    0.3492
+   ],
+   "inside": 0.3564,
+   "typical price over the middle": 0.981
+  }
+ },
+ "reference and plain median, by part (added after a review)": {
+  "cities": {
+   "purchases": 23390,
+   "reference": 0.1568,
+   "plain": 0.1613,
+   "plain less reference": [
+    -0.0056,
+    0.013
+   ],
+   "loss, reference": 0.131,
+   "loss, plain": 0.13912,
+   "loss, plain less reference": [
+    0.0049,
+    0.0114
+   ]
+  },
+  "Compras.gov.br": {
+   "purchases": 49500,
+   "reference": 0.1519,
+   "plain": 0.1654,
+   "plain less reference": [
+    0.0073,
+    0.0184
+   ],
+   "loss, reference": 0.1373,
+   "loss, plain": 0.15429,
+   "loss, plain less reference": [
+    0.0145,
+    0.0197
+   ]
+  },
+  "BPS": {
+   "purchases": 5335,
+   "reference": 0.1971,
+   "plain": 0.1667,
+   "plain less reference": [
+    -0.0569,
+    -0.0044
+   ],
+   "loss, reference": 0.14273,
+   "loss, plain": 0.14342,
+   "loss, plain less reference": [
+    -0.0084,
+    0.0085
+   ]
+  },
+  "under R$ 100": {
+   "purchases": 50746,
+   "reference": 0.1574,
+   "plain": 0.1671,
+   "plain less reference": [
+    0.0047,
+    0.0168
+   ],
+   "loss, reference": 0.1358,
+   "loss, plain": 0.15248,
+   "loss, plain less reference": [
+    0.0142,
+    0.0193
+   ]
+  },
+  "R$ 100 or more": {
+   "purchases": 4089,
+   "reference": 0.1312,
+   "plain": 0.1102,
+   "plain less reference": [
+    -0.0326,
+    -0.0106
+   ],
+   "loss, reference": 0.16296,
+   "loss, plain": 0.16261,
+   "loss, plain less reference": [
+    -0.003,
+    0.0028
+   ]
+  },
+  "R$ 300 or more": {
+   "purchases": 2156,
+   "reference": 0.1116,
+   "plain": 0.0684,
+   "plain less reference": [
+    -0.0517,
+    -0.0336
+   ],
+   "loss, reference": 0.09089,
+   "loss, plain": 0.08601,
+   "loss, plain less reference": [
+    -0.0084,
+    -0.0009
+   ]
+  },
+  "R$ 1,000 or more": {
+   "purchases": 1136,
+   "reference": 0.1065,
+   "plain": 0.0603,
+   "plain less reference": [
+    -0.0551,
+    -0.0377
+   ],
+   "loss, reference": 0.07588,
+   "loss, plain": 0.06875,
+   "loss, plain less reference": [
+    -0.0104,
+    -0.0036
+   ]
+  }
+ },
+ "the same on January to June 2026": {
+  "cities": {
+   "purchases": 33163,
+   "reference": 0.1706,
+   "plain": 0.1849,
+   "plain less reference": [
+    0.0036,
+    0.0242
+   ],
+   "loss, reference": 0.16951,
+   "loss, plain": 0.17971,
+   "loss, plain less reference": [
+    0.007,
+    0.0136
+   ]
+  },
+  "Compras.gov.br": {
+   "purchases": 48476,
+   "reference": 0.1567,
+   "plain": 0.1748,
+   "plain less reference": [
+    0.0108,
+    0.0244
+   ],
+   "loss, reference": 0.15145,
+   "loss, plain": 0.16622,
+   "loss, plain less reference": [
+    0.0124,
+    0.017
+   ]
+  },
+  "BPS": {
+   "purchases": 12419,
+   "reference": 0.1778,
+   "plain": 0.1888,
+   "plain less reference": [
+    -0.019,
+    0.0367
+   ],
+   "loss, reference": 0.16757,
+   "loss, plain": 0.17558,
+   "loss, plain less reference": [
+    0.0001,
+    0.0155
+   ]
+  },
+  "under R$ 100": {
+   "purchases": 56732,
+   "reference": 0.1628,
+   "plain": 0.1818,
+   "plain less reference": [
+    0.0112,
+    0.0272
+   ],
+   "loss, reference": 0.15383,
+   "loss, plain": 0.16816,
+   "loss, plain less reference": [
+    0.0118,
+    0.0169
+   ]
+  },
+  "R$ 100 or more": {
+   "purchases": 4163,
+   "reference": 0.1365,
+   "plain": 0.1065,
+   "plain less reference": [
+    -0.0449,
+    -0.0187
+   ],
+   "loss, reference": 0.16707,
+   "loss, plain": 0.16776,
+   "loss, plain less reference": [
+    -0.0027,
+    0.0045
+   ]
+  },
+  "R$ 300 or more": {
+   "purchases": 2154,
+   "reference": 0.1216,
+   "plain": 0.0741,
+   "plain less reference": [
+    -0.0645,
+    -0.0337
+   ],
+   "loss, reference": 0.09764,
+   "loss, plain": 0.09224,
+   "loss, plain less reference": [
+    -0.0101,
+    -0.0016
+   ]
+  },
+  "R$ 1,000 or more": {
+   "purchases": 1186,
+   "reference": 0.1027,
+   "plain": 0.0513,
+   "plain less reference": [
+    -0.0692,
+    -0.0333
+   ],
+   "loss, reference": 0.07527,
+   "loss, plain": 0.06649,
+   "loss, plain less reference": [
+    -0.0137,
+    -0.0046
+   ]
+  }
+ },
+ "value above and below": {
+  "value awarded, R$": 8835971002,
+  "left out as likely unit errors": 1130,
+  "prices above the range": {
+   "share": 0.0529,
+   "range": [
+    0.028,
+    0.089
+   ],
+   "by level": {
+    "M": 0.0859,
+    "E": 0.0734,
+    "F": 0.0308
+   },
+   "ten largest, share of it": 0.188
+  },
+  "prices below the range": {
+   "share": 0.4096,
+   "range": [
+    0.0464,
+    0.7085
+   ],
+   "by level": {
+    "M": 0.0414,
+    "E": 0.1309,
+    "F": 0.6833
+   },
+   "ten largest, share of it": 0.8143
+  }
+ },
+ "above the ceiling": {
+  "medicines with a ceiling": 1365,
+  "purchases with a ceiling": 79903,
+  "purchases above the highest ceiling": 2163,
+  "medicines with the middle price above it": 46,
+  "above both": 21,
+  "above both, by 10% or less": 14,
+  "explained by a product listed as not sold": 2,
+  "between the government price and the factory price": 23
+ },
+ "no seller": {
+  "purchases to draw from": 2323,
+  "purchases drawn": 1200,
+  "what the replies had": {
+   "no catalog code on any item": 935,
+   "every estimate secret": 89,
+   "with codes and open estimates": 169,
+   "no reply": 7
+  },
+  "first sample, items with a catalog code": {
+   "purchases": 138,
+   "buyers": 102,
+   "items": 4295,
+   "unsold": 0.1979,
+   "bids came but failed, share of the unsold": 0.5776,
+   "by estimate": [
+    {
+     "estimate over reference": [
+      0,
+      0.5
+     ],
+     "items": 25,
+     "unsold": 0.48,
+     "unsold range": [
+      0.25,
+      0.7083
+     ],
+     "paid over reference, median": 0.342
+    },
+    {
+     "estimate over reference": [
+      0.5,
+      0.75
+     ],
+     "items": 123,
+     "unsold": 0.5854,
+     "unsold range": [
+      0.4279,
+      0.7175
+     ],
+     "paid over reference, median": 0.63
+    },
+    {
+     "estimate over reference": [
+      0.75,
+      1
+     ],
+     "items": 588,
+     "unsold": 0.4048,
+     "unsold range": [
+      0.3373,
+      0.4745
+     ],
+     "paid over reference, median": 0.866
+    },
+    {
+     "estimate over reference": [
+      1,
+      1.25
+     ],
+     "items": 1060,
+     "unsold": 0.2764,
+     "unsold range": [
+      0.2326,
+      0.3184
+     ],
+     "paid over reference, median": 0.981
+    },
+    {
+     "estimate over reference": [
+      1.25,
+      1.5
+     ],
+     "items": 708,
+     "unsold": 0.1243,
+     "unsold range": [
+      0.0792,
+      0.1861
+     ],
+     "paid over reference, median": 1.01
+    },
+    {
+     "estimate over reference": [
+      1.5,
+      2
+     ],
+     "items": 720,
+     "unsold": 0.1,
+     "unsold range": [
+      0.0632,
+      0.1523
+     ],
+     "paid over reference, median": 1.013
+    },
+    {
+     "estimate over reference": [
+      2,
+      3
+     ],
+     "items": 565,
+     "unsold": 0.0885,
+     "unsold range": [
+      0.0458,
+      0.1769
+     ],
+     "paid over reference, median": 1.038
+    },
+    {
+     "estimate over reference": [
+      3,
+      10
+     ],
+     "items": 506,
+     "unsold": 0.0494,
+     "unsold range": [
+      0.02,
+      0.1246
+     ],
+     "paid over reference, median": 1.068
+    }
+   ],
+   "same purchase, estimate under 0.75 against 0.75 to 1.5": {
+    "gap": 0.2658,
+    "range": [
+     0.1773,
+     0.353
+    ],
+    "purchases": 45
+   },
+   "same purchase, estimate 0.75 to 1.25 against 1.25 to 2 (added after the first run)": {
+    "gap": 0.1897,
+    "range": [
+     0.134,
+     0.2385
+    ],
+    "purchases": 102
+   },
+   "sold items, typical error": {
+    "all": {
+     "items": 3443,
+     "estimate": 0.4252,
+     "reference": 0.153
+    },
+    "cities": {
+     "items": 1797,
+     "estimate": 0.6688,
+     "reference": 0.1459
+    },
+    "states": {
+     "items": 303,
+     "estimate": 0.0811,
+     "reference": 0.1508
+    },
+    "federal": {
+     "items": 1343,
+     "estimate": 0.3066,
+     "reference": 0.1642
+    }
+   }
+  },
+  "other items, matched by text (added after a review)": {
+   "purchases": 497,
+   "buyers": 267,
+   "items": 9158,
+   "unsold": 0.1834,
+   "bids came but failed, share of the unsold": 0.525,
+   "by estimate": [
+    {
+     "estimate over reference": [
+      0,
+      0.5
+     ],
+     "items": 57,
+     "unsold": 0.3684,
+     "unsold range": [
+      0.2015,
+      0.5636
+     ],
+     "paid over reference, median": 0.279
+    },
+    {
+     "estimate over reference": [
+      0.5,
+      0.75
+     ],
+     "items": 280,
+     "unsold": 0.4964,
+     "unsold range": [
+      0.3591,
+      0.6259
+     ],
+     "paid over reference, median": 0.654
+    },
+    {
+     "estimate over reference": [
+      0.75,
+      1
+     ],
+     "items": 1683,
+     "unsold": 0.3755,
+     "unsold range": [
+      0.2925,
+      0.4552
+     ],
+     "paid over reference, median": 0.847
+    },
+    {
+     "estimate over reference": [
+      1,
+      1.25
+     ],
+     "items": 2643,
+     "unsold": 0.1926,
+     "unsold range": [
+      0.1476,
+      0.2469
+     ],
+     "paid over reference, median": 0.98
+    },
+    {
+     "estimate over reference": [
+      1.25,
+      1.5
+     ],
+     "items": 1566,
+     "unsold": 0.0977,
+     "unsold range": [
+      0.0696,
+      0.1243
+     ],
+     "paid over reference, median": 1.049
+    },
+    {
+     "estimate over reference": [
+      1.5,
+      2
+     ],
+     "items": 1352,
+     "unsold": 0.0865,
+     "unsold range": [
+      0.0659,
+      0.1071
+     ],
+     "paid over reference, median": 1.087
+    },
+    {
+     "estimate over reference": [
+      2,
+      3
+     ],
+     "items": 891,
+     "unsold": 0.0707,
+     "unsold range": [
+      0.0461,
+      0.098
+     ],
+     "paid over reference, median": 1.183
+    },
+    {
+     "estimate over reference": [
+      3,
+      10
+     ],
+     "items": 686,
+     "unsold": 0.0671,
+     "unsold range": [
+      0.0422,
+      0.1041
+     ],
+     "paid over reference, median": 1.246
+    }
+   ],
+   "same purchase, estimate under 0.75 against 0.75 to 1.5": {
+    "gap": 0.1723,
+    "range": [
+     0.1103,
+     0.2417
+    ],
+    "purchases": 110
+   },
+   "same purchase, estimate 0.75 to 1.25 against 1.25 to 2 (added after the first run)": {
+    "gap": 0.1258,
+    "range": [
+     0.0952,
+     0.1578
+    ],
+    "purchases": 306
+   },
+   "sold items, typical error": {
+    "all": {
+     "items": 7472,
+     "estimate": 0.2273,
+     "reference": 0.1735
+    },
+    "cities": {
+     "items": 3343,
+     "estimate": 0.2765,
+     "reference": 0.16
+    },
+    "states": {
+     "items": 1236,
+     "estimate": 0.2121,
+     "reference": 0.1717
+    },
+    "federal": {
+     "items": 2893,
+     "estimate": 0.1789,
+     "reference": 0.1893
+    }
+   }
+  }
+ },
+ "estimate against the price paid (larger sample, added after a review)": {
+  "all": {
+   "items": 14678,
+   "purchases": 671,
+   "buyers": 341,
+   "paid at or below the estimate": 0.9984,
+   "estimate": {
+    "typical error": 0.3044,
+    "range": [
+     0.2539,
+     0.3636
+    ]
+   },
+   "estimate less a usual discount": {
+    "typical error": 0.2735,
+    "range": [
+     0.2634,
+     0.2978
+    ]
+   },
+   "reference": {
+    "typical error": 0.1584,
+    "range": [
+     0.149,
+     0.1709
+    ]
+   },
+   "plain median": {
+    "typical error": 0.1681,
+    "range": [
+     0.1562,
+     0.1858
+    ]
+   }
+  },
+  "cities": {
+   "items": 7571,
+   "purchases": 219,
+   "buyers": 112,
+   "paid at or below the estimate": 0.998,
+   "estimate": {
+    "typical error": 0.381,
+    "range": [
+     0.2917,
+     0.5
+    ]
+   },
+   "estimate less a usual discount": {
+    "typical error": 0.2735,
+    "range": [
+     0.2482,
+     0.3077
+    ]
+   },
+   "reference": {
+    "typical error": 0.1501,
+    "range": [
+     0.1364,
+     0.164
+    ]
+   },
+   "plain median": {
+    "typical error": 0.1538,
+    "range": [
+     0.1399,
+     0.1681
+    ]
+   }
+  },
+  "states": {
+   "items": 1811,
+   "purchases": 214,
+   "buyers": 60,
+   "paid at or below the estimate": 0.9972,
+   "estimate": {
+    "typical error": 0.2105,
+    "range": [
+     0.1418,
+     0.2607
+    ]
+   },
+   "estimate less a usual discount": {
+    "typical error": 0.2685,
+    "range": [
+     0.2606,
+     0.2972
+    ]
+   },
+   "reference": {
+    "typical error": 0.1647,
+    "range": [
+     0.15,
+     0.1843
+    ]
+   },
+   "plain median": {
+    "typical error": 0.1846,
+    "range": [
+     0.163,
+     0.2097
+    ]
+   }
+  },
+  "federal": {
+   "items": 5296,
+   "purchases": 238,
+   "buyers": 169,
+   "paid at or below the estimate": 0.9994,
+   "estimate": {
+    "typical error": 0.239,
+    "range": [
+     0.1761,
+     0.3043
+    ]
+   },
+   "estimate less a usual discount": {
+    "typical error": 0.2755,
+    "range": [
+     0.2634,
+     0.2969
+    ]
+   },
+   "reference": {
+    "typical error": 0.1731,
+    "range": [
+     0.1544,
+     0.1944
+    ]
+   },
+   "plain median": {
+    "typical error": 0.1984,
+    "range": [
+     0.1667,
+     0.2396
+    ]
+   }
+  }
+ }
+}

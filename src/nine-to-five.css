@@ -1,0 +1,599 @@
+/* Registered so that one number moves the hand and uncovers the lines. */
+@property --hand {
+  syntax: "<number>";
+  inherits: true;
+  initial-value: 0;
+}
+@property --lit {
+  syntax: "<number>";
+  inherits: true;
+  initial-value: 0;
+}
+/* Any two functions can end up side by side, so every pair of these colors
+   stays apart for color-blind readers (OKLab difference above 9). */
+.nine [data-key="interest"] {
+  --area: #e44f55;
+}
+.nine [data-key="pensions"],
+.nine [data-key="benefits"] {
+  --area: #dc9500;
+}
+.nine [data-key="social"],
+.nine .nine-second {
+  --area: #9a4f0c;
+}
+.nine [data-key="health"] {
+  --area: #01958f;
+}
+.nine [data-key="education"] {
+  --area: #2469d2;
+}
+.nine [data-key="safety"] {
+  --area: #bb80ee;
+}
+.nine [data-key="economy"] {
+  --area: #91db7e;
+}
+.nine [data-key="other"] {
+  --area: #a4aec2;
+}
+.nine-day {
+  display: grid;
+  grid-template-columns: minmax(0, 41fr) minmax(0, 59fr);
+  grid-template-areas: "head clock" "list clock";
+  grid-template-rows: auto 1fr;
+  column-gap: 40px;
+}
+.nine-head {
+  grid-area: head;
+}
+.nine h1 {
+  text-wrap: balance;
+}
+.nine .nine-lead {
+  display: grid;
+  align-items: end;
+  min-height: 78px;
+  max-width: 470px;
+  margin: 6px 0 0;
+  font-size: 16px;
+  line-height: 1.6;
+  text-wrap: balance;
+  color: #c3c9d1;
+}
+.nine-lead b {
+  color: var(--fg);
+  font-weight: 560;
+}
+.nine-digits {
+  margin: 0 0 20px -4px;
+  font-size: clamp(66px, 7.6vw, 104px);
+  font-weight: 590;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.062em;
+  line-height: 1.05;
+  white-space: nowrap;
+}
+.nine-digits small {
+  margin-left: 0.35em;
+  font-size: 0.36em;
+  font-weight: 500;
+  letter-spacing: -0.03em;
+  color: #a4a8ae;
+}
+.nine-status {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+.nine-list {
+  grid-area: list;
+}
+.nine-agenda,
+.nine-clocks {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.nine-agenda li {
+  border-top: 1px solid var(--rule);
+}
+.nine-agenda li:last-child {
+  border-bottom: 1px solid var(--rule);
+}
+.nine-row {
+  display: grid;
+  grid-template-columns: 54px 30px minmax(0, 1fr) 62px 80px;
+  align-items: center;
+  width: 100%;
+  min-height: 39px;
+  padding: 3px 6px;
+  font-size: 14.5px;
+  font-weight: 500;
+  text-align: left;
+  transition:
+    opacity 0.25s,
+    background 0.15s;
+}
+.nine-name {
+  grid-column: 3;
+}
+.nine-from,
+.nine-share,
+.nine-row em {
+  font: 14px var(--mono);
+  color: #c6cad1;
+}
+.nine-share,
+.nine-row em {
+  text-align: right;
+}
+.nine-row em {
+  color: var(--fg);
+}
+.nine-row svg {
+  color: var(--area);
+}
+.nine-row small {
+  display: block;
+  font-size: 12.5px;
+  color: var(--gold);
+}
+button.nine-row:hover,
+button.nine-row[aria-pressed="true"] {
+  background: #ffffff0a;
+}
+.nine-row.nine-off {
+  opacity: 0.6;
+}
+.nine-remaining,
+.nine-remaining > * {
+  color: var(--dim);
+  font-weight: 450;
+}
+.nine-remaining em {
+  color: var(--dim);
+}
+.nine-labels {
+  min-height: 34px;
+  font-size: 12.5px;
+  font-weight: 400;
+  color: var(--dim);
+}
+.nine-labels > :nth-child(2) {
+  grid-column: 2 / 4;
+}
+.nine-labels > :nth-child(n + 3) {
+  justify-self: end;
+  white-space: nowrap;
+}
+.nine-off {
+  opacity: 0.42;
+}
+.nine .nine-funds,
+.nine .nine-doubt {
+  max-width: 500px;
+  margin: 18px 0 0;
+  font-size: 14px;
+  line-height: 1.75;
+  text-wrap: pretty;
+}
+.nine .nine-doubt {
+  margin-top: 8px;
+}
+.nine-funds u {
+  color: var(--fg);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 5px;
+}
+.nine-funds .nine-other {
+  text-decoration-color: #ffffff61;
+}
+.nine-funds .nine-gap {
+  text-decoration-style: dashed;
+}
+.nine .nine-missing {
+  margin: 14px 0 0;
+}
+
+.nine-clock {
+  grid-area: clock;
+  align-self: start;
+  position: relative;
+}
+.nine-dial {
+  position: relative;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: radial-gradient(closest-side, #805d2b52, #805d2b00 99%);
+  transition:
+    --hand 0.7s cubic-bezier(0.3, 0, 0.1, 1),
+    --lit 0.7s cubic-bezier(0.3, 0, 0.1, 1);
+}
+.nine-dial[data-live] {
+  transition: none;
+}
+.nine-dial:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: -2px;
+}
+.nine-dial img,
+.nine-dial::before {
+  position: absolute;
+  inset: 27.04%;
+  width: 45.92%;
+  height: 45.92%;
+  border-radius: 50%;
+}
+/* Shade the coin toward the lower left, away from the light. */
+.nine-dial::before {
+  content: "";
+  z-index: 1;
+  background: linear-gradient(218deg, #090b0e00 45%, #090b0ed9);
+}
+.nine-dial > svg {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  width: 100%;
+  height: 100%;
+}
+.nine-dial > svg + svg {
+  pointer-events: none;
+}
+.nine-dial > svg:not(:last-child) path {
+  fill: none;
+}
+.nine-hour {
+  font:
+    600 27px "Source Serif 4",
+    Georgia,
+    serif;
+  fill: #cfa565;
+  text-anchor: middle;
+}
+.nine-night {
+  fill: #45413b;
+}
+.nine-rest {
+  stroke: #453b2b;
+  stroke-width: 1.55;
+}
+.nine-paid {
+  stroke: var(--fg);
+  stroke-width: 2.6;
+}
+.nine-paid.nine-other {
+  opacity: 0.38;
+}
+.nine-paid.nine-gap {
+  stroke-dasharray: 3.2 3.6;
+}
+.nine-arc-label {
+  font: 500 13px Inter;
+  fill: #c3c9d1;
+  text-anchor: middle;
+}
+.nine-ring {
+  cursor: crosshair;
+  pointer-events: stroke;
+}
+.nine-ring path {
+  stroke: transparent;
+  stroke-width: 120;
+}
+.nine-lines {
+  mask-image: conic-gradient(
+    from 270deg,
+    #000 calc(var(--lit) * 0.5deg),
+    #0000 0
+  );
+}
+.nine-lines path[data-key],
+.nine-lines .nine-second {
+  stroke: var(--area);
+  stroke-width: 1.55;
+}
+.nine-lines g {
+  color: var(--area);
+  transition: opacity 0.25s;
+}
+.nine-hand {
+  stroke: #0b0d10;
+  stroke-width: 1.4;
+  paint-order: stroke;
+  transform: rotate(calc(270deg + var(--hand) * 0.5deg));
+}
+.nine-hand path {
+  fill: var(--fg);
+}
+.nine-hand circle {
+  fill: #1b140a;
+  stroke: #cfa565;
+  stroke-width: 6;
+}
+.nine .nine-source {
+  position: absolute;
+  left: 50%;
+  bottom: 14.5%;
+  margin: 0;
+  transform: translateX(-50%);
+  font-size: 13px;
+  line-height: 1.4;
+  text-align: center;
+  white-space: nowrap;
+}
+.nine-source b {
+  display: block;
+  font:
+    600 27px "Source Serif 4",
+    Georgia,
+    serif;
+  color: #cfa565;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .nine-dial {
+    animation: nine-sweep 2.6s cubic-bezier(0.45, 0, 0.2, 1);
+  }
+  .nine-clocks line {
+    transition: transform 0.5s cubic-bezier(0.2, 0, 0, 1);
+  }
+  /* Every hand turns at the same speed, so each clock stops at its own time. */
+  .nine-asleep line {
+    transform: rotate(270deg);
+  }
+  .nine-waking line {
+    transition: transform calc(var(--at) * 9ms) linear;
+  }
+}
+@keyframes nine-sweep {
+  from {
+    --hand: 0;
+    --lit: 0;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .nine * {
+    transition: none;
+  }
+  .nine-dial {
+    transition: none;
+  }
+}
+
+.nine-wall {
+  margin-top: 70px;
+  padding-top: 38px;
+  border-top: 1px solid var(--rule);
+}
+.nine-title {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 4px 24px;
+}
+.nine .nine-title p {
+  margin: 0;
+  font-size: 14px;
+}
+.nine-wall .switch {
+  margin: 18px 0 30px;
+}
+.nine-wall .switch button {
+  padding: 8px 11px;
+}
+.nine-wall .switch span {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  white-space: nowrap;
+}
+.nine-wall .switch svg {
+  color: var(--area);
+}
+.nine-clocks {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: 24px 6px;
+}
+.nine-clocks a {
+  display: block;
+  padding: 4px 0 6px;
+  border-radius: 10px;
+  color: inherit;
+  text-align: center;
+  white-space: nowrap;
+}
+.nine-clocks svg {
+  display: block;
+  width: min(100%, 76px);
+  margin: 0 auto 7px;
+}
+.nine-clocks circle {
+  fill: #0e1114;
+  stroke: #1f242a;
+}
+.nine-clocks a:hover circle {
+  fill: #1b1f25;
+}
+.nine-clocks path {
+  fill: none;
+  stroke: var(--area, #23272d);
+  stroke-width: 9;
+}
+.nine-clocks .nine-second {
+  stroke-dasharray: 1.6 1.6;
+}
+.nine-clocks .nine-off {
+  opacity: 0.26;
+}
+.nine-clocks .nine-on path {
+  stroke-width: 13;
+}
+.nine-clocks line {
+  stroke: var(--fg);
+  stroke-width: 2;
+  stroke-linecap: round;
+  transform: rotate(calc(270deg + var(--at) * 0.5deg));
+}
+.nine-clocks b {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  color: #dfe2e7;
+}
+.nine-clocks .flag {
+  width: 18px;
+  height: 13px;
+}
+.nine-clocks a > span {
+  display: block;
+  margin-top: 4px;
+  font: 13px var(--mono);
+  color: #c6cad1;
+}
+.nine-clocks small {
+  margin-left: 4px;
+  font-size: 11px;
+  color: var(--dim);
+}
+.nine-clocks [aria-current] circle {
+  stroke: var(--gold);
+  stroke-width: 1.6;
+}
+.nine-clocks [aria-current] b,
+.nine-clocks [aria-current] > span {
+  color: var(--gold);
+}
+.nine-none {
+  opacity: 0.4;
+}
+.nine-more {
+  display: none;
+}
+.nine .note {
+  margin: 38px 0 0;
+}
+.nine .note p {
+  margin: 0;
+  font-size: inherit;
+  line-height: inherit;
+  color: inherit;
+}
+.nine .note p + p {
+  margin-top: 8px;
+}
+
+@media (max-width: 980px) {
+  .nine-day {
+    display: flex;
+    flex-direction: column;
+  }
+  .nine-clock {
+    align-self: center;
+    width: min(100%, 600px);
+  }
+  .nine-wall .switch {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    width: 100%;
+  }
+  .nine-clocks {
+    grid-template-columns: repeat(8, minmax(0, 1fr));
+  }
+  .nine .nine-lead,
+  .nine .nine-funds,
+  .nine .nine-doubt {
+    max-width: none;
+  }
+}
+@media (max-width: 740px) {
+  .nine .nine-lead {
+    min-height: 74px;
+    font-size: 15.5px;
+    line-height: 1.55;
+  }
+  .nine-digits {
+    margin: 6px 0 8px -3px;
+    font-size: 21vw;
+  }
+  .nine-clock {
+    width: 106%;
+    margin-bottom: 12px;
+  }
+  .nine-hour {
+    font-size: 31px;
+  }
+  .nine-arc-label {
+    display: none;
+  }
+  .nine-source b {
+    font-size: 19px;
+  }
+  .nine .nine-source {
+    bottom: 12.5%;
+    font-size: 12px;
+  }
+  .nine-row {
+    grid-template-columns: 50px 27px minmax(0, 1fr) 46px 62px;
+    min-height: 44px;
+    padding: 5px 2px;
+    font-size: 14px;
+    line-height: 1.25;
+  }
+  .nine-from,
+  .nine-share,
+  .nine-row em {
+    font-size: 13px;
+  }
+  .nine-labels {
+    min-height: 34px;
+    font-size: 12px;
+  }
+  .nine-row small {
+    font-size: 12px;
+  }
+  .nine-wall {
+    margin-top: 46px;
+    padding-top: 30px;
+  }
+  .nine-wall .switch {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    margin: 16px 0 24px;
+  }
+  .nine-wall .switch button {
+    padding: 10px 2px;
+    font-size: 12px;
+  }
+  .nine-clocks {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 14px 4px;
+  }
+  .nine-clocks:not(.nine-open) li:nth-child(n + 17) {
+    display: none;
+  }
+  .nine-clocks svg {
+    width: 64px;
+  }
+  .nine-more {
+    display: block;
+    width: 100%;
+    margin-top: 20px;
+  }
+}
+@media (max-width: 370px) {
+  .nine-row {
+    grid-template-columns: 48px 26px minmax(0, 1fr) 62px;
+  }
+  .nine-row > :nth-last-child(2):not(.nine-name) {
+    display: none;
+  }
+}

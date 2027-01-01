@@ -71,7 +71,7 @@ try {
       );
     await rows.first().click();
     await p.locator(".leak input").fill("3");
-    await p.locator(".loss-details button").click();
+    await p.locator(".loss-details .cta").click();
     await rows.first().click();
     await line.click();
     const input = p.locator(".leak input");

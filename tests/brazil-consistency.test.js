@@ -2,9 +2,10 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import BR from "../data/BR.json" with { type: "json" };
 import gdp from "../data/gdp.json" with { type: "json" };
+import ptLabels from "../src/pt-BR.json" with { type: "json" };
 import { brazilClock, brazilGroups } from "../src/brazil.js";
 import { projectClock } from "../src/projection.js";
-import { calculate, taxInPrice } from "../src/model.js";
+import { calculate, forState, taxInPrice } from "../src/model.js";
 import { simulate } from "../src/salary.js";
 
 test("Brazil's clock includes IRPF and ICMS only within Treasury groups and reconciles rounding", () => {
@@ -62,6 +63,29 @@ test("São Paulo ICMS is inside the final price and never added on top of basket
   assert.equal(salary.consumption, 57.62);
   assert.equal(salary.balance, salary.net - 200);
   assert.equal(salary.incomeAndConsumption, 253.29);
+});
+
+test("Espírito Santo changes only the ICMS rate of the personal scenario", () => {
+  const { personal } = BR;
+  const at = (state) =>
+    calculate("BR", forState(personal, state), 96000, 5000, 0.6);
+  const [sp, es] = [at("SP"), at("ES")];
+  assert.equal(
+    taxInPrice(100, forState(personal, "ES").sales).toFixed(2),
+    "17.00",
+  );
+  assert.equal(sp.indirect.toFixed(2), "6480.00");
+  assert.equal(es.indirect.toFixed(2), "6120.00");
+  for (const key of ["income", "payroll", "monthlyBudget"])
+    assert.equal(es[key], sp[key], key);
+  assert.deepEqual(forState(personal, "SP").sales, personal.sales);
+  // The calculator starts on the first state.
+  assert.equal(Object.keys(personal.states)[0], "SP");
+  for (const { label, note } of Object.values(personal.states))
+    for (const text of [label, note].filter(Boolean))
+      assert.ok(ptLabels[text], text);
+  // Countries without a state choice keep their own scenario.
+  assert.deepEqual(forState({ sales: 1 }, undefined), { sales: 1 });
 });
 
 test("Employer details reconcile without including FGTS in taxes", () => {

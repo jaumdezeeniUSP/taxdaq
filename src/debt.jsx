@@ -11,6 +11,8 @@ import {
 import { useLocale } from "./locale.js";
 import { CountryComparison } from "./comparison.jsx";
 import { External, Flag } from "./common.jsx";
+import { Explain } from "./explain.jsx";
+import { debtExplanation, refinanceExplanation } from "./explain-pages.js";
 import {
   projection,
   householdRows,
@@ -42,7 +44,7 @@ function useLabels() {
   return { ...locale, t, pct, pp, date };
 }
 function Counter({ code, debt, start }) {
-  const { t, money, magnitude } = useLabels();
+  const { t, money, magnitude, names } = useLabels();
   const [at, setAt] = useState(start),
     [paused, setPaused] = useState(false);
   useEffect(() => {
@@ -103,6 +105,20 @@ function Counter({ code, debt, start }) {
         {t("por segundo", "per second")} ·{" "}
         {t("ritmo médio projetado para ", "projected average for ")}
         {year}
+        <Explain
+          title={t("Dívida pública", "National debt")}
+          get={() => ({
+            ...debtExplanation({
+              annual: debt.annual,
+              code,
+              iso3: names[code].iso3,
+              now: at,
+              t: (en, br) => t(br, en),
+            }),
+            value: total,
+            cur: debt.currency,
+          })}
+        />
       </div>
     </>
   );
@@ -457,6 +473,17 @@ function Insights({ model, debt }) {
           <div>
             <b>+{short((total * share) / 10000, debt.currency)}</b>{" "}
             {t("em juros por ano", "in interest a year")}
+            <Explain
+              title={t("Juros a mais por ano", "Extra interest a year")}
+              get={() => ({
+                ...refinanceExplanation({
+                  total,
+                  share,
+                  t: (en, br) => t(br, en),
+                }),
+                cur: debt.currency,
+              })}
+            />
           </div>
         </div>
       )}

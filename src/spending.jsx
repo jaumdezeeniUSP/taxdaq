@@ -3,12 +3,15 @@ import React, { useState, useMemo } from "react";
 import { useLocale } from "./locale.js";
 import { Switch, SourceList } from "./common.jsx";
 import { slug } from "./model.js";
+import { Explain } from "./explain.jsx";
+import { spendingExplanation } from "./explain.js";
 import {
   Amount,
   Change,
   Spark,
   EstimateControls,
   EstimateLabels,
+  estimateWindows,
 } from "./quotes.jsx";
 import {
   budgets,
@@ -245,6 +248,28 @@ export function SpendingClock(props) {
                             {money((fund ? 1 : -1) * (ytd - prior), cur)}
                           </>
                         )}
+                        <Explain
+                          title={
+                            tr(plainNames[name] ?? name) +
+                            " · " +
+                            estimateWindows(pt)[period]
+                          }
+                          get={() => ({
+                            ...spendingExplanation({
+                              props,
+                              mode,
+                              fund,
+                              row,
+                              period,
+                              t: (en, br) => (pt ? br : en),
+                            }),
+                            value: amount,
+                            cur,
+                            loss: !fund,
+                            live: true,
+                            method: "/sources?country=" + code + "#spending",
+                          })}
+                        />
                         {parts && (
                           <div>
                             {parts
@@ -277,6 +302,14 @@ export function SpendingClock(props) {
                 {pt
                   ? "O que seus impostos mudaram?"
                   : "What did your taxes change?"}{" "}
+                →
+              </a>
+            )}
+            {feed?.mix && !feed.mix.type && feed.mix.year >= 2022 && (
+              <a href={url("/nine-to-five?country=" + code)}>
+                {pt
+                  ? "Ver como um dia das 9h às 17h"
+                  : "See it as a 9-to-5 day"}{" "}
                 →
               </a>
             )}
@@ -347,8 +380,8 @@ export function SpendingSources({ code, profile, clocks, gdp, spending }) {
                   <p>
                     {code === "BR"
                       ? t(
-                          "Brazil’s federal proxy compares January–August 2026 with the same months of 2025. We use cumulative liquidated expenses excluding intra-budget entries. Annex 02 supplies functions and Annex 01 supplies debt interest, pay and pension benefits. Federal social insurance approximates old-age benefits.",
-                          "O indicador federal compara janeiro a agosto de 2026 com os mesmos meses de 2025. Usamos despesas liquidadas acumuladas, sem as intraorçamentárias. O Anexo 02 traz as funções e o Anexo 01 traz juros, pessoal e benefícios previdenciários. A previdência federal serve de aproximação para os benefícios por idade.",
+                          "Brazil’s federal proxy compares January–August 2026 with the same months of 2025. We use cumulative liquidated expenses excluding intra-budget entries. Annex 02 supplies functions and Annex 01 supplies debt interest, pay and pension benefits. We subtract federal loans, such as climate credit and funds lent to the BNDES development bank, because the annual base does not count them as spending. Education still includes student loans. Federal social insurance approximates old-age benefits.",
+                          "O indicador federal compara janeiro a agosto de 2026 com os mesmos meses de 2025. Usamos despesas liquidadas acumuladas, sem as intraorçamentárias. O Anexo 02 traz as funções e o Anexo 01 traz juros, pessoal e benefícios previdenciários. Descontamos os empréstimos concedidos pela União, como o crédito do Fundo Clima e os recursos emprestados ao BNDES, porque a base anual não os conta como gasto. Educação ainda inclui o Fies. A previdência federal serve de aproximação para os benefícios por idade.",
                         )
                       : t(
                           "US federal outlays compare January–November 2026 with January–November 2025. For each year, we take the September fiscal total and replace the preceding October–November with the current one. Health includes Medicare. Federal education also covers training, employment and social services. Net interest is a proxy for gross interest.",

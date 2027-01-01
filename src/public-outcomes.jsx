@@ -9,6 +9,12 @@ import {
 import { useLocale } from "./locale.js";
 import { External, Flag, Note, Select, SourceList } from "./common.jsx";
 import { position } from "./babel.js";
+import { Explain } from "./explain.jsx";
+import {
+  costExplanation,
+  interestRatioExplanation,
+  spentExplanation,
+} from "./explain-pages.js";
 import { areaIcon, plainNames } from "./spending.jsx";
 import { time } from "./model.js";
 import {
@@ -224,7 +230,15 @@ function Delivered({ code, portfolio, ask }) {
                 </span>
                 <ChevronDown size={16} aria-hidden="true" />
               </button>
-              {expanded && <Comparison code={code} row={row} ask={ask} />}
+              {expanded && (
+                <Comparison
+                  code={code}
+                  row={row}
+                  ask={ask}
+                  year={portfolio.year}
+                  mixYear={portfolio.mixYear}
+                />
+              )}
             </React.Fragment>
           );
         })}
@@ -244,7 +258,7 @@ function Delivered({ code, portfolio, ask }) {
   );
 }
 
-function Comparison({ code, row, ask }) {
+function Comparison({ code, row, ask, year, mixYear }) {
   const { t, names, num, money, areaName, list } = useText();
   const { axis, digits, gain, unit, show } = useResults()(row.area);
   const field = useRef(null);
@@ -389,7 +403,27 @@ function Comparison({ code, row, ask }) {
             <thead>
               <tr>
                 <th>{t("Country", "País")}</th>
-                <th>{t("Per person", "Por pessoa")}</th>
+                <th>
+                  {t("Per person", "Por pessoa")}
+                  <Explain
+                    title={
+                      areaName(row.area) +
+                      " · " +
+                      t("spent per person", "gasto por pessoa") +
+                      " · " +
+                      names[code].name
+                    }
+                    get={() =>
+                      costExplanation({
+                        factors: row.factors,
+                        year,
+                        mixYear,
+                        area: areaName(row.area),
+                        t,
+                      })
+                    }
+                  />
+                </th>
                 <th>{t("Result", "Resultado")}</th>
               </tr>
             </thead>
@@ -446,7 +480,7 @@ function Comparison({ code, row, ask }) {
 
 function LeftBehind({ code }) {
   const { t, money, num, areaName } = useText();
-  const { year, ratio, parts } = returns(code);
+  const { year, ratio, parts, amounts } = returns(code);
   const currency = code === "BR" ? "BRL" : "USD";
   const labels = {
     rest: t(
@@ -471,6 +505,13 @@ function LeftBehind({ code }) {
               `Of every ${money(100, currency)} governments spent in ${year}`,
               `De cada ${money(100, currency)} gastos pelos governos em ${year}`,
             )}
+            <Explain
+              title={t(
+                `Government spending in ${year}`,
+                `Gasto público em ${year}`,
+              )}
+              get={() => spentExplanation({ code, amounts, labels, t })}
+            />
           </h3>
           <div
             className="prag-coins"
@@ -503,6 +544,13 @@ function LeftBehind({ code }) {
               `For each ${money(1, currency)} in new public assets, governments paid ${amount(ratio)} in debt interest.`,
               `Para cada ${money(1, currency)} em patrimônio público novo, os governos pagaram ${amount(ratio)} em juros da dívida.`,
             )}
+            <Explain
+              title={t(
+                `Interest paid for each ${money(1, currency)} in new assets`,
+                `Juros pagos para cada ${money(1, currency)} em patrimônio novo`,
+              )}
+              get={() => interestRatioExplanation({ code, amounts, labels, t })}
+            />
           </p>
         </div>
         <div className="panel">

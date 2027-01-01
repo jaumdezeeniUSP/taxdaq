@@ -46,21 +46,54 @@ Tables 2 and 5 of the [Treasury’s fourth-quarter 2025 accounts](https://apiape
 
 Of total revenue, R$3,794,740 million is the 2024 gross tax measure in the 2025 bulletin. Other revenue of R$841,481 million includes interest, transfers and contributions outside the tax measure. The accounts’ full social contributions line runs R$96,966 million higher than the tax bulletin’s narrower line. The resulting financing gap equals reported net borrowing of R$741,754 million. This excludes refinancing of maturing debt. Functional shares allocate spending proportionally and do not trace specific tax receipts to programs.
 
+## Federal loans in the 2026 category mix
+
+The clock updates each category with [federal spending from January to August](../src/spending-signals.js). The budget functions in Siconfi RREO Annex 02 include federal loans. The annual base does not. The Treasury records loans as [transactions in financial assets](https://cdn.tesouro.gov.br/sistemas-internos/apex/producao/sistemas/thot/arquivos/publicacoes/38873_1226693/anexos/23453_748673/Nota%20metodol%C3%B3gica%202%20-%20Concilia%C3%A7%C3%A3o%20GCO.pdf#page=16), and the functional report must [equal expense plus net investment in nonfinancial assets](https://cdn.tesouro.gov.br/sistemas-internos/apex/producao/sistemas/thot/arquivos/publicacoes/38873_1226693/anexos/24704_769883/Nota%20Metodol%C3%B3gica%20n%C2%BA%204%20-%20Metodologia%20de%20elabora%C3%A7%C3%A3o%20da%20despesa%20por%20fun%C3%A7%C3%A3o%20do%20Governo%20Geral%20de%20acordo%20com%20a%20classifica%C3%A7%C3%A3o%20COFOG.pdf#page=19). We subtract loans from every category where they exceed 1% of the federal amount, except education.
+
+| Category, R$ million | RREO 2025 | Loans 2025 | RREO 2026 | Loans 2026 | Main loans |
+|---|---:|---:|---:|---:|---|
+| Environment | 13,256 | 11,120 | 32,325 | 29,382 | National Climate Change Fund |
+| Other economic affairs | 17,974 | 1,196 | 27,477 | 7,747 | Coffee, family farming, exports, tourism and land reform |
+| Other social protection | 280,298 | 19,086 | 285,044 | 14,293 | Workers’ fund (FAT) lending to BNDES |
+| Recreation & culture | 1,251 | 500 | 1,998 | 600 | Audiovisual fund loans and returnable investments |
+| Education, not subtracted | 96,638 | 3,614 | 116,415 | 4,960 | FIES student loans |
+
+Loans are expense element 66 in the [monthly files of Portal da Transparência](https://portaldatransparencia.gov.br/download-de-dados/despesas-execucao), excluding intra-budget entries. The audiovisual fund’s returnable investments use element 84. Totals in the four adjusted categories match the RREO within 0.11%. Loans are at most 0.2% of any other category. The Portal lacks most of the legislative and judicial branches, so loans there are unchecked.
+
+Calendar 2024 tests the boundary against the central government column of the functional report. It separates the two readings in three budget functions.
+
+| Federal function in 2024, R$ million | With loans | Without loans | Functional report |
+|---|---:|---:|---:|
+| Environment | 14,144 | 3,688 | 3,511 (table 29) |
+| Labor | 108,933 | 80,654 | 81,734 (table 5, unemployment) |
+| Communications | 2,266 | 1,055 | 928 (table 20) |
+
+The unemployment row holds only benefits, so it does not rule out loans by itself. The R$28,279 million lent in 2024 does not fit elsewhere: other expenses total R$33,057 million in all of social protection, of which R$13,126 million is housing (table 6), and R$4,164 million in general economic, commercial and labor affairs (table 21).
+
+The test is inconclusive for agriculture and culture, where the report exceeds both readings. Farm, export and audiovisual credit rely on the Treasury’s rule, which names Pronaf, Proex and the audiovisual fund.
+
+FIES stays in education because the Treasury counted part of it as spending until 2020 and was still reviewing later years in its 2024 note. The Pé-de-Meia scholarship fund also stays. Federal contributions rose from R$1,000 million to R$9,500 million and are not loans. They use expense element 84, like the audiovisual investments. The same Treasury note [records contributions to the student-loan guarantee funds as spending](https://cdn.tesouro.gov.br/sistemas-internos/apex/producao/sistemas/thot/arquivos/publicacoes/38873_1226693/anexos/23453_748673/Nota%20metodol%C3%B3gica%202%20-%20Concilia%C3%A7%C3%A3o%20GCO.pdf#page=17), so we keep them.
+
+Run `python3 scripts/brazil-loans-check.py` to rebuild the table and the 2024 test.
+
 ## Household scenario for 2026
 
-A São Paulo private-sector employee earns twelve equal gross payments, with no dependents, investment income or separate thirteenth salary. This is a scenario for regular wages, not an individualized return.
+A private-sector employee in São Paulo or Espírito Santo earns twelve equal gross payments, with no dependents, investment income or separate thirteenth salary. This is a scenario for regular wages, not an individualized return.
 
 - Apply the [simplified deduction](https://www.gov.br/receitafederal/pt-br/assuntos/meu-imposto-de-renda/preenchimento/regimes/regimes-de-tributacao/) of 20% of gross, capped at R$17,640, in place of itemized deductions. Do not separately deduct employee contributions in this regime.
 - Apply the [annual IRPF schedule](https://www.gov.br/receitafederal/pt-br/assuntos/meu-imposto-de-renda/tabelas/2026) to the reduced base. Marginal rates are 0%, 7.5%, 15%, 22.5% and 27.5% with thresholds in the country file. The calculator uses Receita’s fixed offsets for each band.
 - Apply [Law 15,270](https://planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15270.htm) on gross eligible annual earnings. Relief is capped at tax due. Through R$60,000 the maximum reduction is R$2,694.15. Above that and below R$88,200, subtract 9.5575% of gross from R$8,429.73. Relief ends at R$88,200. The generic credit field is zero because the relief is income-dependent.
 - Apply the [INSS employee brackets](https://www.gov.br/inss/pt-br/direitos-e-deveres/inscricao-e-contribuicao/tabela-de-contribuicao-mensal/tabela-de-contribuicao-mensal) separately to gross wages. Multiplying the monthly bands by twelve assumes level pay. No employer contributions, contribution top-ups, separate vacation payments or tax-minimum calculations on nonwage income are included.
 - For the selected expense share, the São Paulo scenario uses only ordinary ICMS. [State law 6,374](https://www.al.sp.gov.br/repositorio/legislacao/lei/1989/alteracao-lei-6374-01.03.1989.html), articles 33 and 34, and the [state’s tax-base ruling](https://legislacao.fazenda.sp.gov.br/Paginas/RC5141_2015.aspx) establish the inclusive convention. A rate of 18% on final price becomes 18/82 in a tax-exclusive calculator. The initial 60% share is adjustable and makes no claim about typical consumption.
+- Espírito Santo can be selected instead. The state treasury’s [consolidated law 7,000](https://sefaz.es.gov.br/media/Legisla%C3%A7%C3%A3o/Destaques/document-send-php-7.pdf), read on 28 December 2026 with amendments through law 12,926 of 27 July 2026, sets 17% in article 20, I, a, and includes the tax in its own base in article 11, § 1, I. That is 17/83 in a tax-exclusive calculator. A rise to 19.5% in law 11,981 was [announced as revoked](https://sefaz.es.gov.br/Noticia/governo-do-estado-vai-revogar-aumento-da-aliquota-de-icms-que-entraria-em-vigor-em-2024) before its 2024 start, and [law 12,020](https://www3.al.es.gov.br/Arquivo/Documents/legislacao/html/LEI120202023.html) of 22 December 2023 revoked it. Only this rate changes with the state. The product examples and the salary comparison remain São Paulo scenarios.
 
-| Annual gross | IRPF after reduction | INSS before monthly rounding | ICMS at 62.5% of gross spent and 60% taxable |
-|---|---:|---:|---:|
-| R$60,000 | R$0 | R$6,018.17 | R$4,050 |
-| R$72,000 | R$3,387.01 | R$7,698.17 | R$4,860 |
-| R$96,000 | R$10,644.34 | R$11,058.17 | R$6,480 |
+The two ICMS columns use 62.5% of gross spent and 60% of it taxable.
+
+| Annual gross | IRPF after reduction | INSS before monthly rounding | ICMS, São Paulo | ICMS, Espírito Santo |
+|---|---:|---:|---:|---:|
+| R$60,000 | R$0 | R$6,018.17 | R$4,050 | R$3,825 |
+| R$72,000 | R$3,387.01 | R$7,698.17 | R$4,860 | R$4,590 |
+| R$96,000 | R$10,644.34 | R$11,058.17 | R$6,480 | R$6,120 |
 
 The [IBPT 2026 study](https://ibpt.org.br/brasileiro-trabalha-150-dias-por-ano-apenas-para-pagar-impostos-aponta-estudo-do-ibpt/) estimates 41.10% of annual income across income, property and consumption taxes, equivalent to 150 days out of 365. The personal calculator shows that study as an independent benchmark. The example uses IRPF, INSS and ICMS. It excludes IPTU and IPVA. Adding the entire IBPT burden to the personal estimate would double count overlapping taxes.
 

@@ -36,6 +36,16 @@ import { revenueGap, procurementScenario } from "./gap.js";
 import { scenario } from "./insights.js";
 import { gdpToDate } from "./current.js";
 import { rolling } from "./feed.js";
+import { Explain } from "./explain.jsx";
+import {
+  clockExplanation,
+  collectionExplanation,
+  customExplanation,
+  depositExplanation,
+  evasionExplanation,
+  kickbackExplanation,
+} from "./explain.js";
+import { gdpShareExplanation } from "./explain-pages.js";
 export const tape = [
   "US",
   "CA",
@@ -220,8 +230,11 @@ function icon(name) {
                     ? Globe2
                     : Coins;
 }
-function Board({ code, r, daily, ratio, fractions, amounts, rate }) {
+function Board({ code, r, daily, seconds, fractions, amounts, rate, gdp }) {
   const { tr, date, money, num, url, pt } = useLocale();
+  const t = (en, br) => (pt ? br : en);
+  const clock = { year: r.year, days: r.days, seconds, fractions };
+  const ratio = seconds / (r.days * 86400);
 
   const [view, V] = useState("categories"),
     [range, R] = useState("24"),
@@ -412,6 +425,38 @@ function Board({ code, r, daily, ratio, fractions, amounts, rate }) {
                           {money(a - prior, cur)}
                         </>
                       )}
+                      <Explain
+                        title={
+                          (name === "Unallocated"
+                            ? pt
+                              ? "Não atribuído"
+                              : name
+                            : name === "Net adjustment"
+                              ? pt
+                                ? "Ajuste líquido"
+                                : name
+                              : tr(name)) +
+                          " · " +
+                          (reported ? window : windowName)
+                        }
+                        get={() => ({
+                          ...(reported
+                            ? depositExplanation({ name, duration, t })
+                            : collectionExplanation({
+                                r,
+                                gdp,
+                                name,
+                                annual: v,
+                                period: estimated,
+                                clock,
+                                t,
+                              })),
+                          value: reported ? v : v * scale,
+                          cur,
+                          live: !reported,
+                          method: "/sources?country=" + code + "#annual",
+                        })}
+                      />
                     </div>
                   )}
                 </React.Fragment>
@@ -427,7 +472,7 @@ function Board({ code, r, daily, ratio, fractions, amounts, rate }) {
       )}
       <Leak
         key={code}
-        {...{ r, code, amounts, cur, rate, fractions }}
+        {...{ r, code, amounts, cur, rate, fractions, gdp, clock }}
         standalone={reported || !rows.length}
         period={reported ? "today" : estimated}
         windowName={reported ? tr("Today") : windowName}
@@ -598,7 +643,27 @@ export function Clock({
         </div>
         <div className="heroin">
           <div className="topline">
-            <h1>{titles[period]}</h1>
+            <div className="explained">
+              <h1>{titles[period]}</h1>
+              <Explain
+                title={titles[period]}
+                get={() => ({
+                  ...clockExplanation({
+                    r,
+                    gdp: forecasts,
+                    period,
+                    clock: { ...periodData, fractions },
+                    opened,
+                    now,
+                    t: (en, br) => (pt ? br : en),
+                  }),
+                  value,
+                  cur,
+                  live: true,
+                  method: "/sources?country=" + code + "#clock",
+                })}
+              />
+            </div>
             <a className="live" href={sources} title={tr("Method & sources")}>
               <i />
               {tr("Live estimate")} · {year}
@@ -638,13 +703,32 @@ export function Clock({
             </div>
           </div>
           {economy?.total > 0 && (
-            <a href={sources} className="gdp" title={tr("Method & sources")}>
-              {pt ? "Tributos no ano" : "Taxes YTD"} ≈{" "}
-              {num((amounts.year / economy.total) * 100, row.proxy ? 1 : 2)}%{" "}
-              {pt ? "do PIB" : "of GDP"}
-              {row.proxy && (pt ? " · indireto" : " · indirect")}
-              <Info size={13} />
-            </a>
+            <div className="gdp-line">
+              <a href={sources} className="gdp" title={tr("Method & sources")}>
+                {pt ? "Tributos no ano" : "Taxes YTD"} ≈{" "}
+                {num((amounts.year / economy.total) * 100, row.proxy ? 1 : 2)}%{" "}
+                {pt ? "do PIB" : "of GDP"}
+                {row.proxy && (pt ? " · indireto" : " · indirect")}
+              </a>
+              <Explain
+                title={
+                  pt
+                    ? "Tributos no ano em relação ao PIB"
+                    : "Taxes YTD, share of GDP"
+                }
+                get={() =>
+                  gdpShareExplanation({
+                    taxes: amounts.year,
+                    economy,
+                    year,
+                    code,
+                    cur,
+                    proxy: row.proxy,
+                    t: (en, br) => (pt ? br : en),
+                  })
+                }
+              />
+            </div>
           )}
           <Switch
             label={tr("Clock period")}
@@ -666,7 +750,8 @@ export function Clock({
         daily={daily}
         amounts={amounts}
         rate={rate}
-        ratio={seconds / (days * 86400)}
+        seconds={seconds}
+        gdp={forecasts}
         fractions={fractions}
       />
       <SpendingClock
@@ -742,6 +827,8 @@ function Leak(props) {
         {...props}
         Icon={ReceiptText}
         model={revenueGap(code)}
+        explain={evasionExplanation}
+        method={"/sources?country=" + code + "#revenue-gap"}
         label={t("Tax evasion", "Sonegação fiscal")}
         detail={t("Revenue gap scenario", "Cenário de arrecadação")}
         description={t(
@@ -753,6 +840,8 @@ function Leak(props) {
         {...props}
         Icon={ThiefIcon}
         model={procurementScenario(code)}
+        explain={kickbackExplanation}
+        method={"/sources?country=" + code + "#kickbacks"}
         label={t("Stolen public money", "Dinheiro público desviado")}
         detail={t("Kickback scenario", "Cenário de propinas")}
         description={t(
@@ -776,6 +865,11 @@ function LossRow({
   description,
   Icon,
   fractions,
+  windowName,
+  gdp,
+  clock,
+  explain,
+  method,
 }) {
   const { tr, pt, num, money } = useLocale();
   const t = (en, br) => (pt ? br : en);
@@ -847,7 +941,30 @@ function LossRow({
       {expanded && (
         <div className="loss-details">
           <div className="line">
-            <span>{description}</span>
+            <span>
+              {description}
+              {share != null && (
+                <Explain
+                  title={label + " · " + windowName}
+                  get={() => ({
+                    ...(custom ? customExplanation : explain)({
+                      r,
+                      gdp,
+                      model,
+                      share,
+                      period,
+                      clock,
+                      t,
+                    }),
+                    value: amount,
+                    cur,
+                    loss: true,
+                    live: true,
+                    method,
+                  })}
+                />
+              )}
+            </span>
             <label>
               {t("Simulate % of taxes", "Simular % dos tributos")}
               <span>

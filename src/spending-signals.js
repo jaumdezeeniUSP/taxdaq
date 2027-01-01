@@ -4,19 +4,23 @@ const signals = {
   BR: {
     // Siconfi RREO, period 4, expenditure liquidated through August.
     // Annex 02 excludes intra-budget transfers. Interest comes from Annex 01.
+    // Annex 02 also counts federal loans. The annual base treats them as
+    // financial assets, so subtract them where they exceed 1% of a row.
+    // Education keeps FIES student loans because the base may count part of
+    // them. See research/BR.md and scripts/brazil-loans-check.py.
     "Old-age benefits": [750948, 807621],
     "Debt interest": [269796, 415811],
-    "Other social protection": [280298, 285044],
+    "Other social protection": [280298 - 19086, 285044 - 14293],
     Education: [96638, 116415],
     Healthcare: [128906, 156797],
     "Public safety & courts": [40918, 47558],
     "Other public services": [25565, 27942],
     Transportation: [7398, 8036],
     "Housing & community": [966, 2764],
-    "Other economic affairs": [17974, 27477],
-    Environment: [13256, 32325],
+    "Other economic affairs": [17974 - 1196, 27477 - 7747],
+    Environment: [13256 - 11120, 32325 - 29382],
     Defense: [54804, 58783],
-    "Recreation & culture": [1251, 1998],
+    "Recreation & culture": [1251 - 500, 1998 - 600],
     // Annex 01, alternative expense view only.
     "Employee compensation": [257971, 281181],
     "Pensions and social benefits": [709674, 769836],
@@ -59,16 +63,26 @@ export function spendingWeights(code, year, items, baseTotal, growth) {
 }
 
 export const spendingReports = {
-  BR: [2025, 2026].flatMap((year) =>
-    ["01", "02"].map((n) => [
-      "Tesouro Nacional · Siconfi RREO " + year + " · I–VIII · " + n,
-      "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=" +
-        year +
-        "&nr_periodo=4&co_tipo_demonstrativo=RREO&no_anexo=RREO-Anexo%20" +
-        n +
-        "&co_esfera=U&id_ente=1",
-    ]),
-  ),
+  BR: [
+    ...[2025, 2026].flatMap((year) =>
+      ["01", "02"].map((n) => [
+        "Tesouro Nacional · Siconfi RREO " + year + " · I–VIII · " + n,
+        "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=" +
+          year +
+          "&nr_periodo=4&co_tipo_demonstrativo=RREO&no_anexo=RREO-Anexo%20" +
+          n +
+          "&co_esfera=U&id_ente=1",
+      ]),
+    ),
+    [
+      "Portal da Transparência · Execução da despesa",
+      "https://portaldatransparencia.gov.br/download-de-dados/despesas-execucao",
+    ],
+    [
+      "Tesouro Nacional · Nota metodológica nº 2",
+      "https://cdn.tesouro.gov.br/sistemas-internos/apex/producao/sistemas/thot/arquivos/publicacoes/38873_1226693/anexos/23453_748673/Nota%20metodol%C3%B3gica%202%20-%20Concilia%C3%A7%C3%A3o%20GCO.pdf#page=16",
+    ],
+  ],
   US: ["202511", "202609", "202611"].map((date, i) => [
     "US Treasury · MTS " +
       date.slice(0, 4) +

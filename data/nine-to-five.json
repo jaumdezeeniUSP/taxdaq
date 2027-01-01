@@ -1,0 +1,1202 @@
+{
+ "sources": {
+  "functions": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.STA/GFS_COFOG/+/*.S13.G2MF.TOTOUT_T+GF0170_T+GF1020_T+GF01_T+GF02_T+GF03_T+GF04_T+GF05_T+GF06_T+GF07_T+GF08_T+GF09_T+GF10_T.POGDP_PT.A?lastNObservations=4",
+  "account": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.STA/GFS_SOO/+/*.S13.*.G1_T+G11_T+G12_T+G2M_T+G24_T.POGDP_PT.A?lastNObservations=4",
+  "outlook": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO/+/*.GGX_NGDP.A"
+ },
+ "countries": {
+  "AE": {
+   "year": 2024,
+   "total": 21.323,
+   "byFunction": 21.323,
+   "outlook": 20.272,
+   "revenue": 27.799,
+   "tax": 19.068,
+   "shares": {
+    "interest": 0.536,
+    "pensions": 1.229,
+    "social": 0.691,
+    "health": 2.707,
+    "education": 1.326,
+    "safety": 4.578,
+    "economy": 2.402,
+    "other": 7.853
+   }
+  },
+  "AL": {
+   "year": 2024,
+   "total": 28.917,
+   "byFunction": 28.917,
+   "outlook": 28.943,
+   "revenue": 28.204,
+   "tax": 25.661,
+   "shares": {
+    "interest": 2.173,
+    "pensions": 7.492,
+    "social": 1.524,
+    "health": 2.77,
+    "education": 2.92,
+    "safety": 2.757,
+    "economy": 3.477,
+    "other": 5.804
+   }
+  },
+  "AM": {
+   "year": 2024,
+   "total": 29.246,
+   "byFunction": 29.246,
+   "outlook": 28.849,
+   "revenue": 25.84,
+   "tax": 23.054,
+   "shares": {
+    "interest": 3.078,
+    "pensions": 4.677,
+    "social": 2.694,
+    "health": 1.503,
+    "education": 3.076,
+    "safety": 7.617,
+    "economy": 2.492,
+    "other": 4.109
+   }
+  },
+  "AT": {
+   "year": 2024,
+   "total": 55.183,
+   "byFunction": 55.183,
+   "outlook": 55.292,
+   "revenue": 50.537,
+   "tax": 43.671,
+   "shares": {
+    "interest": 1.556,
+    "pensions": 14.315,
+    "social": 8.473,
+    "health": 9.555,
+    "education": 5.268,
+    "safety": 2.171,
+    "economy": 7.071,
+    "other": 6.773
+   }
+  },
+  "AU": {
+   "year": 2022,
+   "total": 37.509,
+   "byFunction": 37.339,
+   "outlook": 37.433,
+   "revenue": 33.948,
+   "tax": 27.891,
+   "shares": {
+    "interest": 1.155,
+    "pensions": 3.609,
+    "social": 6.528,
+    "health": 7.491,
+    "education": 5.231,
+    "safety": 3.89,
+    "economy": 5.131,
+    "other": 4.475
+   }
+  },
+  "AZ": {
+   "year": 2024,
+   "total": 35.262,
+   "byFunction": 35.262,
+   "outlook": 33.859,
+   "revenue": 39.199,
+   "tax": 23.95,
+   "shares": {
+    "interest": 0.353,
+    "pensions": 3.568,
+    "social": 5.032,
+    "health": 1.456,
+    "education": 3.653,
+    "safety": 7.477,
+    "economy": 8.619,
+    "other": 5.105
+   }
+  },
+  "BE": {
+   "year": 2024,
+   "total": 53.242,
+   "byFunction": 54.039,
+   "outlook": 54.056,
+   "revenue": 48.848,
+   "tax": 44.522,
+   "shares": {
+    "interest": 2.257,
+    "pensions": 10.01,
+    "social": 10.101,
+    "health": 7.88,
+    "education": 6.243,
+    "safety": 2.955,
+    "economy": 6.334,
+    "other": 7.46
+   }
+  },
+  "BG": {
+   "year": 2023,
+   "total": 38.724,
+   "byFunction": 38.759,
+   "outlook": 37.511,
+   "revenue": 36.735,
+   "tax": 29.733,
+   "shares": {
+    "interest": 0.492,
+    "pensions": 10.32,
+    "social": 3.458,
+    "health": 5.495,
+    "education": 4.067,
+    "safety": 4.062,
+    "economy": 5.736,
+    "other": 5.093
+   }
+  },
+  "BR": {
+   "year": 2024,
+   "total": 45.652,
+   "byFunction": 45.652,
+   "outlook": 45.656,
+   "revenue": 39.359,
+   "tax": 33.039,
+   "shares": {
+    "interest": 8.252,
+    "pensions": 8.838,
+    "social": 7.645,
+    "health": 5.017,
+    "education": 5.087,
+    "safety": 3.45,
+    "economy": 2.255,
+    "other": 5.109
+   }
+  },
+  "BY": {
+   "year": 2024,
+   "total": 43.015,
+   "byFunction": 43.015,
+   "outlook": 39.532,
+   "revenue": 44.451,
+   "tax": 37.05,
+   "shares": {
+    "interest": 1.431,
+    "pensions": null,
+    "social": 13.558,
+    "health": 5.472,
+    "education": 5.501,
+    "safety": 4.02,
+    "economy": 6.483,
+    "other": 6.55
+   }
+  },
+  "CA": {
+   "year": 2024,
+   "total": 44.342,
+   "byFunction": 39.493,
+   "outlook": 44.342,
+   "revenue": 42.267,
+   "tax": 34.41,
+   "shares": {
+    "interest": 3.466,
+    "pensions": 3.104,
+    "social": 10.419,
+    "health": 9.72,
+    "education": 5.063,
+    "safety": 2.98,
+    "economy": 3.892,
+    "other": 5.698
+   }
+  },
+  "CH": {
+   "year": 2024,
+   "total": 31.303,
+   "byFunction": 31.303,
+   "outlook": 31.346,
+   "revenue": 31.832,
+   "tax": 26.828,
+   "shares": {
+    "interest": 0.266,
+    "pensions": 6.229,
+    "social": 6.12,
+    "health": 2.179,
+    "education": 4.746,
+    "safety": 2.317,
+    "economy": 3.772,
+    "other": 5.675
+   }
+  },
+  "CN": {
+   "year": 2024,
+   "total": 30.951,
+   "byFunction": 30.951,
+   "outlook": 32.966,
+   "revenue": 24.737,
+   "tax": 20.495,
+   "shares": {
+    "interest": 0.959,
+    "pensions": null,
+    "social": 8.111,
+    "health": 3.15,
+    "education": 3.17,
+    "safety": 2.355,
+    "economy": 8.957,
+    "other": 4.249
+   }
+  },
+  "CY": {
+   "year": 2023,
+   "total": 41.797,
+   "byFunction": 41.894,
+   "outlook": 40.645,
+   "revenue": 43.566,
+   "tax": 38.61,
+   "shares": {
+    "interest": 1.345,
+    "pensions": 10.099,
+    "social": 5.005,
+    "health": 6.05,
+    "education": 5.219,
+    "safety": 3.585,
+    "economy": 3.008,
+    "other": 7.486
+   }
+  },
+  "CZ": {
+   "year": 2024,
+   "total": 42.095,
+   "byFunction": 42.773,
+   "outlook": 43.139,
+   "revenue": 40.066,
+   "tax": 34.898,
+   "shares": {
+    "interest": 1.337,
+    "pensions": 7.841,
+    "social": 5.173,
+    "health": 8.888,
+    "education": 4.468,
+    "safety": 2.904,
+    "economy": 5.378,
+    "other": 6.107
+   }
+  },
+  "DE": {
+   "year": 2024,
+   "total": 48.795,
+   "byFunction": 49.391,
+   "outlook": 48.952,
+   "revenue": 46.131,
+   "tax": 40.729,
+   "shares": {
+    "interest": 1.097,
+    "pensions": 9.75,
+    "social": 10.405,
+    "health": 7.514,
+    "education": 4.441,
+    "safety": 2.949,
+    "economy": 5.353,
+    "other": 7.286
+   }
+  },
+  "DK": {
+   "year": 2024,
+   "total": 46.53,
+   "byFunction": 47.329,
+   "outlook": 46.486,
+   "revenue": 50.989,
+   "tax": 45.717,
+   "shares": {
+    "interest": 0.781,
+    "pensions": 7.105,
+    "social": 12.199,
+    "health": 8.166,
+    "education": 5.457,
+    "safety": 2.772,
+    "economy": 3.003,
+    "other": 7.046
+   }
+  },
+  "DO": {
+   "year": 2024,
+   "total": 20.487,
+   "byFunction": 20.487,
+   "outlook": 19.465,
+   "revenue": 17.616,
+   "tax": 15.467,
+   "shares": {
+    "interest": 3.387,
+    "pensions": 1.064,
+    "social": 2.096,
+    "health": 1.381,
+    "education": 4.073,
+    "safety": 1.631,
+    "economy": 4.01,
+    "other": 2.845
+   }
+  },
+  "EE": {
+   "year": 2023,
+   "total": 42.214,
+   "byFunction": 43.158,
+   "outlook": 43.715,
+   "revenue": 39.478,
+   "tax": 33.817,
+   "shares": {
+    "interest": 0.476,
+    "pensions": 7.394,
+    "social": 5.789,
+    "health": 6.35,
+    "education": 6.119,
+    "safety": 4.492,
+    "economy": 4.798,
+    "other": 6.798
+   }
+  },
+  "ES": {
+   "year": 2024,
+   "total": 44.685,
+   "byFunction": 44.685,
+   "outlook": 45.353,
+   "revenue": 41.47,
+   "tax": 37.111,
+   "shares": {
+    "interest": 2.433,
+    "pensions": 10.352,
+    "social": 8.308,
+    "health": 6.336,
+    "education": 4.088,
+    "safety": 2.675,
+    "economy": 4.811,
+    "other": 5.682
+   }
+  },
+  "FI": {
+   "year": 2023,
+   "total": 54.992,
+   "byFunction": 55.82,
+   "outlook": 55.959,
+   "revenue": 52.097,
+   "tax": 42.675,
+   "shares": {
+    "interest": 1.174,
+    "pensions": 14.709,
+    "social": 10.624,
+    "health": 7.534,
+    "education": 6.225,
+    "safety": 2.633,
+    "economy": 4.524,
+    "other": 7.569
+   }
+  },
+  "FR": {
+   "year": 2023,
+   "total": 55.659,
+   "byFunction": 56.757,
+   "outlook": 56.761,
+   "revenue": 50.299,
+   "tax": 45.308,
+   "shares": {
+    "interest": 1.79,
+    "pensions": 12.789,
+    "social": 10.009,
+    "health": 8.651,
+    "education": 4.905,
+    "safety": 3.461,
+    "economy": 6.155,
+    "other": 7.901
+   }
+  },
+  "GB": {
+   "year": 2024,
+   "total": 45.55,
+   "byFunction": 46.029,
+   "outlook": 43.44,
+   "revenue": 38.018,
+   "tax": 34.468,
+   "shares": {
+    "interest": 2.923,
+    "pensions": 8.43,
+    "social": 7.266,
+    "health": 8.668,
+    "education": 4.831,
+    "safety": 4.36,
+    "economy": 3.929,
+    "other": 5.141
+   }
+  },
+  "GE": {
+   "year": 2024,
+   "total": 32.838,
+   "byFunction": 32.838,
+   "outlook": 29.89,
+   "revenue": 30.76,
+   "tax": 25.008,
+   "shares": {
+    "interest": 1.608,
+    "pensions": 4.348,
+    "social": 2.932,
+    "health": 2.334,
+    "education": 5.215,
+    "safety": 4.473,
+    "economy": 5.901,
+    "other": 6.027
+   }
+  },
+  "GR": {
+   "year": 2024,
+   "total": 47.102,
+   "byFunction": 48.156,
+   "outlook": 48.1,
+   "revenue": 48.507,
+   "tax": 41.588,
+   "shares": {
+    "interest": 3.517,
+    "pensions": 11.547,
+    "social": 5.752,
+    "health": 5.604,
+    "education": 3.855,
+    "safety": 4.179,
+    "economy": 5.832,
+    "other": 6.817
+   }
+  },
+  "GT": {
+   "year": 2024,
+   "total": 16.36,
+   "byFunction": 16.36,
+   "outlook": 13.375,
+   "revenue": 16.422,
+   "tax": 15.075,
+   "shares": {
+    "interest": 1.457,
+    "pensions": 1.858,
+    "social": 0.909,
+    "health": 2.542,
+    "education": 3.16,
+    "safety": 2.149,
+    "economy": 1.247,
+    "other": 3.038
+   }
+  },
+  "HK": {
+   "year": 2023,
+   "total": 25.691,
+   "byFunction": 25.691,
+   "outlook": 23.725,
+   "revenue": 19.218,
+   "tax": 13.265,
+   "shares": {
+    "interest": 0.426,
+    "pensions": null,
+    "social": 5.282,
+    "health": 4.139,
+    "education": 3.807,
+    "safety": 3.029,
+    "economy": 3.24,
+    "other": 5.769
+   }
+  },
+  "HR": {
+   "year": 2022,
+   "total": 43.947,
+   "byFunction": 44.649,
+   "outlook": 45.141,
+   "revenue": 44.085,
+   "tax": 36.841,
+   "shares": {
+    "interest": 1.482,
+    "pensions": 7.68,
+    "social": 4.925,
+    "health": 7.507,
+    "education": 4.698,
+    "safety": 3.012,
+    "economy": 7.962,
+    "other": 6.682
+   }
+  },
+  "HU": {
+   "year": 2023,
+   "total": 48.652,
+   "byFunction": 48.931,
+   "outlook": 49.743,
+   "revenue": 41.904,
+   "tax": 34.725,
+   "shares": {
+    "interest": 4.691,
+    "pensions": 6.758,
+    "social": 5.402,
+    "health": 4.023,
+    "education": 5.2,
+    "safety": 3.531,
+    "economy": 9.107,
+    "other": 9.939
+   }
+  },
+  "ID": {
+   "year": 2023,
+   "total": 16.835,
+   "byFunction": 16.835,
+   "outlook": 16.637,
+   "revenue": 15.197,
+   "tax": 11.722,
+   "shares": {
+    "interest": 2.103,
+    "pensions": null,
+    "social": 1.265,
+    "health": 1.442,
+    "education": 2.445,
+    "safety": 1.928,
+    "economy": 2.876,
+    "other": 4.777
+   }
+  },
+  "IE": {
+   "year": 2023,
+   "total": 22.221,
+   "byFunction": 22.09,
+   "outlook": 22.308,
+   "revenue": 23.585,
+   "tax": 21.929,
+   "shares": {
+    "interest": 0.656,
+    "pensions": 3.157,
+    "social": 4.734,
+    "health": 5.056,
+    "education": 2.722,
+    "safety": 1.016,
+    "economy": 2.002,
+    "other": 2.877
+   }
+  },
+  "IL": {
+   "year": 2024,
+   "total": 43.719,
+   "byFunction": 43.718,
+   "outlook": 43.721,
+   "revenue": 35.646,
+   "tax": 30.921,
+   "shares": {
+    "interest": 3.16,
+    "pensions": 5.133,
+    "social": 6.621,
+    "health": 5.086,
+    "education": 6.509,
+    "safety": 10.528,
+    "economy": 3.449,
+    "other": 3.232
+   }
+  },
+  "IS": {
+   "year": 2023,
+   "total": 45.503,
+   "byFunction": 45.503,
+   "outlook": 45.251,
+   "revenue": 43.516,
+   "tax": 36.371,
+   "shares": {
+    "interest": 5.374,
+    "pensions": 2.982,
+    "social": 7.88,
+    "health": 8.195,
+    "education": 6.746,
+    "safety": 1.629,
+    "economy": 4.918,
+    "other": 7.779
+   }
+  },
+  "IT": {
+   "year": 2024,
+   "total": 49.878,
+   "byFunction": 50.364,
+   "outlook": 50.399,
+   "revenue": 46.48,
+   "tax": 42.376,
+   "shares": {
+    "interest": 3.979,
+    "pensions": 13.778,
+    "social": 7.276,
+    "health": 6.57,
+    "education": 4.011,
+    "safety": 3.031,
+    "economy": 5.054,
+    "other": 6.179
+   }
+  },
+  "JP": {
+   "year": 2024,
+   "total": 40.211,
+   "byFunction": 40.211,
+   "outlook": 37.151,
+   "revenue": 38.746,
+   "tax": 35.137,
+   "shares": {
+    "interest": 1.541,
+    "pensions": 10.674,
+    "social": 5.712,
+    "health": 7.898,
+    "education": 3.205,
+    "safety": 2.515,
+    "economy": 4.291,
+    "other": 4.375
+   }
+  },
+  "KE": {
+   "year": 2023,
+   "total": 22.792,
+   "byFunction": 20.793,
+   "outlook": 22.604,
+   "revenue": 18.913,
+   "tax": 14.76,
+   "shares": {
+    "interest": 4.56,
+    "pensions": null,
+    "social": 1.252,
+    "health": 0.638,
+    "education": 4.2,
+    "safety": 2.508,
+    "economy": 3.128,
+    "other": 6.506
+   }
+  },
+  "KG": {
+   "year": 2024,
+   "total": 32.078,
+   "byFunction": 32.078,
+   "outlook": 32.589,
+   "revenue": 35.621,
+   "tax": 27.388,
+   "shares": {
+    "interest": 0.875,
+    "pensions": 6.519,
+    "social": 1.561,
+    "health": 2.727,
+    "education": 5.515,
+    "safety": 3.716,
+    "economy": 5.409,
+    "other": 5.756
+   }
+  },
+  "KI": {
+   "year": 2023,
+   "total": 95.543,
+   "byFunction": 96.142,
+   "outlook": 94.402,
+   "revenue": 94.08,
+   "tax": 18.541,
+   "shares": {
+    "interest": 0.659,
+    "pensions": null,
+    "social": 16.042,
+    "health": 9.961,
+    "education": 12.938,
+    "safety": 4.267,
+    "economy": 32.947,
+    "other": 18.728
+   }
+  },
+  "KZ": {
+   "year": 2023,
+   "total": 23.399,
+   "byFunction": 23.399,
+   "outlook": 23.392,
+   "revenue": 23.393,
+   "tax": 18.319,
+   "shares": {
+    "interest": 1.564,
+    "pensions": null,
+    "social": 5.518,
+    "health": 2.583,
+    "education": 4.667,
+    "safety": 2.494,
+    "economy": 2.993,
+    "other": 3.579
+   }
+  },
+  "LT": {
+   "year": 2024,
+   "total": 39.232,
+   "byFunction": 39.593,
+   "outlook": 39.414,
+   "revenue": 37.941,
+   "tax": 33.416,
+   "shares": {
+    "interest": 0.723,
+    "pensions": 6.923,
+    "social": 7.73,
+    "health": 5.748,
+    "education": 5.481,
+    "safety": 4.132,
+    "economy": 3.164,
+    "other": 5.331
+   }
+  },
+  "LU": {
+   "year": 2024,
+   "total": 46.242,
+   "byFunction": 46.73,
+   "outlook": 46.844,
+   "revenue": 47.13,
+   "tax": 42.707,
+   "shares": {
+    "interest": 0.334,
+    "pensions": 10.294,
+    "social": 9.417,
+    "health": 5.555,
+    "education": 4.979,
+    "safety": 1.956,
+    "economy": 5.842,
+    "other": 7.866
+   }
+  },
+  "LV": {
+   "year": 2023,
+   "total": 43.035,
+   "byFunction": 43.588,
+   "outlook": 42.862,
+   "revenue": 40.662,
+   "tax": 32.996,
+   "shares": {
+    "interest": 0.742,
+    "pensions": 7.717,
+    "social": 5.633,
+    "health": 5.22,
+    "education": 6.014,
+    "safety": 5.637,
+    "economy": 6.351,
+    "other": 5.72
+   }
+  },
+  "MD": {
+   "year": 2024,
+   "total": 37.959,
+   "byFunction": 37.959,
+   "outlook": 37.953,
+   "revenue": 34.062,
+   "tax": 31.502,
+   "shares": {
+    "interest": 1.373,
+    "pensions": 8.863,
+    "social": 5.648,
+    "health": 5.58,
+    "education": 6.06,
+    "safety": 2.752,
+    "economy": 3.489,
+    "other": 4.194
+   }
+  },
+  "MN": {
+   "year": 2024,
+   "total": 38.141,
+   "byFunction": 38.141,
+   "outlook": 37.506,
+   "revenue": 39.941,
+   "tax": 30.238,
+   "shares": {
+    "interest": 1.532,
+    "pensions": null,
+    "social": 9.599,
+    "health": 3.228,
+    "education": 5.28,
+    "safety": 3.484,
+    "economy": 3.72,
+    "other": 11.298
+   }
+  },
+  "MO": {
+   "year": 2024,
+   "total": 24.779,
+   "byFunction": 24.779,
+   "outlook": 24.855,
+   "revenue": 31.789,
+   "tax": 27.537,
+   "shares": {
+    "interest": 0.0,
+    "pensions": null,
+    "social": 6.065,
+    "health": 2.555,
+    "education": 3.362,
+    "safety": 3.073,
+    "economy": 4.281,
+    "other": 5.443
+   }
+  },
+  "MT": {
+   "year": 2024,
+   "total": 36.893,
+   "byFunction": 37.269,
+   "outlook": 37.312,
+   "revenue": 33.361,
+   "tax": 29.23,
+   "shares": {
+    "interest": 1.163,
+    "pensions": 5.861,
+    "social": 3.826,
+    "health": 4.955,
+    "education": 4.684,
+    "safety": 1.969,
+    "economy": 7.52,
+    "other": 6.915
+   }
+  },
+  "MU": {
+   "year": 2024,
+   "total": 32.586,
+   "byFunction": 32.586,
+   "outlook": 32.704,
+   "revenue": 24.505,
+   "tax": 22.249,
+   "shares": {
+    "interest": 2.197,
+    "pensions": 5.801,
+    "social": 5.635,
+    "health": 2.612,
+    "education": 3.364,
+    "safety": 2.187,
+    "economy": 3.147,
+    "other": 7.643
+   }
+  },
+  "NL": {
+   "year": 2023,
+   "total": 43.221,
+   "byFunction": 43.904,
+   "outlook": 44.011,
+   "revenue": 42.85,
+   "tax": 39.342,
+   "shares": {
+    "interest": 0.659,
+    "pensions": 5.926,
+    "social": 10.327,
+    "health": 7.024,
+    "education": 4.902,
+    "safety": 3.172,
+    "economy": 5.121,
+    "other": 6.09
+   }
+  },
+  "NO": {
+   "year": 2024,
+   "total": 48.582,
+   "byFunction": 49.336,
+   "outlook": 46.905,
+   "revenue": 61.644,
+   "tax": 40.366,
+   "shares": {
+    "interest": 1.535,
+    "pensions": 6.768,
+    "social": 11.482,
+    "health": 8.069,
+    "education": 4.746,
+    "safety": 3.234,
+    "economy": 5.471,
+    "other": 7.278
+   }
+  },
+  "NZ": {
+   "year": 2024,
+   "total": 41.061,
+   "byFunction": 41.061,
+   "outlook": 41.673,
+   "revenue": 38.291,
+   "tax": 32.803,
+   "shares": {
+    "interest": 1.938,
+    "pensions": null,
+    "social": 12.295,
+    "health": 7.438,
+    "education": 5.498,
+    "safety": 3.093,
+    "economy": 4.119,
+    "other": 6.679
+   }
+  },
+  "PL": {
+   "year": 2023,
+   "total": 46.544,
+   "byFunction": 46.861,
+   "outlook": 46.859,
+   "revenue": 41.349,
+   "tax": 35.723,
+   "shares": {
+    "interest": 2.072,
+    "pensions": 10.122,
+    "social": 6.607,
+    "health": 5.674,
+    "education": 4.906,
+    "safety": 4.268,
+    "economy": 7.462,
+    "other": 5.433
+   }
+  },
+  "PT": {
+   "year": 2024,
+   "total": 42.575,
+   "byFunction": 43.181,
+   "outlook": 42.378,
+   "revenue": 43.084,
+   "tax": 37.497,
+   "shares": {
+    "interest": 2.215,
+    "pensions": 10.859,
+    "social": 6.307,
+    "health": 6.851,
+    "education": 4.353,
+    "safety": 2.523,
+    "economy": 3.753,
+    "other": 5.714
+   }
+  },
+  "RO": {
+   "year": 2023,
+   "total": 40.596,
+   "byFunction": 40.59,
+   "outlook": 36.967,
+   "revenue": 33.954,
+   "tax": 27.177,
+   "shares": {
+    "interest": 2.019,
+    "pensions": 8.966,
+    "social": 3.783,
+    "health": 4.709,
+    "education": 3.419,
+    "safety": 4.347,
+    "economy": 6.848,
+    "other": 6.504
+   }
+  },
+  "SE": {
+   "year": 2024,
+   "total": 48.947,
+   "byFunction": 49.959,
+   "outlook": 49.175,
+   "revenue": 47.396,
+   "tax": 41.713,
+   "shares": {
+    "interest": 0.696,
+    "pensions": 10.665,
+    "social": 7.94,
+    "health": 7.203,
+    "education": 7.066,
+    "safety": 3.455,
+    "economy": 4.688,
+    "other": 7.233
+   }
+  },
+  "SI": {
+   "year": 2024,
+   "total": 46.409,
+   "byFunction": 46.436,
+   "outlook": 46.436,
+   "revenue": 45.562,
+   "tax": 38.659,
+   "shares": {
+    "interest": 1.294,
+    "pensions": 10.243,
+    "social": 6.797,
+    "health": 8.001,
+    "education": 5.494,
+    "safety": 2.942,
+    "economy": 5.723,
+    "other": 5.915
+   }
+  },
+  "SK": {
+   "year": 2024,
+   "total": 46.788,
+   "byFunction": 47.375,
+   "outlook": 47.426,
+   "revenue": 41.287,
+   "tax": 35.891,
+   "shares": {
+    "interest": 1.415,
+    "pensions": 9.115,
+    "social": 9.061,
+    "health": 6.845,
+    "education": 5.069,
+    "safety": 3.669,
+    "economy": 5.39,
+    "other": 6.224
+   }
+  },
+  "SV": {
+   "year": 2024,
+   "total": 31.733,
+   "byFunction": 31.733,
+   "outlook": 31.798,
+   "revenue": 29.684,
+   "tax": 24.304,
+   "shares": {
+    "interest": 4.557,
+    "pensions": 1.724,
+    "social": 2.176,
+    "health": 5.912,
+    "education": 4.16,
+    "safety": 5.164,
+    "economy": 2.914,
+    "other": 5.126
+   }
+  },
+  "TH": {
+   "year": 2024,
+   "total": 22.484,
+   "byFunction": 22.484,
+   "outlook": 22.606,
+   "revenue": 21.204,
+   "tax": 16.972,
+   "shares": {
+    "interest": 1.188,
+    "pensions": 2.06,
+    "social": 2.234,
+    "health": 1.666,
+    "education": 2.583,
+    "safety": 2.077,
+    "economy": 4.007,
+    "other": 6.67
+   }
+  },
+  "TJ": {
+   "year": 2024,
+   "total": 30.554,
+   "byFunction": 30.554,
+   "outlook": 27.077,
+   "revenue": 30.579,
+   "tax": 19.697,
+   "shares": {
+    "interest": 0.679,
+    "pensions": 3.324,
+    "social": 0.948,
+    "health": 2.801,
+    "education": 6.323,
+    "safety": 3.555,
+    "economy": 7.813,
+    "other": 5.112
+   }
+  },
+  "TR": {
+   "year": 2024,
+   "total": 36.311,
+   "byFunction": 36.311,
+   "outlook": 33.337,
+   "revenue": 32.696,
+   "tax": 25.101,
+   "shares": {
+    "interest": 3.846,
+    "pensions": 4.606,
+    "social": 5.648,
+    "health": 5.618,
+    "education": 3.289,
+    "safety": 3.283,
+    "economy": 4.767,
+    "other": 5.254
+   }
+  },
+  "UA": {
+   "year": 2023,
+   "total": 73.513,
+   "byFunction": 73.513,
+   "outlook": 73.404,
+   "revenue": 54.026,
+   "tax": 30.97,
+   "shares": {
+    "interest": 3.831,
+    "pensions": 10.499,
+    "social": 3.996,
+    "health": 3.28,
+    "education": 4.657,
+    "safety": 40.574,
+    "economy": 3.485,
+    "other": 3.192
+   }
+  },
+  "US": {
+   "year": 2024,
+   "total": 38.28,
+   "byFunction": 39.571,
+   "outlook": 37.61,
+   "revenue": 30.247,
+   "tax": 25.981,
+   "shares": {
+    "interest": 4.048,
+    "pensions": null,
+    "social": 7.544,
+    "health": 9.944,
+    "education": 5.413,
+    "safety": 4.75,
+    "economy": 3.229,
+    "other": 3.354
+   }
+  },
+  "XK": {
+   "year": 2024,
+   "total": 30.178,
+   "byFunction": 30.161,
+   "outlook": 30.177,
+   "revenue": 29.894,
+   "tax": 27.139,
+   "shares": {
+    "interest": 0.419,
+    "pensions": 6.365,
+    "social": 1.013,
+    "health": 2.751,
+    "education": 6.471,
+    "safety": 4.421,
+    "economy": 4.427,
+    "other": 4.312
+   }
+  }
+ },
+ "omitted": {
+  "AD": {
+   "year": 2024,
+   "total": 30.722,
+   "byFunction": 30.722,
+   "outlook": 37.137,
+   "reason": "outlook"
+  },
+  "CR": {
+   "year": 2024,
+   "total": 29.416,
+   "byFunction": 29.416,
+   "outlook": 18.603,
+   "reason": "outlook"
+  },
+  "NA": {
+   "year": 2022,
+   "total": 41.252,
+   "byFunction": 38.019,
+   "outlook": 36.558,
+   "reason": "outlook"
+  },
+  "SG": {
+   "year": 2024,
+   "total": 14.948,
+   "byFunction": 25.155,
+   "outlook": 14.231,
+   "reason": "account"
+  },
+  "SM": {
+   "year": 2024,
+   "total": 40.848,
+   "byFunction": 40.848,
+   "outlook": 20.905,
+   "reason": "outlook"
+  },
+  "SO": {
+   "year": 2024,
+   "total": 9.545,
+   "byFunction": 9.265,
+   "outlook": 7.242,
+   "reason": "interest"
+  },
+  "UZ": {
+   "year": 2022,
+   "total": 30.247,
+   "byFunction": 30.26,
+   "outlook": 29.954,
+   "reason": "sum",
+   "parts": 27.367
+  },
+  "ZA": {
+   "year": 2024,
+   "total": 40.473,
+   "byFunction": 40.473,
+   "outlook": 32.972,
+   "reason": "outlook"
+  }
+ }
+}

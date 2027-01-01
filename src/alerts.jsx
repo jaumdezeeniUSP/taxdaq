@@ -14,6 +14,8 @@ import {
 import shapes from "../data/brazil-map.json" with { type: "json" };
 
 const page = "/municipal-alerts";
+const leniency =
+  "https://www.gov.br/cgu/pt-br/assuntos/integridade-privada/acordo-leniencia/acordos-celebrados";
 const states = {
   AC: "Acre",
   AL: "Alagoas",
@@ -248,6 +250,7 @@ function Brazil({ data }) {
             .sort((a, b) => a.name.localeCompare(b.name, "pt-BR"))}
         />
       </section>
+      <Back back={data.back} />
       <p>
         <a href={url("/municipal-audits")}>
           {t(
@@ -581,8 +584,76 @@ function Town({ data }) {
           </p>
         )}
       </section>
+      <Back back={data.back} town />
       <Changes data={data} />
     </>
+  );
+}
+
+// Money from leniency agreements. Only the recipients are shown, not the
+// companies, and it is never added to or subtracted from the alerts.
+function Back({ back, town }) {
+  const { t, num, money, day, url } = useWords();
+  const [all, setAll] = useState(false);
+  if (!back?.payments.length) return null;
+  const { payments, date } = back;
+  const total = payments.reduce((sum, p) => sum + Math.round(p.value * 100), 0);
+  const shown = town || all ? payments : payments.slice(0, 10);
+  return (
+    <section>
+      <h2>{t("Money that came back", "Dinheiro que voltou")}</h2>
+      <p>
+        {town
+          ? t(
+              "In a leniency agreement, a company admits acts against the public administration and agrees to pay. The federal government records this payment to the town’s health fund. The official panel does not link it to any alert above.",
+              "No acordo de leniência, uma empresa admite atos contra a administração pública e aceita pagar. O governo federal registra este pagamento ao fundo de saúde do município. O painel oficial não o liga a nenhum alerta acima.",
+            )
+          : t(
+              `In a leniency agreement, a company admits acts against the public administration and agrees to pay. The federal government records ${num(payments.length)} payments to town health funds, ${money(total / 100, "BRL", 2)} in all. The official panel does not link them to the alerts.`,
+              `No acordo de leniência, uma empresa admite atos contra a administração pública e aceita pagar. O governo federal registra ${num(payments.length)} pagamentos a fundos municipais de saúde, ${money(total / 100, "BRL", 2)} ao todo. O painel oficial não os liga aos alertas.`,
+            )}
+      </p>
+      <ul className="muni-changes">
+        {shown.map((p) => (
+          <li key={p.agreement + p.date + p.name + p.value}>
+            <span>
+              {!town && (
+                <>
+                  {p.code ? (
+                    <a href={url(page) + "?town=" + p.code}>
+                      {p.name}, {p.state}
+                    </a>
+                  ) : (
+                    p.name + ", " + p.state
+                  )}
+                  {" · "}
+                </>
+              )}
+              <b>{money(p.value, "BRL", 2)}</b>
+            </span>
+            <small>
+              {t("Paid on ", "Pago em ")}
+              {day(p.date)}
+              {t(" · agreement ", " · acordo ") + p.agreement}
+            </small>
+          </li>
+        ))}
+      </ul>
+      {shown.length < payments.length && (
+        <button className="muni-fold" onClick={() => setAll(true)}>
+          {t("Show all ", "Mostrar todos os ") + num(payments.length)}
+        </button>
+      )}
+      <p>
+        {t(
+          `Panel of ${day(date)}. This part is not updated every day. `,
+          `Painel de ${day(date)}. Esta parte não é atualizada todo dia. `,
+        )}
+        <External href={leniency}>
+          {t("See the official list", "Veja a lista oficial")}
+        </External>
+      </p>
+    </section>
   );
 }
 
@@ -717,8 +788,8 @@ function Method() {
       </p>
       <p>
         {t(
-          "The towns’ own money, automatic transfers such as those for school meals and health, court cases and repayments are not here.",
-          "Não estão aqui o dinheiro próprio dos municípios, os repasses automáticos, como os da merenda e da saúde, os processos na Justiça e as devoluções.",
+          "The towns’ own money, automatic transfers such as those for school meals and health, and court cases are not here. Of the money that came back, only payments from federal leniency agreements to town health funds are shown.",
+          "Não estão aqui o dinheiro próprio dos municípios, os repasses automáticos, como os da merenda e da saúde, e os processos na Justiça. Do dinheiro que voltou, só aparecem os pagamentos de acordos de leniência federais a fundos municipais de saúde.",
         )}
       </p>
       <SourceList
@@ -729,6 +800,13 @@ function Method() {
               "Portal da Transparência · Dados abertos de convênios",
             ),
             openData,
+          ],
+          [
+            t(
+              "CGU · Leniency agreements",
+              "CGU · Acordos de leniência celebrados",
+            ),
+            leniency,
           ],
           [
             t(

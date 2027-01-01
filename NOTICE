@@ -2,8 +2,12 @@ TAXDAQ · Tokens4Humanity
 Source code licensed under Apache 2.0. The visualization and statistics in
 src/babel.js and the percentile approach in src/model.js adapt the Babel project
 (https://github.com/Tokens4Humanity/babel, Apache 2.0).
-Font, flag and map licenses are in licenses/. Natural Earth map data are public domain.
+Font, icon, flag and map licenses are in licenses/. Natural Earth map data are public domain.
 The Roman coin image is original AI-generated illustrative artwork.
+
+The loan calculator (src/installments.*, src/interest-reasons.jsx, scripts/loan-rates.py)
+adapts Raio-x do empréstimo (https://github.com/jessianedholanda/raio-x-emprestimo,
+Apache 2.0). Most of its icons are Phosphor Icons (MIT).
 
 Third-party research data retain their source terms. See data/sources.json,
 data/{US,CA,MX,BR}.json and research/ for sources, scopes and transformations.
@@ -26,4 +30,22 @@ Brazil’s independent counter comparison uses the Impostômetro national
 estimate published by Associação Comercial de São Paulo (ACSP).
 Corruption case records come from the StAR Asset Recovery Watch of the World
 Bank and UNODC and from the official records linked in data/cases.json.
+Leniency agreement records come from the panel and the list of agreements of
+Brazil’s Controladoria-Geral da União (CGU) as linked in data/leniency.json.
+Municipal procurement pilot records come from Brazil’s Portal Nacional de
+Contratações Públicas (PNCP) and the Tribunal de Contas do Estado de São Paulo
+(TCESP) as linked in data/procurement-prices.json.
+Medicine price ranges (public/medicine-prices.json) derive from Compras.gov.br open
+data, the Banco de Preços em Saúde of Brazil’s Ministry of Health and the CMED price
+list published by Anvisa. Federal open data are free to use under Decree 8.777/2016, art. 4.
+The footers of these sites state CC BY-ND 3.0 for site content. See research/medicine-reference.md.
+Neighboring-city school comparison records come from Brazil’s National Treasury
+(SICONFI), IBGE (Censo Escolar and Censo 2022) and INEP (IDEB, SAEB, INSE and
+educational indicators) as linked in data/education-peers.json.
+Municipal populations near transfer thresholds come from IBGE, with coefficients from
+the Tribunal de Contas da União (TCU) and payments from Brazil’s National Treasury,
+as linked in data/fpm-thresholds.json.
+School works records come from SIMEC (FNDE), in dated copies kept by the team of
+Tá de Pé, Transparência Brasil, in repositories under GPL-3.0, as linked in
+data/school-works.json.
  See /sources for series and methodology.

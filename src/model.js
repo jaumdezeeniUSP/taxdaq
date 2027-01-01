@@ -213,6 +213,9 @@ export function incomeSchedule(code, p, gross) {
 // denominator. The salary basket already stores shares of the final price.
 export const taxInPrice = (paid, rate) => (paid * rate) / (1 + rate);
 
+// A state entry replaces only what differs from the default personal scenario.
+export const forState = (p, state) => ({ ...p, ...p.states?.[state] });
+
 export function calculate(code, p, gross, monthly, share) {
   const schedule = incomeSchedule(code, p, gross);
   const payroll = p.payroll.reduce(

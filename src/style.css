@@ -9,6 +9,12 @@
   src: url("@fontsource/ibm-plex-mono/files/ibm-plex-mono-latin-400-normal.woff2");
   font-display: swap;
 }
+@font-face {
+  font-family: "Source Serif 4";
+  src: url("@fontsource-variable/source-serif-4/files/source-serif-4-latin-wght-normal.woff2");
+  font-weight: 200 900;
+  font-display: swap;
+}
 :root {
   color-scheme: dark;
   --bg: #090b0e;
@@ -298,7 +304,7 @@ nav .active:after {
   display: grid;
   align-content: center;
   color: var(--gold);
-  font: 32px Georgia;
+  font: 32px "Source Serif 4", Georgia, serif;
   letter-spacing: 0.12em;
   opacity: 0;
   transform: rotateY(180deg);
@@ -801,6 +807,9 @@ input[type="checkbox"] {
 }
 .select {
   max-width: 100%;
+}
+.inputs .select {
+  margin-bottom: 22px;
 }
 .cost {
   border-bottom: 1px solid var(--rule);
@@ -4821,6 +4830,383 @@ body:has(.sal-audit[open]) {
     gap: 8px;
   }
 }
+
+/* Medicine prices */
+.med-tool {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+  gap: 23px;
+  margin: 28px 0 46px;
+}
+.med-ask .search {
+  margin: 9px 0 0;
+}
+.med-ask .search input {
+  background: none;
+}
+.med-ask .select {
+  margin-bottom: 22px;
+}
+.med .med-paid input {
+  margin-bottom: 0;
+}
+.med-finder {
+  margin-bottom: 22px;
+}
+.med .med-chosen {
+  margin: 14px 0 0;
+  color: var(--fg);
+}
+.med-chosen b,
+.med-found span {
+  font-weight: 550;
+  overflow-wrap: anywhere;
+}
+.med small {
+  color: var(--dim);
+  font-size: 13px;
+}
+.med-chosen small,
+.med-found small {
+  display: block;
+  margin-top: 3px;
+}
+.med-found {
+  list-style: none;
+  margin: 6px 0 0;
+  padding: 0;
+  max-height: 340px;
+  overflow: auto;
+}
+.med-found button {
+  width: 100%;
+  padding: 11px 10px;
+  border-radius: 6px;
+  text-align: left;
+  line-height: 1.4;
+}
+.med-found button:hover,
+.med-found button:focus-visible {
+  background: #ffffff09;
+}
+.med-pending,
+.med-salt {
+  color: var(--dim);
+  line-height: 1.55;
+}
+.med-salt {
+  margin: 14px 0 0;
+}
+.med-none {
+  padding: 12px 10px;
+  color: var(--dim);
+  line-height: 1.55;
+}
+.med-result h2 {
+  font-size: 17px;
+  letter-spacing: 0;
+  color: #c1c6ce;
+}
+.med .med-range {
+  margin: 10px 0 0;
+  color: var(--gold);
+  font-size: clamp(29px, 3.4vw, 46px);
+  font-weight: 560;
+  letter-spacing: -0.04em;
+  line-height: 1.2;
+}
+.med-range span {
+  color: var(--dim);
+  font-size: 0.5em;
+  letter-spacing: 0;
+}
+.med-result p b {
+  color: var(--fg);
+}
+.med-bar {
+  position: relative;
+  height: 10px;
+  margin: 44px 0 36px;
+  border-radius: 5px;
+  background: #23272d;
+}
+.med-bar i {
+  position: absolute;
+  height: 100%;
+  border-radius: 5px;
+  background: #a5814b;
+}
+.med-bar b,
+.med-bar em {
+  position: absolute;
+  top: -6px;
+  width: 3px;
+  height: 22px;
+  margin-left: -1px;
+  border-radius: 2px;
+  background: var(--fg);
+}
+.med-bar em {
+  background: var(--green);
+}
+.med-bar small {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  bottom: 25px;
+  font-style: normal;
+  font-weight: 400;
+  white-space: nowrap;
+}
+.med-bar em small {
+  top: 25px;
+  bottom: auto;
+  color: var(--green);
+}
+.med .med-verdict,
+.med .med-warn {
+  margin: 0 0 12px;
+  padding: 11px 14px;
+  border-left: 3px solid var(--green);
+  background: #ffffff06;
+  color: var(--fg);
+}
+.med .med-warn {
+  border-color: var(--gold);
+}
+.med-facts {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  margin: 24px 0;
+  padding: 18px 0;
+  border-block: 1px solid var(--rule);
+}
+.med-facts dt {
+  color: var(--dim);
+  font-size: 13px;
+}
+.med-facts dd {
+  margin: 6px 0 0;
+  line-height: 1.45;
+}
+.med-facts dd small {
+  display: block;
+}
+.med-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.med .med-records {
+  margin-bottom: 0;
+}
+.med-cards {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 23px;
+  margin: 20px 0 46px;
+}
+.med-cards h3 {
+  color: var(--gold);
+}
+.med .med-cards p {
+  margin: 10px 0 0;
+}
+.med-table {
+  overflow-x: auto;
+  margin: 18px 0;
+}
+.med-table td,
+.med-table th {
+  padding: 11px 12px 11px 0;
+}
+.med .med-answer {
+  color: var(--fg);
+  font-size: 18px;
+}
+.med section > h2 {
+  margin-top: 46px;
+}
+.med-table table {
+  width: 100%;
+  max-width: 760px;
+}
+.med-table th,
+.med-chart tbody th {
+  text-align: left;
+  font-weight: 400;
+}
+.med-table td {
+  text-align: right;
+  font: 17px var(--mono);
+}
+.med-table tr:first-child th,
+.med-table tr:first-child td {
+  color: var(--gold);
+}
+.med-chart {
+  width: 100%;
+  max-width: 760px;
+  margin: 18px 0;
+}
+.med-chart th,
+.med-chart td {
+  padding: 11px 10px 11px 0;
+}
+.med-chart thead th {
+  color: var(--dim);
+  font-size: 13px;
+  font-weight: 450;
+  text-align: left;
+  vertical-align: bottom;
+}
+.med-chart th:first-child {
+  width: 27%;
+}
+.med-chart th:last-child,
+.med-chart td:last-child {
+  width: 20%;
+  text-align: right;
+  padding-right: 0;
+}
+.med-share {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-align: left;
+}
+.med-share i {
+  height: 14px;
+  border-radius: 0 4px 4px 0;
+  background: #a5814b;
+}
+.med .med-kinds th,
+.med .med-kinds td {
+  width: auto;
+}
+.med .med-kinds th:nth-child(2),
+.med .med-kinds td:nth-child(2) {
+  text-align: right;
+}
+.med-records a {
+  white-space: nowrap;
+}
+.med .med-table td:last-child {
+  padding-right: 0;
+}
+.med-list {
+  margin: 0;
+  padding-left: 20px;
+  max-width: 940px;
+  color: #aab1bb;
+  line-height: 1.65;
+}
+.med-list li {
+  margin-bottom: 10px;
+}
+@media (max-width: 740px) {
+  .med-tool,
+  .med-cards {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .med-tool,
+  .med-cards {
+    gap: 14px;
+  }
+  .med-facts {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 14px;
+  }
+  .med-actions .cta {
+    flex: 1 1 100%;
+  }
+}
+
+/* The arithmetic behind one figure, opened from an info button. */
+.explain dl {
+  margin: 0;
+}
+.explain dt {
+  display: flex;
+  gap: 8px;
+  min-width: 0;
+}
+.explain dt i {
+  flex: 0 0 12px;
+  color: var(--dim);
+  font: 14px/1.45 var(--mono);
+}
+.explain dd {
+  flex: none;
+  max-width: 55%;
+  margin: 0;
+  color: var(--fg);
+  text-align: right;
+  overflow-wrap: anywhere;
+  font: 14px/1.45 var(--mono);
+}
+.explain .audit-rows > div {
+  align-items: baseline;
+}
+.explain .subtotal {
+  color: var(--dim);
+}
+.explain .audit-rows > .audit-result {
+  align-items: center;
+  padding: 12px;
+  border-top: 0;
+  color: var(--gold);
+}
+.explain .audit-result dd {
+  color: inherit;
+  font-size: 19px;
+  font-weight: 600;
+  letter-spacing: -0.04em;
+}
+.explain p {
+  color: #bfc6ce;
+}
+.explain footer {
+  align-items: flex-start;
+}
+.explain a {
+  color: var(--gold);
+}
+.explained,
+.gdp-line {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+}
+.gdp-line {
+  align-items: flex-end;
+}
+.headline .sal-info {
+  margin-left: 8px;
+  letter-spacing: 0;
+}
+@media (max-width: 540px) {
+  .explain dd,
+  .explain dt i {
+    font-size: 13px;
+  }
+  .explain .audit-result dd {
+    font-size: 16px;
+  }
+}
+/* A finger needs more room than the icon takes. */
+@media (pointer: coarse) {
+  .sal-info {
+    position: relative;
+  }
+  .sal-info::after {
+    content: "";
+    position: absolute;
+    inset: -8px;
+  }
+}
+
 
 .muni > section,
 .muni > details {
